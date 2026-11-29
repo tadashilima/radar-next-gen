@@ -1,15 +1,12 @@
 {
-  "data": "2026-11-28",
-  "novidade": true,
-  "titulo": "TabPFN-4 no radar e dia calmo nas demais frentes",
-  "destaque": "A Prior Labs sinaliza o TabPFN-4 para breve. Não houve novidade relevante de LDM ou foundation models transacionais nas últimas 48h.",
-  "itens_novos": 3,
-  "principal": {
-    "titulo": "Prior Labs anuncia TabPFN-4 e hackathon 'Advent of TabPFN-4' em dezembro",
-    "url": "https://x.com/prior_labs/status/2125997383351959931"
-  },
+  "data": "2026-11-29",
+  "novidade": false,
+  "titulo": "",
+  "destaque": "",
+  "itens_novos": 0,
+  "principal": {},
   "fontes_com_falha": [
-    "Coleta de 2026-11-28 ausente (usada a de 2026-11-27)",
+    "Coleta de 2026-11-29 ausente (usada a de 2026-11-28)",
     "X @RohanRamanath: HTTPError",
     "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError, cobertura parcial"
   ]

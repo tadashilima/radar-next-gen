@@ -1,0 +1,178 @@
+{
+ "gerado_em": "2026-11-30T23:23:28+00:00",
+ "janela_dias": 3,
+ "arxiv": [],
+ "huggingface": {
+  "papers": [
+   {
+    "titulo": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+    "url": "https://huggingface.co/papers/2611.36826",
+    "data": "2026-11-26",
+    "resumo": "On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expectation that more information yields better supervision. Unlike supervised fine-tuning, however, OPD updates the student's sampled tokens rather than the teacher's answer. We uncover a counterintuitive phenomenon: a more informed teacher can produce less useful OPD supervision. Across three complete development sets and three seeds, adding gold evidence does not reliably improve OPD; on HotpotQA, it reduces F1 by 2.05 under otherwise matched conditions. We explain this reversal "
+   },
+   {
+    "titulo": "Pretrained Tabular Features and the Measurement of Financial Proximity",
+    "url": "https://huggingface.co/papers/2611.31491",
+    "data": "2026-11-22",
+    "resumo": "Spatial arbitrage pricing theory (S-APT) extends factor models to allow returns to spill over between connected firms, beyond what common risk factors explain. In recent years, tabular foundation models (TFMs) have matched or outperformed tuned gradient-boosted and bagged ensembles on small and medium-sized tabular benchmarks. Although their predictive performance is strong, these models reveal little about what they have learned, which limits their use in regulated financial applications that require explanation. Internal representations are widely used to probe what neural networks learn and to measure similarity. In this paper, we use the frozen representations of four TFMs as a measure o"
+   },
+   {
+    "titulo": "Who Makes the Decision? Auditing an Agentic LLM Pipeline for Illicit Cryptocurrency Transaction Monitoring",
+    "url": "https://huggingface.co/papers/2611.29829",
+    "data": "2026-11-21",
+    "resumo": "Agentic pipelines that combine graph detectors, deterministic rules, retrieval-augmented generation and an LLM judge are being proposed to monitor illicit cryptocurrency flows and to write regulation-citing justifications for analysts. They are evaluated on end-to-end accuracy or on the quality of those justifications, and neither shows which component made a decision. We audit such a pipeline on the Elliptic++ Bitcoin dataset with decision-source attribution, a trace-level protocol with three layers: per-case actual causation, interventional Shapley credit, and mediation of upstream risk scores. A deterministic wallet-score override carries about 94% of the credit for flags, and a verificat"
+   },
+   {
+    "titulo": "CARE-3D: Reinforcement Learning for Evidence Grounded Agentic Reasoning in Situated 3D Scenes",
+    "url": "https://huggingface.co/papers/2611.29969",
+    "data": "2026-11-22",
+    "resumo": "Situated 3D reasoning requires embodied agents to interpret objects, scene geometry, and viewpoint dependent spatial relations. Existing methods learn grounded interactions from supervised traces, but largely imitate prescribed evidence acquisition patterns rather than optimizing the support that the returned evidence provides for the correct answer. Moreover, outcome rewards provide limited credit for intermediate tool choices and may leave infrequent tools underexplored. An effective agent should instead adaptively decide what to ground, which tool to invoke, and how to assess the utility of returned evidence. To this end, this paper presents CARE-3D, a reinforcement post-training framewor"
+   }
+  ],
+  "modelos_prior_labs": []
+ },
+ "github": [],
+ "x": [
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2127315058774671711",
+   "texto": "Your agents can reason. Can they predict?\n\nOur very own @tuanacelik is running a workshop at AI Dev NYC on building predictive agents with tabular foundation models, with a first look at our latest models. Real tables, grounded answers.\n\nShe's on Tuesday 1 Dec at Chelsea Piers. If you're in New York, come say hi!",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2127480106629390724",
+   "texto": "Creator in residence with deep operating background is the new meta",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2127449148999753926",
+   "texto": "While the Americans were away the Europeans did play!",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/JBSDC/status/2127385443599519915",
+   "texto": "A few things happened:\n1) tech supplanted finance as the major enemy on the left \n2) smaller community banks are again regarded laudably and without concern \n3 its been a long time since 2008 \n4) funding dried up for finreg nonprofits in 19 and really fell off after 24",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2127372007054487917",
+   "texto": "PSA. The quad extension machine at the gym is not a comfy seat to doomscroll and avoid working out from",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/Sikes_/status/2127117585103597644",
+   "texto": "Two words: operating leverage \n\nBoth grew revenue almost 3x over the last 5 years, but HOOD grew expenses 2.1x while IBKR grew expenses just 1.7x.\n\nEven more true over the last year: for every dollar of added revenue vs. last year, Robinhood added $0.63 in costs. IBKR added just $0.16 (!)\n\nResult: \n- 78% operating margins for IBKR vs\n- 44% for HOOD\n\nIBKR has ~40% more revenue but 2.5x the operating income.",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/gaspardlezin/status/2127119840330822055",
+   "texto": "i checked 8 fintechs against their 2021 listing price\n\n> 5 still trade above it\n> @RobinhoodApp +79% (peaked at +301% in oct 2025)\n> @nubank +43%, @SoFi +34%, @Affirm +26%, @Wise +12%\n> @dLocalPayments -39%, @coinbase -57%\n> @marqeta -84%, and they did a 1-for-4 reverse split",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2127329693250593026",
+   "texto": "Revolut is launching its first UK ATMs at London City Airport.\n\nI know what you're thinking. Why does this matter? Well, they're not regular ATMs...\n\nIts ATMs in Spain handed out 70,000+ debit cards in their first year 😳\n\n---\n\nRevolut is installing 10 machines across arrivals and departures. It becomes the only ATM provider in the airport. These aren't normal ATMs; they dispense cards too.\n\n- GBP withdrawals are fee-free for everyone, including people who bank elsewhere\n\n- New and existing customers can collect a physical debit card from the machine and link it in the app\n\n- More central Londo",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2127323009585238466",
+   "texto": "AI and commerce is still a funnel story not a payments story\n\nAI visitors stayed 84% longer and were 61% more likely to add to cart.",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2127308972176691660",
+   "texto": "Great question",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/charliebilello/status/2127070083205767418",
+   "texto": "YouTube now accounts for more US television viewing time (14.2%) than Disney, Amazon Prime Video, Peacock and Paramount combined (13.7%).\n\nWhile Hollywood has been spending billions of dollars fighting the streaming wars, Google has been quietly winning the battle for attention.",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/nassyweazy/status/2127080836038382004",
+   "texto": "Two things are happening:\n(1) Tokenized MMFs and other yield bearing assets are eating more of the stablecoin supply \"at rest\"\n(2) Stablecoin velocity (and therefore utility) is drastically increasing meaning that a smaller amount of money can be used to derive greater value",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/bruno_munhoz/status/2127061079951872338",
+   "texto": "BREAKING NEWS 🚨 :\n\n@muse placed 53% of all AI agent orders last week\n\nGrok @bot 19%, just edging ChatGPT at 18%\n\nAgent orders this Cyber Week are 113x last year\n\nAre you still doing your own shopping?\n\nhttps://mlq.ai/news/metas-muse-places-53-of-ai-agent-orders-as-grok-edges-chatgpt/",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/DTCbromozi/status/2126824199482187851",
+   "texto": "Does anyone have REAL agentic shopping data from Black Friday?\n\nI’m tired of the “agentic shopping is up 3.3x YoY” headlines.\n\nFrom what? 100 people to 330 people?\n\nHow many consumers actually purchased through an AI agent? How much revenue did it generate? What % of total eCommerce sales?\n\nShow me actual adoption, not growth multiples off an undisclosed baseline.",
+   "data": "2026-11-28"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2126962537044324606",
+   "texto": "Anthropic is out here incentivizing companies to stay below 150 people with pricing",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2126961102567182706",
+   "texto": "None of these numbers have a baseline volume figure yet. \n\nWhich says a lot.",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2126954162264907958",
+   "texto": "In supply yes.\n\nIn velocity no.",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/jevgenijs/status/2126837408868237427",
+   "texto": "Coinbase $COIN and Robinhood $HOOD listed a few months apart in 2021, and their stocks tracked each other for years. Then in 2025 they went separate ways.\n\nRobinhood is now up 79% since listing, and Coinbase is down 57%. What explains the gap?",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/gakonst/status/2126524533821886927",
+   "texto": "TEMPOLANG - Languages for a correct, fast Tempo node.\n\nIt outperforms our Rust code in many cases and syncs mainnet.\n\nThis was my major AI psychosis project a few weeks ago, but the idea is gaining some steam, so wanted to share with the world.\n\nTL;DR It's a Tempo-specific DSL that emits machine code w/o LLVM which attempts a correct by construction design for Tempo by encoding every bug found during DST fuzzing against our other Tempo implementations as a typesystem constraint.\n\nhttps://github.com/tempoxyz/tempolang",
+   "data": "2026-11-28"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/jevgenijs/status/2126629518051783152",
+   "texto": "Another tough year for public fintech. The TWIF Index is down 27.5% YTD, while the S&P 500 is up 6.6%.\n\nThe exceptions: Visa $V +22.5%, Block $XYZ +19.3%, and Mastercard $MA +16.8%.",
+   "data": "2026-11-28"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2126620374611677303",
+   "texto": "Speed running enshittification",
+   "data": "2026-11-28"
+  }
+ ],
+ "reddit": [],
+ "falhas": [
+  "X @FrankRHutter: HTTPError",
+  "X @autogluon: HTTPError",
+  "X @RohanRamanath: HTTPError",
+  "X @nubank: HTTPError",
+  "X @LinasBeliunas: HTTPError",
+  "X @rasbt: HTTPError",
+  "X @NeoSpaceAI: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/datascience: HTTPError",
+  "Reddit r/fintech: HTTPError"
+ ]
+}

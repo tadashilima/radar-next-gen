@@ -1,13 +1,14 @@
 {
-  "data": "2026-11-29",
+  "data": "2026-11-30",
   "novidade": false,
   "titulo": "",
   "destaque": "",
   "itens_novos": 0,
   "principal": {},
   "fontes_com_falha": [
-    "Coleta de 2026-11-29 ausente (usada a de 2026-11-28)",
+    "Coleta de hoje (2026-11-30) ausente: usada a mais recente, 2026-11-29",
     "X @RohanRamanath: HTTPError",
-    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError, cobertura parcial"
+    "Reddit r/MachineLearning, r/datascience e r/fintech: HTTPError (buscas web de Reddit sem resultado útil)",
+    "git pull falhou (HEAD destacado)"
   ]
 }

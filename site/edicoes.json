@@ -1,5 +1,26 @@
 [
   {
+    "id": "2026-12-01",
+    "data": "2026-12-01",
+    "titulo": "Dia calmo: só um evento de tabular foundation models",
+    "destaque": "Sem novidade de peso nas últimas 48h; a Prior Labs antecipa um primeiro olhar em seus modelos mais recentes no AI Dev NYC.",
+    "resumo": [
+      "Workshop da Prior Labs sobre agentes preditivos com TFMs em 1º/12"
+    ],
+    "itens": [
+      {
+        "titulo": "Prior Labs faz workshop sobre agentes preditivos com tabular foundation models no AI Dev NYC",
+        "url": "https://x.com/prior_labs/status/2127315058774671711",
+        "fonte": "x",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-11-30",
+        "porque": "A Prior Labs promete um primeiro olhar nos modelos mais recentes dela em 1º/12. Vale acompanhar se há novidade de TabPFN para avaliar contra GBMs em crédito e fraude."
+      }
+    ],
+    "perguntas": []
+  },
+  {
     "id": "2026-11-28",
     "data": "2026-11-28",
     "titulo": "TabPFN-4 no radar e dia calmo nas demais frentes",

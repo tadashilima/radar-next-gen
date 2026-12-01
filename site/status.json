@@ -1,14 +1,16 @@
 {
-  "data": "2026-11-30",
-  "novidade": false,
-  "titulo": "",
-  "destaque": "",
-  "itens_novos": 0,
-  "principal": {},
+  "data": "2026-12-01",
+  "novidade": true,
+  "titulo": "Dia calmo: só um evento de tabular foundation models",
+  "destaque": "Sem novidade de peso nas últimas 48h; a Prior Labs antecipa um primeiro olhar em seus modelos mais recentes no AI Dev NYC.",
+  "itens_novos": 1,
+  "principal": {
+    "titulo": "Prior Labs faz workshop sobre agentes preditivos com tabular foundation models no AI Dev NYC",
+    "url": "https://x.com/prior_labs/status/2127315058774671711"
+  },
   "fontes_com_falha": [
-    "Coleta de hoje (2026-11-30) ausente: usada a mais recente, 2026-11-29",
-    "X @RohanRamanath: HTTPError",
-    "Reddit r/MachineLearning, r/datascience e r/fintech: HTTPError (buscas web de Reddit sem resultado útil)",
-    "git pull falhou (HEAD destacado)"
+    "X: FrankRHutter, autogluon, RohanRamanath, nubank, LinasBeliunas, rasbt, NeoSpaceAI (HTTPError)",
+    "Reddit: r/MachineLearning, r/datascience, r/fintech (HTTPError); reddit vazio na coleta",
+    "arXiv e GitHub vazios na coleta; WebSearch sem resultado útil para NeoSpace LDM"
   ]
 }

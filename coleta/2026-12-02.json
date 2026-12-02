@@ -1,0 +1,337 @@
+{
+ "gerado_em": "2026-12-02T07:58:19+00:00",
+ "janela_dias": 3,
+ "arxiv": [],
+ "huggingface": {
+  "papers": [
+   {
+    "titulo": "RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing",
+    "url": "https://huggingface.co/papers/2611.40161",
+    "data": "2026-11-28",
+    "resumo": "Large language model (LLM) agents increasingly modify persistent shared artifacts, but natural-language instructions do not define safe write authority when a workspace changes between read and commit. We present RevGuard, a transactional layer that compiles instructions into immutable, version-bound edit contracts and commits only the exact previewed state. Across 144 episodes on licensed, compilable LaTeX repositories, every episode terminated and no injected fault committed. An LLM compiler proposes contracts, an independent LLM verifier reviews them, and deterministic projection installs least privilege. Evaluation separates setup reliability, commit safety, and task utility. Verificatio"
+   },
+   {
+    "titulo": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
+    "url": "https://huggingface.co/papers/2611.41420",
+    "data": "2026-11-29",
+    "resumo": "Integrating context compaction techniques into agentic reinforcement learning (RL) allows large-language-model (LLM)-based agents to overcome the limit of the context window and to explore and learn more thoroughly on long-horizon tasks. However, current compaction-integrated agentic RL supervises trajectories only with sparse outcome rewards, which cannot tell whether a failed task results from errors or omissions in a summary or from incorrect decisions. This difficulty in credit assignment leads to a cold-start problem, making it hard for the model to learn to produce good summaries from scratch. In this work, we propose Suffix-Compatibility Estimation (SuffiCE). SuffiCE uses deferred sum"
+   },
+   {
+    "titulo": "Universal Procedural Boundary Decision Map: Constant-Storage Real-Time Edge Triage Across Heterogeneous Domains",
+    "url": "https://huggingface.co/papers/2609.25498",
+    "data": "2026-11-28",
+    "resumo": "Real-time operational triage--API gateway gating, fraud filtering, robotics safety interlocks, and smart-contract circuit breakers--requires deterministic, strongly typed sub-10 ms verdicts, yet transformer language models incur multi-gigabyte VRAM footprints, stochastic drift, and heavy memory-movement overhead. We present WERR Map v3.0, a constant-storage procedural System-1 triage engine operationalizing Fractal Neural Synthesis (FNS v4.0) and Orbital Error Dynamics (OED v4.0) by replacing persistent neural weight tensors with a 24-byte boundary seed Theta = (c_x, c_y, zoom) evaluated on the complex quadratic boundary over a Quadro (2x2) aperture and a cyclic Z/9Z (36x36) grid. WERR pairs"
+   },
+   {
+    "titulo": "PRFT: Prefix Rejection Fine-Tuning for Multimodal Reasoning Distillation",
+    "url": "https://huggingface.co/papers/2611.37223",
+    "data": "2026-11-26",
+    "resumo": "In multimodal reasoning distillation, post-training methods such as supervised fine-tuning (SFT) enable a student vision-language model (VLM) to learn stronger reasoning capabilities from a teacher model. However, on complex figures, teacher trajectories decouple visual deduction from text termination: the teacher resolves key visual cues early in the reasoning prefix, whereas fine-grained visual ambiguities trigger repetitive self-checking in the tail until hitting the token limit. Because standard SFT selects and supervises trajectories at the endpoint, filtering by final answers (as in rejection fine-tuning, RFT) discards valid teacher prefixes whenever rollouts fail to finish, while full"
+   },
+   {
+    "titulo": "Granite Docling V2: Technical Report",
+    "url": "https://huggingface.co/papers/2611.37727",
+    "data": "2026-11-26",
+    "resumo": "We present Granite Docling V2, a family of two compact vision-language models, Granite Docling V2 500M and Granite Docling V2 2B, designed around one principle: a document's representation should preserve its structure as well as its text. Each model converts a page image directly into DocLang, a structured markup language in which every element carries its type, its position on the page and its place in the reading order, from headings, paragraphs and inline math to tables with full cell structure, formulas, code, nested lists, pictures and their captions. DocLang is also designed for compact tokenization: for instance, location coordinates map to single tokens, and structures like tables t"
+   },
+   {
+    "titulo": "When to Respond, Where to Ground: Streaming 3D Affordance Grounding",
+    "url": "https://huggingface.co/papers/2611.34067",
+    "data": "2026-11-24",
+    "resumo": "Given a continuous RGB-D stream and a language request, streaming 3D affordance grounding requires an agent to decide when to respond and where to locate the requested functional part using only observations available so far. Existing 3D affordance grounding methods typically assume complete scene observations, while streaming vision-language models lack fine-grained 3D functional grounding. Our goal is to jointly determine response timing and functional-part localization during continuous scene observation. We propose StreamAff, an evidence-guided response strategy that makes both decisions from the grounding model's own visual evidence. The model scores the visual patches of the frames it "
+   }
+  ],
+  "modelos_prior_labs": []
+ },
+ "github": [],
+ "x": [
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2127771724003553752",
+   "texto": "Last week, we revealed TabPFN-4 to the public, today it’s officially out!\n\nLarge tables have long belonged to gradient-boosted trees.\n\nEarlier tabular foundation models struggled there: doubling the rows meant quadrupling the inference time.\n\nWith the new architecture, inference grows subquadratically, and TabPFN-4 ranks first by a large margin on BeyondArena's datasets with more than 100,000 rows.\n\nTabPFN-4 is the first tabular foundation model that can use 10 million rows as context in a single forward pass, unlocking new prediction workflows across industries.\n\nWe couldn’t be prouder of the",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2127315058774671711",
+   "texto": "Your agents can reason. Can they predict?\n\nOur very own @tuanacelik is running a workshop at AI Dev NYC on building predictive agents with tabular foundation models, with a first look at our latest models. Real tables, grounded answers.\n\nShe's on Tuesday 1 Dec at Chelsea Piers. If you're in New York, come say hi!",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/probabl_ai/status/2127801975253438957",
+   "texto": "✅ Validation is the bottleneck in agentic data science. Agents can generate pipelines in seconds, but speed without methodology can produce silent errors and unreliable results.",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/probabl_ai/status/2127801972166430965",
+   "texto": "Here’s a sneak peak of two trends they discuss:\n\n🚀 The downloads of core #Python libraries for #datascience are skyrocketing: @scikit_learn  was downloaded +2B times in the past year, a 94% increase on the previous year. The evidence suggests that agents are driving this boom.",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/superdatasci/status/2127794855313055753",
+   "texto": "Dr. @GaelVaroquaux  (co-creator of scikit-learn, CSO at Probabl) tells @JonKrohnLearns why tabular data still drive most enterprise value, how his open TabICLv2 beats tuned gradient-boosted trees, why validation is the bottleneck, and how agents stumble at data science.\n\nWatch the episode here: https://superdatascience.com/1049",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/probabl_ai/status/2127801968718401955",
+   "texto": "🎙️ @GaelVaroquaux  Varoquaux is back on the #SuperDataScience Podcast with @JonKrohnLearns, this time for a conversation about the state of #TabularAI and how data science is changing in the age of #AgenticAI.",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/GaelVaroquaux/status/2127851230064005407",
+   "texto": "I had a fun podcast conversation about data science & tabular AI in an agentic world;\n\nI do go off track 😀: ”It’s not just ‘I have a hammer, running around the office I’m finding all kinds of nails.’ That can be lots of fun, but it doesn’t automatically drive results”",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "emilygsands",
+   "url": "https://x.com/emilygsands/status/2127904869554233488",
+   "texto": "Still early innings, but people are trusting agents with more of their lives, including shopping. Agentic commerce on @link took off over BFCM: past a $1B run rate and 115x Sept 1 levels. 41% of BFCM agent shoppers were first-timers, and retail overtook travel as the top category.",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2127818033737461820",
+   "texto": "Tempo is now second only to Ethereum in ramp volume.\n\nThe real-world users are coming.",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2127745034552279530",
+   "texto": "The @Brainfoodxyz team threw a VIP end-of-year mixer with our friends @tryramp last week.\n\nComplete with custom fingerboards 🛹 and the Brainfood times 📰",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2127740210632962332",
+   "texto": "Fascinating to see how hard the personal agents are trying to make this Black Friday / Cyber Monday their breakout year.\n\nAnd the consumer reaction appears to be: \"meh\"",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2127690410004984093",
+   "texto": "Having instinct in WhatsApp is op.\n\nI'm defaulting to it instead of Muse because I'm a big WhatsApp Web user.",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/RayBuckton/status/2127514452568183015",
+   "texto": "Who do you follow if you're tryna learn about RWA and asset tokenization? 🤔 \n\n(Hint: it's all of them 😉)\n\n@RWAFoundation_ @RayBuckton @ZeusRWA @steinRWA @ScofieldOnchain @wallycollection @RwaLlama @tokenterminal @alphacyl @HarryTran_RWA @happytokenizing @borjaneira_ @carlosdomingo @tomwanhh @RefractionRWA @mcagney @MBTannenbaum @chriseyin @rleshner @theRWAguy @diegoxyz @syrupsid @RWA_xyz @pan_teo_",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2127480106629390724",
+   "texto": "Creator in residence with deep operating background is the new meta",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2127449148999753926",
+   "texto": "While the Americans were away the Europeans did play!",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/JBSDC/status/2127385443599519915",
+   "texto": "A few things happened:\n1) tech supplanted finance as the major enemy on the left \n2) smaller community banks are again regarded laudably and without concern \n3 its been a long time since 2008 \n4) funding dried up for finreg nonprofits in 19 and really fell off after 24",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2127372007054487917",
+   "texto": "PSA. The quad extension machine at the gym is not a comfy seat to doomscroll and avoid working out from",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/Sikes_/status/2127117585103597644",
+   "texto": "Two words: operating leverage \n\nBoth grew revenue almost 3x over the last 5 years, but HOOD grew expenses 2.1x while IBKR grew expenses just 1.7x.\n\nEven more true over the last year: for every dollar of added revenue vs. last year, Robinhood added $0.63 in costs. IBKR added just $0.16 (!)\n\nResult: \n- 78% operating margins for IBKR vs\n- 44% for HOOD\n\nIBKR has ~40% more revenue but 2.5x the operating income.",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/gaspardlezin/status/2127119840330822055",
+   "texto": "i checked 8 fintechs against their 2021 listing price\n\n> 5 still trade above it\n> @RobinhoodApp +79% (peaked at +301% in oct 2025)\n> @nubank +43%, @SoFi +34%, @Affirm +26%, @Wise +12%\n> @dLocalPayments -39%, @coinbase -57%\n> @marqeta -84%, and they did a 1-for-4 reverse split",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2127329693250593026",
+   "texto": "Revolut is launching its first UK ATMs at London City Airport.\n\nI know what you're thinking. Why does this matter? Well, they're not regular ATMs...\n\nIts ATMs in Spain handed out 70,000+ debit cards in their first year 😳\n\n---\n\nRevolut is installing 10 machines across arrivals and departures. It becomes the only ATM provider in the airport. These aren't normal ATMs; they dispense cards too.\n\n- GBP withdrawals are fee-free for everyone, including people who bank elsewhere\n\n- New and existing customers can collect a physical debit card from the machine and link it in the app\n\n- More central Londo",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2127323009585238466",
+   "texto": "AI and commerce is still a funnel story not a payments story\n\nAI visitors stayed 84% longer and were 61% more likely to add to cart.",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2127308972176691660",
+   "texto": "Great question",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/charliebilello/status/2127070083205767418",
+   "texto": "YouTube now accounts for more US television viewing time (14.2%) than Disney, Amazon Prime Video, Peacock and Paramount combined (13.7%).\n\nWhile Hollywood has been spending billions of dollars fighting the streaming wars, Google has been quietly winning the battle for attention.",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/nassyweazy/status/2127080836038382004",
+   "texto": "Two things are happening:\n(1) Tokenized MMFs and other yield bearing assets are eating more of the stablecoin supply \"at rest\"\n(2) Stablecoin velocity (and therefore utility) is drastically increasing meaning that a smaller amount of money can be used to derive greater value",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/bruno_munhoz/status/2127061079951872338",
+   "texto": "BREAKING NEWS 🚨 :\n\n@muse placed 53% of all AI agent orders last week\n\nGrok @bot 19%, just edging ChatGPT at 18%\n\nAgent orders this Cyber Week are 113x last year\n\nAre you still doing your own shopping?\n\nhttps://mlq.ai/news/metas-muse-places-53-of-ai-agent-orders-as-grok-edges-chatgpt/",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2126962537044324606",
+   "texto": "Anthropic is out here incentivizing companies to stay below 150 people with pricing",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2126961102567182706",
+   "texto": "None of these numbers have a baseline volume figure yet. \n\nWhich says a lot.",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127856657275191345",
+   "texto": "Jeff Bezos monitors the situation, and then comes out of nowhere and drops Amazon Ergo, the best open-source model in the world.\n\nLegend.",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127875777332965793",
+   "texto": "@JeffBezos 🫡",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127831304087773395",
+   "texto": "AI is amazing, and I use it every day. But just because technology makes a skill less necessary doesn't make developing that skill less valuable.\n\n→ We don't lift weights because forklifts haven't been invented. We lift them to build strength.\n\n→ We don't learn mathematics because calculators are unreliable. We learn it to develop logical reasoning.\n\n→ We don't write essays because we're short of written content. We write them to learn how to structure our thoughts and develop critical thinking.\n\n→ We don't learn history because Google doesn't exist. We learn it to understand the world around ",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127777356458672304",
+   "texto": "WHOA: OpenAI is struggling to raise $20B.\n\nPer the FT, citing half a dozen people with knowledge of the matter:\n\n> In September, it aimed for $30B at a valuation of at least $1.4T\n> Tepid demand forced a cut to up to $20B at $1.25T, with more time for investors to commit\nOperating losses, including stock-based comp, were about $13.5B last quarter, versus $567M at Anthropic\n> The IPO has slipped to the first half of next year\n> One adviser to wealthy clients said not a single one wanted in\n\nMeanwhile, Anthropic $ANT banked more than $100B in the largest IPO ever. As one investor in both put it:",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127748642236690572",
+   "texto": "Unpopular opinion: Anthropic stopping training their next AI model could show 2 things.\n\n> They don’t have the necessary capital (even after the record IPO)\n\n> They are this confident in their lead.\n\nOr both.",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127668409873690954",
+   "texto": "Cursor is now officially Grok Build.\n\nCursor's story remains one of the wildest ones in tech ever:\n\n→ 4 MIT students start a side project in 2022 (initially for CAD/mechanical engineering)\n→ Pivot hard and create Cursor, the AI coding tool that developers love and & helped popularise vibe coding\n→ Hit a $10B valuation\n→ Decide copilots aren’t enough, so they move into agentic AI teammates & their own models\n→ Need massive compute to compete with OpenAI & Anthropic\n→ Meanwhile xAI is losing the coding race\n→ Elon realizes catching up could take years, so he skips the line & buys Cursor for $60B",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127499311994794065",
+   "texto": "This former OpenAI researcher just said Elon and Sam are not in it for the money.\n\nWill DePue, 23, has sat with both men.\n\nHe says they are competitive, want to win, and want to bring the singularity in safely.\n\nThey got into this because they loved it.",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127421548961177634",
+   "texto": "Wild: Anthropic CEO Dario Amodei just confirmed that the AI giant has delayed training its next frontier AI model by at least 6 weeks.\n\nOne of the world's leading AI labs is deliberately slowing down over fears that AI could soon improve itself faster than humans can control it\n\nIn the middle of the most competitive AI race in history, Anthropic is hitting the brakes.\n\nThe company is now:\n\n→ Postponing its next frontier model training until at least January 2027.\n→ Moving 100+ employees from AI capabilities to safety and security.\n→ Pausing some frontier model releases until safeguards improve",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127399087364255767",
+   "texto": "\"That's called investing. Just for the record.\"\n\nJeff Bezos, cutting in when Liz Hoffman at Semafor said Amazon's early losses were \"subsidized by shareholders.\"\n\nHis read on AI: in the early innings, the good, the bad, and the ugly all get funded.\n\nThen the market starts to disproportionately invest in the better ideas, and he thinks that's starting now.\n\nEvery boom funds everything before it funds the winners. The money that matters is the money that survives the sorting.",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127352623065935986",
+   "texto": "In 2024, Leopold Aschenbrenner pitched a fund with \"way more situational awareness than any of the people who manage money in New York.\"\n\nHis math: if AGI were priced in tomorrow, maybe 100x, and probably way more because of the sequencing and capital.\n\nTwo years on, his new letter calls 2027 a 3x year and puts the labs north of $1T in combined revenue run rate.\n\nYet, the market still prices AI like a product cycle.\n\nIn an AGI world, the scarcest asset is seeing it before everyone else does.",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127273405246214567",
+   "texto": "Rick Rubin on why AI could make human creativity more valuable than ever:\n\n“The prompt is where the creativity is. It's not in the drawing. It's not in the finished movie. It's in the prompt.”\n\nRubin uses two brilliant examples: Alfred Hitchcock and Wes Anderson.\n\nBoth directors visualize their movies frame by frame before the actors even step on set. The creative vision already exists before the execution begins.\n\nAI now gives millions of people a similar opportunity.\n\nYou no longer need to master Photoshop to express a visual idea, learn to code to build software, or operate a camera to brin",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127163013723787347",
+   "texto": "Signal founder Moxie Marlinspike just made the best case I've seen for why LLMs may not break RSA anytime soon.\n\n> Big breakthroughs often come from connecting fields. Fermentation research helped Lister prevent surgical infections, and Shannon applied abstract logic to electrical switches.\n\n> That used to be rare, because knowledge is fragmented and people are specialized.\n\n> LLMs can draw on more specialties than any human, and his sense is that this explains part of the new AI math results.\n\n> Factoring is simple to state, has been studied for centuries, and has had decades of crypto incent",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127129201115336956",
+   "texto": "Fields Medalist Terence Tao says math now has an 800-pound gorilla in its midst.\n\nIt's much better funded and very good at solving open problems, but at least for now it can't explain the solutions.\n\nHuman math is a hike to the waterfall. Current AI is a helicopter with no windows. You land, take the Instagram shot, and go home.\n\nAI can now reach the answer. Understanding still takes the hike.",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127078892699787595",
+   "texto": "One of the world's top cryptographers on how to put cryptography on the right foundations in the age of AI:",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127039293822546393",
+   "texto": "Scott Aaronson says we should think seriously about AI finding a break in widely used cryptography within the next year or two.\n\nHe doesn't believe P equals NP.\n\nThe more plausible path is a fast classical algorithm for factoring or elliptic-curve cryptography.\n\nHe also pointed out that OpenAI's almost 400 papers on open math problems covered nearly every area except cryptography, and said that wasn't an accident.\n\nIf someone breaks RSA or Bitcoin, the parties to notify are the entire world.",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2126983970097139996",
+   "texto": "Not really surprising because it's all about incentives.\n\nRevolut recently cut AI coding costs by 90% while making its 2,000 engineers dramatically more productive.\n\n→ 90% lower AI costs, after moving from Anthropic and OpenAI APIs to a self-hosted, open-weight GLM model.\n→ 70% shorter development lead times, after engineers stopped rationing their AI usage.\n→ $0.30 per million tokens, powered by just 56 Nvidia B200 GPUs serving roughly 2,000 engineers.\n\nThe fascinating part?\n\nRevolut already had access to some of the best AI coding agents. But giving engineers expensive models didn't meaningf",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2126950189478924593",
+   "texto": "Google DeepMind's Ege Erdil doesn't expect superintelligence in the next two years.\n\nHis reason is that labs will hit too many serious internal incidents once they use these models for AI research.\n\nThe speed limit on AI may be whether labs can trust their own models.\n\nIn other words, boring failures could delay superintelligence more than any dramatic one.",
+   "data": "2026-11-29"
+  },
+  {
+   "perfil": "FrankRHutter",
+   "url": "https://x.com/FrankRHutter/status/2127774383083004314",
+   "texto": "Today we're releasing TabPFN-4. 🚀\n\nWhen we published the first TabPFN, it worked on datasets of up to 1000 rows. Many people told us foundation models for tables would never scale to large data. Today I'm proud that TabPFN-4 is the first tabular foundation model that can use 10 million rows as context in a single forward pass.\n\nWhat's new:\n📈 Inference time grows subquadratically as row count increases.\n⚡ It's 100 times faster than TabPFN-3.5.\n🏆 It ranks first by a large margin on BeyondArena's datasets with more than 100,000 rows.\n\nFor a decade, predictions on large tables were dominated by gr",
+   "data": "2026-12-01"
+  }
+ ],
+ "reddit": [],
+ "falhas": [
+  "arXiv (all:\"tabular foundation model\"): HTTPError",
+  "arXiv (all:\"transaction\" AND all:\"foundation model\"): HTTPError",
+  "arXiv (all:\"event sequence\" AND (all:bank OR all:financial)): HTTPError",
+  "arXiv (all:\"credit scoring\" AND (all:transformer OR all:LLM)): HTTPError",
+  "arXiv (all:fraud AND (all:\"foundation model\" OR all:LLM OR all:agent)): HTTPError",
+  "arXiv (all:\"prior-data fitted\"): HTTPError",
+  "arXiv (all:\"money mule\" OR all:\"authorized push payment\"): HTTPError",
+  "X @innixma: HTTPError",
+  "X @RohanRamanath: HTTPError",
+  "X @rasbt: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/datascience: HTTPError",
+  "Reddit r/fintech: HTTPError"
+ ]
+}

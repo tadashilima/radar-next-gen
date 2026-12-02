@@ -1,5 +1,57 @@
 [
   {
+    "id": "2026-12-02",
+    "data": "2026-12-02",
+    "titulo": "TabPFN-4 chega com contexto de 10 milhões de linhas",
+    "destaque": "A Prior Labs lançou o TabPFN-4, que usa até 10 milhões de linhas como contexto e lidera tabelas grandes no BeyondArena. Resultados são do fornecedor, mas atacam a principal objeção de escala frente a GBMs.",
+    "resumo": [
+      "TabPFN-4: inferência subquadrática, 100x mais rápido que o 3.5",
+      "NVIDIA mapeia transaction foundation models em bancos e pagamentos",
+      "Podcast: validação é o gargalo de agentes em data science"
+    ],
+    "itens": [
+      {
+        "titulo": "TabPFN-4 é lançado: 10 milhões de linhas de contexto e inferência subquadrática",
+        "url": "https://x.com/FrankRHutter/status/2127774383083004314",
+        "fonte": "x",
+        "tema": "tabular",
+        "sinal": "alto",
+        "data": "2026-12-01",
+        "porque": "Segundo os autores, o modelo fica em 1º lugar em tabelas com mais de 100 mil linhas no BeyondArena e é 100x mais rápido que o TabPFN-3.5. Se confirmado de forma independente, remove a principal objeção (escala) a tabular foundation models em bases de crédito e fraude."
+      },
+      {
+        "titulo": "Prior Labs detalha TabPFN-4: fim da barreira de escala para tabelas grandes",
+        "url": "https://x.com/prior_labs/status/2127771724003553752",
+        "fonte": "x",
+        "tema": "tabular",
+        "sinal": "medio",
+        "data": "2026-12-01",
+        "porque": "Reforça que a inferência deixa de crescer quadraticamente com as linhas. Vale rodar benchmark próprio contra GBMs antes de qualquer decisão; os números são do fornecedor."
+      },
+      {
+        "titulo": "NVIDIA: instituições financeiras convergem para transaction foundation models próprios",
+        "url": "https://blogs.nvidia.com/blog/financial-institutions-transaction-foundation-models/",
+        "fonte": "blog",
+        "tema": "transacional",
+        "sinal": "medio",
+        "data": "2026-12-01",
+        "porque": "Reúne casos de Stripe, Visa, Mastercard e Revolut (PRAGMA); os ganhos citados são autodeclarados. Útil como mapa do mercado para quem avalia construir ou comprar."
+      },
+      {
+        "titulo": "Gaël Varoquaux: TabICLv2 supera GBMs ajustados e validação é o gargalo de agentes em data science",
+        "url": "https://x.com/superdatasci/status/2127794855313055753",
+        "fonte": "podcast",
+        "tema": "agentes",
+        "sinal": "baixo",
+        "data": "2026-12-01",
+        "porque": "Visão de um dos criadores do scikit-learn sobre tabular AI e agentes: velocidade sem metodologia gera erros silenciosos, ponto relevante para modelagem assistida por LLM."
+      }
+    ],
+    "perguntas": [
+      "Vale reavaliar TabPFN-4 contra GBMs em bases de fraude com mais de 1M de linhas?"
+    ]
+  },
+  {
     "id": "2026-12-01",
     "data": "2026-12-01",
     "titulo": "Dia calmo: só um evento de tabular foundation models",

@@ -1,16 +1,17 @@
 {
-  "data": "2026-12-01",
+  "data": "2026-12-02",
   "novidade": true,
-  "titulo": "Dia calmo: só um evento de tabular foundation models",
-  "destaque": "Sem novidade de peso nas últimas 48h; a Prior Labs antecipa um primeiro olhar em seus modelos mais recentes no AI Dev NYC.",
-  "itens_novos": 1,
+  "titulo": "TabPFN-4 chega com contexto de 10 milhões de linhas",
+  "destaque": "A Prior Labs lançou o TabPFN-4, que usa até 10 milhões de linhas como contexto e lidera tabelas grandes no BeyondArena. Resultados são do fornecedor, mas atacam a principal objeção de escala frente a GBMs.",
+  "itens_novos": 4,
   "principal": {
-    "titulo": "Prior Labs faz workshop sobre agentes preditivos com tabular foundation models no AI Dev NYC",
-    "url": "https://x.com/prior_labs/status/2127315058774671711"
+    "titulo": "TabPFN-4 é lançado: 10 milhões de linhas de contexto e inferência subquadrática",
+    "url": "https://x.com/FrankRHutter/status/2127774383083004314"
   },
   "fontes_com_falha": [
-    "X: FrankRHutter, autogluon, RohanRamanath, nubank, LinasBeliunas, rasbt, NeoSpaceAI (HTTPError)",
-    "Reddit: r/MachineLearning, r/datascience, r/fintech (HTTPError); reddit vazio na coleta",
-    "arXiv e GitHub vazios na coleta; WebSearch sem resultado útil para NeoSpace LDM"
+    "arXiv: todas as 7 consultas com HTTPError",
+    "X: @innixma, @RohanRamanath, @rasbt com HTTPError",
+    "Reddit: coleta vazia (r/MachineLearning, r/datascience, r/fintech); WebSearch sem acesso útil",
+    "WebSearch sem resultados relevantes para NeoSpace LDM"
   ]
 }

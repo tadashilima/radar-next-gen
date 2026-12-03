@@ -1,17 +1,14 @@
 {
-  "data": "2026-12-02",
-  "novidade": true,
-  "titulo": "TabPFN-4 chega com contexto de 10 milhões de linhas",
-  "destaque": "A Prior Labs lançou o TabPFN-4, que usa até 10 milhões de linhas como contexto e lidera tabelas grandes no BeyondArena. Resultados são do fornecedor, mas atacam a principal objeção de escala frente a GBMs.",
-  "itens_novos": 4,
-  "principal": {
-    "titulo": "TabPFN-4 é lançado: 10 milhões de linhas de contexto e inferência subquadrática",
-    "url": "https://x.com/FrankRHutter/status/2127774383083004314"
-  },
+  "data": "2026-12-03",
+  "novidade": false,
+  "titulo": "",
+  "destaque": "",
+  "itens_novos": 0,
+  "principal": {},
   "fontes_com_falha": [
-    "arXiv: todas as 7 consultas com HTTPError",
-    "X: @innixma, @RohanRamanath, @rasbt com HTTPError",
-    "Reddit: coleta vazia (r/MachineLearning, r/datascience, r/fintech); WebSearch sem acesso útil",
-    "WebSearch sem resultados relevantes para NeoSpace LDM"
+    "Coleta de 2026-12-03 ausente: usada a de 2026-12-02",
+    "arXiv: 7 buscas com HTTPError na coleta",
+    "X: @innixma, @RohanRamanath e @rasbt com HTTPError",
+    "Reddit: sem cobertura (coleta vazia; WebSearch sem threads)"
   ]
 }

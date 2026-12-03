@@ -1,0 +1,460 @@
+{
+ "gerado_em": "2026-12-03T12:36:16+00:00",
+ "janela_dias": 3,
+ "arxiv": [
+  {
+   "titulo": "Supporting Time Series and Tabular Foundation Models in BigQuery",
+   "url": "http://arxiv.org/abs/2612.03125v1",
+   "data": "2026-12-02",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Traditional database machine learning (DBMS-ML) systems rely on task-specific model training, which introduces operational complexity, resource-intensive training phases, and artifact-management overhead. Foundation Models (FMs) for time series (e.g., TimesFM) and tabular data (e.g., TabFM) enable training-free SQL inference -- via zero-shot forecasting and in-context learning -- directly on database tables. However, integrating multi-hundred-million-parameter models into a distributed query engine like BigQuery presents severe challenges in worker memory consumption, quadratic O(n^2 + nm^2) attention complexity, and distributed execution alignment. In this paper, we present the design and p"
+  },
+  {
+   "titulo": "Integrating Surface Observations and Numerical Weather Prediction Guidance for Wind Gust Nowcasting Using a Tabular Foundation Model",
+   "url": "http://arxiv.org/abs/2612.02711v1",
+   "data": "2026-12-01",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Nowcasting of extreme convective wind gusts remains challenging because of their rapid evolution and highly localized occurrence. Existing approaches generally rely on two complementary sources of predictability: recent surface observations, which capture local atmospheric boundary layer conditions, and numerical weather prediction (NWP) forecasts, which provide forward-looking guidance on the mesoscale and synoptic-scale evolution of the atmosphere. In this study, we develop a hybrid wind gust nowcasting framework based on the Tabular Prior-data Fitted Network (TabPFN), a pretrained foundation model for tabular prediction. The framework uses near-surface observations from the New York State"
+  },
+  {
+   "titulo": "Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems",
+   "url": "http://arxiv.org/abs/2612.02229v1",
+   "data": "2026-12-01",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Large-scale pretraining has enabled foundation models to acquire transferable generative capabilities. Complementing content generation, prediction aims to infer unknown outcomes from observed data and constitutes a fundamental capability of intelligent systems. We present Lattice, a family of tabular foundation models designed as the predictive core of general-purpose predictive systems. Through large-scale synthetic pretraining, Lattice acquires transferable predictive capabilities and adapts to new tasks via in-context learning without fine-tuning. We develop classification and regression models with approximately 10M and 38M parameters. Evaluations on TabArena, TALENT, BeyondArena, and T"
+  },
+  {
+   "titulo": "Tabular Selective Attention",
+   "url": "http://arxiv.org/abs/2612.02222v1",
+   "data": "2026-12-01",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Tabular foundation models (TFMs) predict each test row by attending over a context of labelled training rows, so a prediction is only as good as the set of rows attention averages over. While these models perform well in low-data regimes, current state-of-the-art models employ context curation to generalize over larger datasets. Existing curation methods either sharpen attention with a temperature or shrink the context with nearest-neighbour retrieval. We prove that temperature scaling faces an inherent trade-off: a single scalar must balance suppressing the uninformative tail against preserving the attention mass over the entire informative set. Retrieval avoids this trade-off by explicitly"
+  },
+  {
+   "titulo": "Foundation models for predicting human responses: When are they useful, and how do they compare with conventional models?",
+   "url": "http://arxiv.org/abs/2612.01226v1",
+   "data": "2026-12-01",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Psychological research increasingly involves predicting behavior and psychological characteristics. Conventional models, such as regression and machine-learning models, depend on human data on the outcome collected within the current study and have difficulty using text directly. Foundation models, which are trained on large external datasets, can predict with small samples or with no human data on the outcome, and can use text directly. Here we provide a practical guide to tabular foundation models and large language models (LLMs) for psychological research. Using life satisfaction as a running example, we describe the steps by which each model family produces a prediction and contrast them"
+  },
+  {
+   "titulo": "Neural Engineering with Weight-Space Programming: Efficient Tabular Predictors Built by LLMs",
+   "url": "http://arxiv.org/abs/2612.01168v1",
+   "data": "2026-12-01",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Tabular foundation models (TFMs) are the most accurate tabular predictors, but they pay for this accuracy at every prediction: each query conditions on the training data again, and the data, or a cache derived from them, must ship with the model. Cheaper predictors, such as tree ensembles and distilled networks, give up accuracy, and all of them set their parameters by optimisation. We ask whether a small predictor obtained without optimisation can strike a better balance. We propose CoreTab, a weight space programming (WSP) framework in which a general-purpose large language model (LLM) agent engineers every weight of a sparse ReLU network from the training data, under a contract that forbi"
+  },
+  {
+   "titulo": "Fairness Labels on Synthetic Tables: The Causal Graph Sets the Price of Parity",
+   "url": "http://arxiv.org/abs/2612.00911v1",
+   "data": "2026-12-01",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "An organization that cannot share sensitive records can share a synthetic table instead, and recent causal generators let the publisher make this release fair by cutting edges of the graph the generator follows, as DECAF introduced for one GAN. The property travels with the table: every model trained on the release inherits the fairness, and the people those models decide about do too. But the publisher chooses the graph and declares which features are admissible once, for every downstream use, and nothing in the table records those choices or what accuracy the cut spent. How costly such a cut is, what sets its price, and what the fairness label on a table claims to a recipient who will neve"
+  },
+  {
+   "titulo": "QDMAC: Query-Distribution Mask-Aligned Context for TabPFN",
+   "url": "http://arxiv.org/abs/2612.00821v1",
+   "data": "2026-12-01",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Tabular foundation models accept missing values, but their labeled context may remain fully observed when deployment batches have unavailable feature panels. We introduce the Query-Distribution Mask-Aligned Context (QDMAC), a training-free tabular prior-data-fitted network (TabPFN) transformation that aligns context masks with an unlabeled query batch. QDMAC uses query masks but never query values or labels, assigns masks within label strata to avoid label shortcuts, and requires one TabPFN call. Under heterogeneous panel dropout, QDMAC reduced log loss relative to native TabPFN on seven of eight datasets in a frozen confirmatory study (median gain 0.0491 nats; two-sided exact Wilcoxon p = 0"
+  },
+  {
+   "titulo": "Verifiable Tabular Foundation Models",
+   "url": "http://arxiv.org/abs/2612.00649v1",
+   "data": "2026-12-01",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "With the increasing ubiquity of AI systems comes the need for more robust guarantees with respect to those deployed systems. Cryptographic primitives such as Verifiable Computation are appropriate tools for certifying critical properties about deployed services in general. In this work, we demonstrate for the first time that Tabular Foundation Models (TFMs) can be subjected to Verifiable Computation techniques while maintaining practical performance levels. More precisely, our prototype proves correct classification in the order of seconds. To achieve this, we build off of TabPFN v2, an open-weight TFM, and design an efficient SNARK system to prove its correct execution. Practical efficiency"
+  },
+  {
+   "titulo": "ScamWeb: A Multimodal Benchmark for Grounded Understanding of Cyber-enabled Fraud Webpages",
+   "url": "http://arxiv.org/abs/2612.01254v1",
+   "data": "2026-12-01",
+   "query": "all:fraud AND (all:\"foundation model\" OR all:LLM OR all:agent)",
+   "resumo": "Rampant cyber-enabled fraud has escalated into a severe global public-safety crisis, causing massive economic losses and grave threats to social stability. Existing public datasets primarily focus on narrow forms of online fraud, such as phishing or brand impersonation, and typically provide coarse labels, which hinders comprehensive understanding of cybercrime in the real world. We present ScamWeb, a high-quality multimodal and multilingual benchmark for cyber-enabled fraud webpages. It contains over 10,000 curated webpages covering 25 cyber-enabled fraud subtypes, each including full-page screenshots and audited MHTML evidence. In particular, 3,416 fraudulent webpages are annotated with bo"
+  }
+ ],
+ "huggingface": {
+  "papers": [
+   {
+    "titulo": "Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents",
+    "url": "https://huggingface.co/papers/2611.31891",
+    "data": "2026-11-23",
+    "resumo": "Training capable omni video agents requires more than diverse question-answer pairs: agents must learn to reliably find, connect, and correct task-relevant evidence in omni-setting. However, we argue that existing data pipelines provide limited control over task-relevant evidence and weak supervision for these capabilities. In this work, we present Open OmniCoach, a new framework for evidence-seeking omni video agents. It contains a high-quality dataset, OmniCoach-240K, and a new agentic reinforcement learning (RL) method, Step-Level Evidence-Guided Policy Optimization (SEPO). For the former, OmniCoach-240K comprises 248.2K interaction trajectories, including 230.7K multi-span trajectories a"
+   },
+   {
+    "titulo": "Policy-Constrained Causal Repair for Tool-Using Agents",
+    "url": "https://huggingface.co/papers/2612.00565",
+    "data": "2026-11-29",
+    "resumo": "A tool call can follow every policy rule and still cause harm. After a payment times out, an authorized retry can charge the customer twice. We introduce Policy-Constrained Causal Repair, a guardrail that evaluates multi-step recovery plans rather than isolated calls. It discards any plan that can violate policy on any branch, uses randomized logs to bound all candidate risks simultaneously so guarantees survive selection, and enforces the closest certified plan across subsequent turns. Across exact environments, our certificates achieve a 0% false-certification rate, while plan enforcement prevents the 3.7times-7times risk violations of single-call approvals. On 600 paired held-out telecom "
+   },
+   {
+    "titulo": "Agentic Group Evolution For Frontier Scientific Discovery",
+    "url": "https://huggingface.co/papers/2612.00750",
+    "data": "2026-11-30",
+    "resumo": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds on. With ten agents on a model available through a public API, Group Evolution ranks first on TCSExam-Lite, a benchmark of theoretical computer science research, and finds a transaction scheduling program whose makespan is below the best published result. Beyond benchmarks, Group Evolution designed a"
+   },
+   {
+    "titulo": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+    "url": "https://huggingface.co/papers/2612.01881",
+    "data": "2026-11-30",
+    "resumo": "Most AI agent benchmarks test agents in single-actor settings. If an agent calls tools and closes a ticket, it passes. Production enterprise systems behave differently. An agent can satisfy a user's request while breaking the database, such as duplicating a refund after a network timeout, overwriting a concurrent security patch, or acting on a frozen account. To solve this problem, we introduce EnterpriseSim, an open-source, PostgreSQL-based gym of 83 tasks (30 single-incident, 53 with 2+ hazards) across six connected departments. It injects ambiguous timeouts, runs four live background worker bots over shared records, evaluates SQL state directly without LLM judges, and replays every run de"
+   }
+  ],
+  "modelos_prior_labs": []
+ },
+ "github": [],
+ "x": [
+  {
+   "perfil": "FrankRHutter",
+   "url": "https://x.com/FrankRHutter/status/2127774383083004314",
+   "texto": "Today we're releasing TabPFN-4. 🚀\n\nWhen we published the first TabPFN, it worked on datasets of up to 1000 rows. Many people told us foundation models for tables would never scale to large data. Today I'm proud that TabPFN-4 is the first tabular foundation model that can use 10 million rows as context in a single forward pass.\n\nWhat's new:\n📈 Inference time grows subquadratically as row count increases.\n⚡ It's 100 times faster than TabPFN-3.5.\n🏆 It ranks first by a large margin on BeyondArena's datasets with more than 100,000 rows.\n\nFor a decade, predictions on large tables were dominated by gr",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2128104420248547823",
+   "texto": "When TabPFNv2 was published in Nature in January 2025, the paper was called \"Accurate predictions on small data with a tabular foundation model\". It took up to 10,000 rows.\n\nLess than 2 years later, TabPFN-4 takes 10 million. A thousand times more, still in a single forward pass.\n\nThat means a bank's whole loan book, an insurer's full claims history, or a store-level sales table can go in as is: no subsampling, no manual preprocessing.\n\nSmall data is where we started. Real enterprise-scale data is what we built TabPFN-4 for.",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2128104433263505547",
+   "texto": "Try it on your data: https://qr.priorlabs.ai/tabpfn4-launch-xs02\nRead more in our blog post here: https://qr.priorlabs.ai/tabpfn4-launch-xs01",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2127771724003553752",
+   "texto": "Last week, we revealed TabPFN-4 to the public, today it’s officially out!\n\nLarge tables have long belonged to gradient-boosted trees.\n\nEarlier tabular foundation models struggled there: doubling the rows meant quadrupling the inference time.\n\nWith the new architecture, inference grows subquadratically, and TabPFN-4 ranks first by a large margin on BeyondArena's datasets with more than 100,000 rows.\n\nTabPFN-4 is the first tabular foundation model that can use 10 million rows as context in a single forward pass, unlocking new prediction workflows across industries.\n\nWe couldn’t be prouder of the",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/probabl_ai/status/2127801975253438957",
+   "texto": "✅ Validation is the bottleneck in agentic data science. Agents can generate pipelines in seconds, but speed without methodology can produce silent errors and unreliable results.",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/probabl_ai/status/2127801972166430965",
+   "texto": "Here’s a sneak peak of two trends they discuss:\n\n🚀 The downloads of core #Python libraries for #datascience are skyrocketing: @scikit_learn  was downloaded +2B times in the past year, a 94% increase on the previous year. The evidence suggests that agents are driving this boom.",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/superdatasci/status/2127794855313055753",
+   "texto": "Dr. @GaelVaroquaux  (co-creator of scikit-learn, CSO at Probabl) tells @JonKrohnLearns why tabular data still drive most enterprise value, how his open TabICLv2 beats tuned gradient-boosted trees, why validation is the bottleneck, and how agents stumble at data science.\n\nWatch the episode here: https://superdatascience.com/1049",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/probabl_ai/status/2127801968718401955",
+   "texto": "🎙️ @GaelVaroquaux  Varoquaux is back on the #SuperDataScience Podcast with @JonKrohnLearns, this time for a conversation about the state of #TabularAI and how data science is changing in the age of #AgenticAI.",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/GaelVaroquaux/status/2127851230064005407",
+   "texto": "I had a fun podcast conversation about data science & tabular AI in an agentic world;\n\nI do go off track 😀: ”It’s not just ‘I have a hammer, running around the office I’m finding all kinds of nails.’ That can be lots of fun, but it doesn’t automatically drive results”",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2128420876261695923",
+   "texto": "Agentic Commerce underwhelmed this Black Friday.\n\nThat's not the point.\n\nAll of this has happened before. https://x.com/i/article/2128390164041039872",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/TokenizedPod/status/2128419218555121917",
+   "texto": "Host @sytaylor argues Europe should make the euro an attractive, liquid 24/7 currency rather than focus so heavily on sovereignty.⁣\n⁣\n\"I believe that entrepreneurship is environmental.\"⁣\n⁣\n\"You and I were hanging around level 39 back in 2015, and you just could bounce off people who were building things.\"⁣\n⁣\n\"I think in Europe, you've gotta make an environment that is conducive to creating entrepreneurs and allowing entrepreneurial activity at wholesale level, not at building a new challenger bank.\"⁣\n⁣\n\"We need large scale initiatives, and we need banks to kinda fund them as well.\"⁣\n⁣\nEurope h",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/peter/status/2128213699576094781",
+   "texto": "Maybe agentic commerce skeptics like the @nytimes should read their own archives that speculated the Internet would never take off, or put newspapers out of business, or see e-commerce at scale...",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/varunsrin/status/2128215575222776085",
+   "texto": "Cyclops is an agentic reviewer we built to secure Tempo. \n\nIt orchestrates an array of frontier models with different personas to search for specific blockchain vulnerabilities. \n\n@0xtanishk's hypothesis was that this combined with domain specific tools and context would help frontier agents find even more bugs. \n\nAfter Cyclops was fully rolled out at Tempo, external audits have had 80% fewer findings.  More details below.",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/jevgenijs/status/2128264156885475479",
+   "texto": "JPMorgan Chase Bank, N.A.*, earned $50B in 2025. That is one in every six dollars of profit made by all 4,400+ US banks insured by the FDIC.\n\n* The bank, not the holding company",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/malleshpai/status/2128228964502266305",
+   "texto": "https://x.com/i/article/2128145324002713601",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/dankrad/status/2128229127874380187",
+   "texto": "Tempo is the most prepared blockchain for quantum computers and AI.\n\nConfigurable accounts = Cryptographic agility\nAccounts where users can add and remove keys and configure multisigs are a must in a world with fast changing crypto landscape.\nIt's not good enough to leave this to the smart contract layer. A native solution means\n - Not having to trust a multisig contract plus infrastructure\n - Not having to trust signature verification smart contracts\n - Upgradable with the protocol rather than depending on smart contract upgrades (which have their own trust problems)\n - Easy to set up for Nor",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2128244020346536310",
+   "texto": "Skepticism is appealing to a large swathe of the population \n\nEven if in the long run it ends up being kinda silly.",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/tempo/status/2128237477966028909",
+   "texto": "Neobanks and fintechs on Tempo can offer eligible users 750+ US stocks and ETFs through Dinari:",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/gakonst/status/2128207469528899836",
+   "texto": "https://x.com/i/article/2128206405706600449",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/soupsranjan/status/2128169523648082347",
+   "texto": "We just pulled our Black Friday data at Sardine:\n\nFor our digital-first merchants only, Black Friday saw a 20% jump in agentic shopping compared to the Friday before.\n\nWhat’s wild is Muse came out just this September, with the other competing agents right around then too. Seeing substantial holiday traffic just 2 months later makes me think the jump from this Black Friday to Black Friday 2027 is going to look astronomical.\n\nA couple other stats surprised me:\n\n- 68% of agent sessions came from Muse (and 94% of those were on ticketing platforms)\n- 77% of payments sessions came from ChatGPT-Agent",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/jevgenijs/status/2128141521937469537",
+   "texto": "The best stablecoin news this week came from the largest US banks.\n\nOn Nov 30 the Bank Policy Institute, which speaks for them, sent the Fed a list of asks under the GENIUS Act:\n✔️ Judge a stablecoin by the assets backing it, not as an opaque crypto asset\n✔️ Let compliant stablecoins count as financial collateral\n✔️ Treat some stablecoin issuer deposits as operational deposits\n✔️ Confirm banks can invest in issuers and run a broad range of stablecoin activity\n\nTwo years ago the question was whether banks would touch stablecoins. Now they're asking for the capital treatment to hold them, lend a",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2128162602039886247",
+   "texto": "Still early.\n\nSo much more to do!",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/tempo/status/2127796387178066286",
+   "texto": "Most public chains lack native privacy and controls, so banks turn to isolated ledgers.\n\nOn Tempo, banks can replicate and improve their compliance framework at the token, account, and network level without losing interoperability with the public ecosystem. Here's how it works:",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/borjaneira_/status/2127847995081146708",
+   "texto": "The mere fact that they can't spam your customers' wallets with unwanted tokens is already next-level",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/jevgenijs/status/2127893409906233832",
+   "texto": "Shopify $SHOP just posted its BFCM numbers. Of course I made a chart!\n\nMerchants sold $18.1B over Black Friday Cyber Monday. In 2019 it was $2.9B. That is more than 6x in seven years.",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/jevgenijs/status/2127918043917418694",
+   "texto": "“The central bank said the measure would allow participants to use the so-called FedNow Service to transact with correspondent banks to facilitate the international portion of a cross-border payment, which previously could only include two US banks.”",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/jbahrdestefano/status/2127942520478839222",
+   "texto": "sometimes forget that @column + @Lead_Bank both file quarterly call reports with the FFIEC\n\nthru Q3 '26:\n\nLead\n> $421M rev (+127% YoY)\n> $34M net income\n> $3.1B assets\n> $1.47B last priced Sept '25\n\nColumn\n> $212M rev (+90% YoY)\n> $94M net income\n> $2.3B assets\n> ~$6B rumored (not confirmed)\n\nwhy the gap:\n> payroll is about even ($36M vs $32M) so the margin gap comes from somewhere else\n> Lead's \"other noninterest expense\" is $311M vs $38M at Column (most likely rev share paid back to fintech partners)\n> Lead takes more credit risk: $1.2B in loans + $20M in loss provisions vs $0.4B & $0.5M at ",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2127818033737461820",
+   "texto": "Tempo is now second only to Ethereum in ramp volume.\n\nThe real-world users are coming.",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2127745034552279530",
+   "texto": "The @Brainfoodxyz team threw a VIP end-of-year mixer with our friends @tryramp last week.\n\nComplete with custom fingerboards 🛹 and the Brainfood times 📰",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128444005537185946",
+   "texto": "Unpopular opinion on agentic commerce:\n\nMaybe shopping isn't something that needs to be automated?\n\nMaybe people actually love shopping? \n\nAI agents can definitely buy you flight tickets or book a table, but has anyone really asked if it's a PROBLEM that needs to be solved?",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128425471968788751",
+   "texto": "Jensen Huang's AI policy fits in one line: \"we should accelerate the development of AI.\"\n\nThe Nvidia CEO's reasoning:\n\n> “Capability & safety are one thing\"\n> “A lot of safety comes from capability. And a lot of capability comes from safety\"\n> “Open models is the ultimate democracy of technology\"\n\nIt's the opposite of the slow-down camp (think Dario here), coming from the company whose chips most frontier models are trained on.\n\nIn Jensen's world, the safest AI is the most capable one.",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128383191488626977",
+   "texto": "The greatest storyteller of the 21st century, and Steve Jobs",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128235205240467808",
+   "texto": "Terence Tao, one of the greatest living mathematicians, just told Congress that AI has turned his field upside down.\n\n> He calls AI \"nothing short of a new Industrial Revolution\" for mathematics\n> Long-standing open problems are now being solved by AI agents, often with minimal domain expertise from the humans running them\n> Work that used to take weeks or months can now be done and verified in hours\n\nThe catch, in his words: \"the answers flood in first, but the understanding... is now lagging behind significantly.\"\n\nAnswers just got cheap. Understanding is now the most valuable thing in scien",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128197062194077815",
+   "texto": "What a legend.",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128156248025489568",
+   "texto": "Jeff Bezos 🫡",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128120747616780692",
+   "texto": "The world has just lost a legend. Warren Buffett, the greatest investor of all time, has passed away at the age of 96.\n\nFew people in history have demonstrated the power of patience, discipline, and independent thinking quite like the Oracle of Omaha.\n\nHis life was nothing short of extraordinary:\n\n→ He bought his first stock at 11 and filed his first tax return at 14.\n→ He turned a struggling textile company into Berkshire Hathaway, a $1 trillion+ business empire.\n→ He compounded Berkshire's market value at 19.7% annually for six decades, nearly double the S&P 500's 10.5%.\n→ He amassed a perso",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128075748464324869",
+   "texto": "Will DePue is very confident AGI is on a 4 to 5 year horizon.\n\nThe former OpenAI researcher found NVIDIA chips in Chinese lab model weights.\n\nThe domestic-production argument, he says, only works on a 10 to 30 year timeline.\n\nThat is the fact that should inform the decision.",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127856657275191345",
+   "texto": "Jeff Bezos monitors the situation, and then comes out of nowhere and drops Amazon Ergo, the best open-source model in the world.\n\nLegend.",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127875777332965793",
+   "texto": "@JeffBezos 🫡",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127831304087773395",
+   "texto": "AI is amazing, and I use it every day. But just because technology makes a skill less necessary doesn't make developing that skill less valuable.\n\n→ We don't lift weights because forklifts haven't been invented. We lift them to build strength.\n\n→ We don't learn mathematics because calculators are unreliable. We learn it to develop logical reasoning.\n\n→ We don't write essays because we're short of written content. We write them to learn how to structure our thoughts and develop critical thinking.\n\n→ We don't learn history because Google doesn't exist. We learn it to understand the world around ",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127777356458672304",
+   "texto": "WHOA: OpenAI is struggling to raise $20B.\n\nPer the FT, citing half a dozen people with knowledge of the matter:\n\n> In September, it aimed for $30B at a valuation of at least $1.4T\n> Tepid demand forced a cut to up to $20B at $1.25T, with more time for investors to commit\nOperating losses, including stock-based comp, were about $13.5B last quarter, versus $567M at Anthropic\n> The IPO has slipped to the first half of next year\n> One adviser to wealthy clients said not a single one wanted in\n\nMeanwhile, Anthropic $ANT banked more than $100B in the largest IPO ever. As one investor in both put it:",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127748642236690572",
+   "texto": "Unpopular opinion: Anthropic stopping training their next AI model could show 2 things.\n\n> They don’t have the necessary capital (even after the record IPO)\n\n> They are this confident in their lead.\n\nOr both.",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127668409873690954",
+   "texto": "Cursor is now officially Grok Build.\n\nCursor's story remains one of the wildest ones in tech ever:\n\n→ 4 MIT students start a side project in 2022 (initially for CAD/mechanical engineering)\n→ Pivot hard and create Cursor, the AI coding tool that developers love and & helped popularise vibe coding\n→ Hit a $10B valuation\n→ Decide copilots aren’t enough, so they move into agentic AI teammates & their own models\n→ Need massive compute to compete with OpenAI & Anthropic\n→ Meanwhile xAI is losing the coding race\n→ Elon realizes catching up could take years, so he skips the line & buys Cursor for $60B",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127499311994794065",
+   "texto": "This former OpenAI researcher just said Elon and Sam are not in it for the money.\n\nWill DePue, 23, has sat with both men.\n\nHe says they are competitive, want to win, and want to bring the singularity in safely.\n\nThey got into this because they loved it.",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127421548961177634",
+   "texto": "Wild: Anthropic CEO Dario Amodei just confirmed that the AI giant has delayed training its next frontier AI model by at least 6 weeks.\n\nOne of the world's leading AI labs is deliberately slowing down over fears that AI could soon improve itself faster than humans can control it\n\nIn the middle of the most competitive AI race in history, Anthropic is hitting the brakes.\n\nThe company is now:\n\n→ Postponing its next frontier model training until at least January 2027.\n→ Moving 100+ employees from AI capabilities to safety and security.\n→ Pausing some frontier model releases until safeguards improve",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2127399087364255767",
+   "texto": "\"That's called investing. Just for the record.\"\n\nJeff Bezos, cutting in when Liz Hoffman at Semafor said Amazon's early losses were \"subsidized by shareholders.\"\n\nHis read on AI: in the early innings, the good, the bad, and the ugly all get funded.\n\nThen the market starts to disproportionately invest in the better ideas, and he thinks that's starting now.\n\nEvery boom funds everything before it funds the winners. The money that matters is the money that survives the sorting.",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/sudalairajkumar/status/2128337419418337736",
+   "texto": "138 LLM architectures. One gallery.\n\nFrom GPT-2 to Amazon's Ergo 1.1T, @rasbt's LLM Architecture Gallery lets you explore and compare modern LLM architectures side by side.\n\nAn excellent visual learning resource!\n\nhttps://sebastianraschka.com/llm-architecture-gallery/\n\nHappy Learning!",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2128314083158249737",
+   "texto": "Mark my words: Lean will overtake Python by 2030 :D (By LLMs, for LLMs.)",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2128252093400236223",
+   "texto": "The one issue I have with RSI discussion is that it assumes once someone reached RSI, it's game over for the other labs.\n\nBut RSI doesn't automatically mean faster progress and better models. RSI only helps if it beats today's AI-assisted human engineers. And even then, you are likely bottlenecked by compute. That is, you can only run so many experiments in parallel.\n\nIn other words, a lab without RSI but with more compute and strong engineers could still catch up to (or even outpace) an RSI lab with less compute.",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2128143357298004429",
+   "texto": "People are comparing Amazon Ergo 1.1T with Kimi K3.1 Pro, which ranks slightly ahead on the Artificial Intelligence Index. \n\nBut to be fair, Kimi K3.1 Pro is also more than 2x bigger.",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2127904666168246741",
+   "texto": "Monday: essays on pacing the frontier. 🐢\nTuesday: a frontier open-weight model drops. 🚀\nWhat a week 🤯",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2127808898597900493",
+   "texto": "Nice! A new suite of fully open models (275M to 2.7B). Basically a Pythia for 2026.\n\nArchitecture-wise, it's a nice data point for the hybrid trend:\n\n- 4 Gated DeltaNet layers per full-attention layer (up from 3:1 in Olmo Hybrid)\n- No positional encodings at all, since the recurrent layers already process tokens in order\n- So extending the context to 64k needs no RoPE rescaling; the architecture stays the same across all training stages\n\nSmall enough to run real pretraining and RL experiments on modest hardware. We need more of this.",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2127554452055830864",
+   "texto": "Anthropic has benefited enormously from publicly available research: the Transformer, scaling laws, and many training and post-training advances.\n\nSo the \"strong security to protect model weights and algorithmic secrets and crack down on distillation\" part of \"We Must Pace the Frontier, Part 2\" sounds a bit like pulling up the ladder.\n\nAnd a lot of that open research comes from Chinese labs, too:",
+   "data": "2026-12-01"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2127410178278522968",
+   "texto": "Wow, Antigravity feels like a straight-up ChatGPT/Codex clone.\n\nBut hey, that's a good thing. Familiar = convenient :)",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2127486918954795428",
+   "texto": "Add a custom model option so I can plug in my local Qwen/Gemma on the DGX, and Antigravity becomes my one-stop shop :)",
+   "data": "2026-11-30"
+  },
+  {
+   "perfil": "innixma",
+   "url": "https://x.com/LeoGrint/status/2128188382555840626",
+   "texto": "TabPFN-4, our new tabular foundation model, is live 🔥 \n\nIts subquadratic architecture fits 10M rows (20B cells!) in context, 10-100x faster than TabPFN-3.5. #1 on 9/10 benchmarks, ~+300 Elo over the best baseline on BeyondArena's large datasets.\n\nLinks 👇",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "emilygsands",
+   "url": "https://x.com/emilygsands/status/2127904869554233488",
+   "texto": "Still early innings, but people are trusting agents with more of their lives, including shopping. Agentic commerce on @link took off over BFCM: past a $1B run rate and 115x Sept 1 levels. 41% of BFCM agent shoppers were first-timers, and retail overtook travel as the top category.",
+   "data": "2026-12-01"
+  }
+ ],
+ "reddit": [],
+ "falhas": [
+  "X @dholzmueller: HTTPError",
+  "X @RohanRamanath: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/datascience: HTTPError",
+  "Reddit r/fintech: HTTPError"
+ ]
+}

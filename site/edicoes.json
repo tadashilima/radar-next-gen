@@ -1,5 +1,76 @@
 [
   {
+    "id": "2026-12-04",
+    "data": "2026-12-04",
+    "titulo": "Dia calmo: TFMs vão para o SQL e ganham provas verificáveis",
+    "destaque": "Sem novidade de bancos ou fornecedores de LDM hoje. O destaque é a engenharia de produção de TFMs: um paper descreve TFMs dentro do BigQuery e outro propõe provas verificáveis de execução do TabPFN v2.",
+    "resumo": [
+      "TFMs no BigQuery: inferência sem treino direto em SQL",
+      "Novas técnicas de contexto e dados faltantes para TabPFN",
+      "Lattice entra como concorrente tabular",
+      "Agentes de compra já aparecem em dados de antifraude"
+    ],
+    "itens": [
+      {
+        "titulo": "Paper leva foundation models tabulares e de séries temporais para dentro do BigQuery",
+        "url": "http://arxiv.org/abs/2612.03125v1",
+        "fonte": "arxiv",
+        "tema": "producao",
+        "sinal": "medio",
+        "data": "2026-12-02",
+        "porque": "Descreve os desafios de memória e de atenção quadrática ao rodar TFMs em um motor SQL distribuído. Quem pensa em servir TabPFN-like em produção ganha um desenho de referência de inferência sem treino por tabela."
+      },
+      {
+        "titulo": "Tabular Selective Attention: curadoria de contexto para TFMs em bases maiores",
+        "url": "http://arxiv.org/abs/2612.02222v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "medio",
+        "data": "2026-12-01",
+        "porque": "Os autores analisam os limites de escalar TFMs com temperatura de atenção ou retrieval de vizinhos. Importa para bases grandes de fraude e crédito, onde a escolha do contexto pesa tanto quanto o modelo."
+      },
+      {
+        "titulo": "QDMAC: alinhar máscaras de dados faltantes do contexto ao lote de consulta no TabPFN",
+        "url": "http://arxiv.org/abs/2612.00821v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-01",
+        "porque": "Trata de lotes em produção com blocos de features indisponíveis, caso comum em bureaus e fontes externas. Segundo o resumo, reduz log loss em 7 de 8 datasets, mas é estudo acadêmico."
+      },
+      {
+        "titulo": "Verifiable Tabular Foundation Models: provas criptográficas de execução do TabPFN v2",
+        "url": "http://arxiv.org/abs/2612.00649v1",
+        "fonte": "arxiv",
+        "tema": "producao",
+        "sinal": "baixo",
+        "data": "2026-12-01",
+        "porque": "Protótipo que prova a classificação correta em segundos. É um indício de caminho para auditabilidade de decisões de modelos em contexto regulatório, ainda longe de uso prático em crédito."
+      },
+      {
+        "titulo": "Lattice: nova família de TFMs (10M e 38M parâmetros) como núcleo de sistemas preditivos",
+        "url": "http://arxiv.org/abs/2612.02229v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-01",
+        "porque": "Mais um concorrente do TabPFN, avaliado em TabArena, TALENT e BeyondArena. Vale acompanhar para comparar com o TabPFN-4 em benchmarks próprios."
+      },
+      {
+        "titulo": "Sardine: tráfego de agentes de compra cresceu 20% na Black Friday, com sessões de pagamento vindas do ChatGPT-Agent",
+        "url": "https://x.com/soupsranjan/status/2128169523648082347",
+        "fonte": "x",
+        "tema": "producao",
+        "sinal": "baixo",
+        "data": "2026-12-02",
+        "porque": "Dado de um fornecedor de antifraude, restrito a seus comerciantes digitais. Sinaliza que sinais de dispositivo e comportamento terão de distinguir agentes legítimos de automação maliciosa."
+      }
+    ],
+    "perguntas": [
+      "Se TFMs rodarem dentro do data warehouse, o ganho operacional compensa a perda de controle de latência frente a um serviço dedicado?"
+    ]
+  },
+  {
     "id": "2026-12-02",
     "data": "2026-12-02",
     "titulo": "TabPFN-4 chega com contexto de 10 milhões de linhas",

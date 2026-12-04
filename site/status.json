@@ -1,14 +1,17 @@
 {
-  "data": "2026-12-03",
-  "novidade": false,
-  "titulo": "",
-  "destaque": "",
-  "itens_novos": 0,
-  "principal": {},
+  "data": "2026-12-04",
+  "novidade": true,
+  "titulo": "Dia calmo: TFMs vão para o SQL e ganham provas verificáveis",
+  "destaque": "Sem novidade de bancos ou fornecedores de LDM hoje. O destaque é a engenharia de produção de TFMs: um paper descreve TFMs dentro do BigQuery e outro propõe provas verificáveis de execução do TabPFN v2.",
+  "itens_novos": 6,
+  "principal": {
+    "titulo": "Paper leva foundation models tabulares e de séries temporais para dentro do BigQuery",
+    "url": "http://arxiv.org/abs/2612.03125v1"
+  },
   "fontes_com_falha": [
-    "Coleta de 2026-12-03 ausente: usada a de 2026-12-02",
-    "arXiv: 7 buscas com HTTPError na coleta",
-    "X: @innixma, @RohanRamanath e @rasbt com HTTPError",
-    "Reddit: sem cobertura (coleta vazia; WebSearch sem threads)"
+    "Coleta de 2026-12-03 usada (a de hoje ainda não existia)",
+    "X @dholzmueller e @RohanRamanath: HTTPError",
+    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError",
+    "Busca web 'NeoSpace LDM' sem resultados relevantes"
   ]
 }

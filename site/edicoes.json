@@ -1,5 +1,36 @@
 [
   {
+    "id": "2026-12-05",
+    "data": "2026-12-05",
+    "titulo": "Tabular foundation models ganham escala e incerteza",
+    "destaque": "Dois papers atacam limites dos TFMs para produção: custo linear em linhas (FirePFN) e incerteza epistêmica (EpICL). Dia sem sinal alto.",
+    "resumo": [
+      "FirePFN: TFM open-source com escala linear em linhas",
+      "EpICL: primeiro TFM epistêmico, separa incerteza reduzível da irredutível"
+    ],
+    "itens": [
+      {
+        "titulo": "FirePFN: foundation model tabular open-source com custo linear no número de linhas",
+        "url": "http://arxiv.org/abs/2612.05628v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "medio",
+        "data": "2026-12-03",
+        "porque": "Ataca o gargalo de latência e escala dos TFMs (atenção quadrática em linhas), relevante para bases grandes de transações. Treinado só com dados sintéticos; vale testar contra GBMs antes de considerar produção."
+      },
+      {
+        "titulo": "EpICL: TFM com incerteza epistêmica para inferência bayesiana completa",
+        "url": "http://arxiv.org/abs/2612.04473v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-02",
+        "porque": "Separa incerteza epistêmica da aleatória em TFMs, útil para governança e decisões de crédito com poucos dados. Ainda é pesquisa, sem validação em fraude ou crédito."
+      }
+    ],
+    "perguntas": []
+  },
+  {
     "id": "2026-12-04",
     "data": "2026-12-04",
     "titulo": "Dia calmo: TFMs vão para o SQL e ganham provas verificáveis",

@@ -1,0 +1,275 @@
+{
+ "gerado_em": "2026-12-05T18:46:30+00:00",
+ "janela_dias": 3,
+ "arxiv": [
+  {
+   "titulo": "FirePFN: Fast In-Context Representation Encoding For Scaling Tabular PFNs",
+   "url": "http://arxiv.org/abs/2612.05628v1",
+   "data": "2026-12-03",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Tabular foundation models (TFMs) have largely superseded boosted trees on predictive tabular machine learning (ML) tasks. However, their improved predictive performance has come with slower inference times, limiting their scalability to larger datasets. Most proposed approaches to mitigate this issue fail to address its root cause, i.e., the underlying transformer-induced quadratic complexity in the number of rows. Meanwhile, those that tackle row-wise complexity suffer a significant performance drop. This paper introduces FirePFN, the first state-of-the-art open-source TFM that scales linearly in the size of training data. Pre-trained solely on synthetic data, FirePFN performs competitively"
+  },
+  {
+   "titulo": "Multivariate Time Series Causal Foundation Model with In-Context Learning",
+   "url": "http://arxiv.org/abs/2612.05159v1",
+   "data": "2026-12-03",
+   "query": "all:\"prior-data fitted\"",
+   "resumo": "Predicting how a dynamic system evolves under a sequence of interventions is central to healthcare, economics, and engineering, and is complicated by time-varying confounding when treatments depend on history. Classical methods are trained from scratch per dataset and predict a single scalar outcome. Prior-data fitted networks (PFNs) enable training-free inference, but temporal PFNs either lack interventions or predict only one target variable, ignoring how the other covariates respond to treatment. We introduce MTS-CFM, a multivariate time series causal foundation model that forecasts every variable of the system, both the outcome and all covariates, over a multi-step horizon under a planne"
+  },
+  {
+   "titulo": "The Price of Generality in Time Series Foundation Models: GRAIN for Yearly Forecasting",
+   "url": "http://arxiv.org/abs/2612.05032v1",
+   "data": "2026-12-03",
+   "query": "all:\"prior-data fitted\"",
+   "resumo": "Foundation models are typically trained as generalists, optimised for average predictive performance across broad and heterogeneous tasks. Motivated by the classical James-Stein phenomenon, we develop a theory that explains why such models can remain suboptimal on specific domains despite strong aggregate performance. We interpret pretraining as empirical Bayes-risk minimisation under a corpus-induced task prior, and define the \\emph{price of generality} as the excess risk incurred on a target domain when using a rule optimised for a broader population. While the argument applies broadly to foundation models, it has practical relevance mostly for cases with a limited amount of information in"
+  }
+ ],
+ "huggingface": {
+  "papers": [
+   {
+    "titulo": "Werracle v2.0: Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance, and Formally Verified Liquidation Models",
+    "url": "https://huggingface.co/papers/2609.30719",
+    "data": "2026-11-30",
+    "resumo": "Decentralized finance (DeFi) protocols face a severe storage and latency barrier when embedding adaptive risk scoring directly inside Ethereum Virtual Machine (EVM) smart contracts: storing 100,000 FP32 neural weights on-chain demands ~250M SSTORE gas (or ~80M gas via bytecode storage), while Zero-Knowledge Machine Learning (ZK-ML) incurs 10--300 s off-chain proving latency and ~380k verification gas. We present Werracle v2.0, a constant-storage on-chain procedural decision kernel packed into a single 32-byte EVM storage slot (PackedSeed; 100 gas warm SLOAD) and paired with a read-only multi-chain Oracle Extractable Value (OEV) observatory. Replacing v1.0's dense 16-point loop with a 12-poin"
+   }
+  ],
+  "modelos_prior_labs": []
+ },
+ "github": [
+  {
+   "repo": "soda-inria/tabicl",
+   "release": "v2.2.1",
+   "url": "https://github.com/soda-inria/tabicl/releases/tag/v2.2.1",
+   "data": "2026-12-04",
+   "notas": "2.2.1\n=====\n\nBug fixes\n---------\n\n- Only fall back to CPU memory for offloading on discrete GPUs. On integrated GPUs, Apple Silicon\n  MPS and devices that cannot be classified, CPU memory is or may be the same RAM as device\n  memory, so outputs that do not fit go to disk when `disk_offload_dir` is set and stay on the\n  device otherwise. CPU memory is still used there with an explicit `offload_mode=\"cpu\"`. ([PR#193](https://github.com/soda-inria/tabicl/pull/193))\n\n- Keep inference on integrated GPUs (Intel XPU, CUDA) and Apple Silicon MPS from exhausting\n  system memory. Batch sizes are limited by the available host RAM scaled by the new inference\n  config option `unified_memory_safety_factor` (default 0.5), and on integrated XPU/CUDA GPUs the\n  torch allocator is capped the same way, so an oversized batch is retried smaller instead of\n  crashing the machine. ([PR#179](https://github.com/soda-inria/tabicl/pull/179))\n\n- Fix numpy `bool` columns of a pandas DataFrame being silently dropped with pandas >= 3.1. They\n  are now ordinal-encoded like the other categorical columns, and columns that are dropped because\n  of their dtype now raise a warning listing their dtypes. ([PR#190](https"
+  }
+ ],
+ "x": [
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2128853642740646025",
+   "texto": "We built TabPFN-4 for the data companies actually run on: big tables, years of history, records grouped by customer, store or machine.\n\nBeyondArena tests exactly that kind of data, and TabPFN-4 tops it, at 1,514 Elo.\n\nAnd on tables above 100,000 rows, it ranks first by a large margin.\n\nBig kudos to our research team for getting us here.\n\nTry the leading model yourself, links below.",
+   "data": "2026-12-04"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2128858607517306935",
+   "texto": "See the BeyondArena leaderboard: https://huggingface.co/spaces/TabArena/leaderboard?__theme=system&entrants=open%2Capi\nTabPFN-4 on your own data: https://qr.priorlabs.ai/tabpfn4-launch-xs02",
+   "data": "2026-12-04"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2128792103589179398",
+   "texto": "Time series forecasting is a tabular problem in disguise.\n\nEach timestamp becomes a row, with features describing when it happened. From there, TabPFN forecasts it zero-shot: no training and no tuning.\n\nIn the new episode of TabPFN Academy, @ph_singer  walks through it step by step:\n→ Turn a time series into a table\n→ Get a zero-shot forecast with quantiles\n→ Add covariates like wind and load forecasts, and watch the intervals tighten\n\nThe tutorial and notebook are below. Try it on your own time series.",
+   "data": "2026-12-04"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2128792106114093480",
+   "texto": "Watch the full TabPFN Academy series: https://qr.priorlabs.ai/lt5feh7y\nDocs: https://qr.priorlabs.ai/teqqif2n",
+   "data": "2026-12-04"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2128493097768358196",
+   "texto": "Today, we open source our Kaggle Grandmaster's full playbook.\n\n@ph_singer reached world No. 1 on Kaggle. Autofit is the way he works with TabPFN, packaged as a Claude Code plugin.\n\nDescribe your data and what you want to predict. Autofit runs the loop: features, validation, ensembling. Every line of code is yours to inspect.\n\nWhat it gives you? Predictions that beat the TabPFN-4 baseline.\n\nTodays Advent of TabPFN-4 challenge is a great way to start!",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2128493111064313861",
+   "texto": "Join the \"Impress the Grandmaster\" challenge: https://qr.priorlabs.ai/autofit-launch-xs04\n\nHear about it from Philipp: https://qr.priorlabs.ai/autofit-launch-xs01",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/pandeyparul/status/2128475411000746393",
+   "texto": "Back with more @skrub_data  nuggets :). \n\nFor those unfamiliar with skrub, it's a Python library that simplifies data cleaning, preprocessing and feature engineering for tabular machine learning. I wrote about some of its useful transformers a while ago, and there have been quite a few additions since then.\n\nTake the DatetimeEncoder, for instance. Besides extracting features such as year, month and day of the week, skrub 0.12 can now extract country-specific public holidays as binary features using add_holidays, one column per country. \n\nThis could be very useful for forecasting tasks where ho",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2129286504203653297",
+   "texto": "This is an absolute masterpiece 👏🏼😂",
+   "data": "2026-12-05"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2129261442067251255",
+   "texto": "The best thing I read today",
+   "data": "2026-12-05"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2129124052451131860",
+   "texto": "Y Combinator’s Winter 2027 Requests for Startups (RFS) opens with one sentence:\n\n“AI’s biggest bottlenecks are moving beyond the models.”\n\nThe 11 requests cover space access, the US robot supply chain, data center equipment, financing for physical AI, government benefits verification, city permitting, air-gapped AI, owned and vertical foundation models, AI-backed expert services, and models that write well.\n\nHere's the breakdown of YC's Winter 2027 Requests for Startups: where AI's bottlenecks moved, who's already building, and 3 fundable startup ideas in each of the 11 categories: https://lin",
+   "data": "2026-12-05"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128973902202429597",
+   "texto": "Dumb question, but how is this legal?",
+   "data": "2026-12-04"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128954788645933103",
+   "texto": "Garry Tan's new bar for YC founders is to be amazing at agents, prompting, memory systems, and writing your own skills.\n\nFounders ask him where the moat is if competitors use Claude too.\n\nHis answer: \"your agency, your taste, and how good your loops are.\"\n\nEveryone has the same models now. The edge is in how you use them.",
+   "data": "2026-12-04"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128870641558237639",
+   "texto": "Google's @sebkrier just published a paper arguing that most AI safety debates are built on the wrong mental model.\n\nThe usual picture treats AI as an alien creature, or as a single rational agent we have to outsmart. Krier says it's more useful to treat intelligence as a resource to be \"harnessed, bounded, and steered.\"\n\nHis four core claims:\n\n(1) A single all-powerful AI isn't inevitable, and we can learn from how we already govern superintelligent systems like markets and firms\n\n(2) “Instrumental convergence\" is better understood as a principal-agent and harness-design problem\n\n(3) Take the ",
+   "data": "2026-12-04"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128861700917235884",
+   "texto": "How to sell anything in 2027",
+   "data": "2026-12-04"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128763636940218624",
+   "texto": "Warren Buffett's lifetime wisdom in his final shareholder letter:",
+   "data": "2026-12-04"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128614186737619056",
+   "texto": "Bending Spoons just showed what AI coding looks like when someone actually manages the P&L.\n\nFrom its Q3 report, across a 400+ engineer team:\n\n> Pull requests per engineer up more than 4x since the start of 2026\n> Inference cost per pull request rose 7x in the first half of the year\n> Then fell by over 90% from that mid-year peak in about two months\n\nHow they did it: a proprietary harness that picks the model for each task. Self-hosted open-weight models handle most of the work, while expensive closed models take the hardest, highest-stakes tasks and supervise the cheaper ones.\n\nMost companies",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128574232707653799",
+   "texto": "7 years ago, Silicon Valley imagined a scenario where AI accidentally broke the encryption protecting the world's digital infrastructure.\n\nToday, 8 of the world's biggest tech companies are sounding the alarm.\n\nAmazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have issued a rare joint statement calling for an accelerated transition to post-quantum cryptography.\n\nIn the 2019 finale of Silicon Valley, Pied Piper's AI was given a seemingly innocent task: make its compression algorithm more efficient.\n\nInstead, it solved the discrete logarithm problem, breaking the crypto",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128552144890437956",
+   "texto": "Open math problems are already in singularity",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128470459390013858",
+   "texto": "Apple does what Apple does best.",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128444005537185946",
+   "texto": "Unpopular opinion on agentic commerce:\n\nMaybe shopping isn't something that needs to be automated?\n\nMaybe people actually love shopping? \n\nAI agents can definitely buy you flight tickets or book a table, but has anyone really asked if it's a PROBLEM that needs to be solved?",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128425471968788751",
+   "texto": "Jensen Huang's AI policy fits in one line: \"we should accelerate the development of AI.\"\n\nThe Nvidia CEO's reasoning:\n\n> “Capability & safety are one thing\"\n> “A lot of safety comes from capability. And a lot of capability comes from safety\"\n> “Open models is the ultimate democracy of technology\"\n\nIt's the opposite of the slow-down camp (think Dario here), coming from the company whose chips most frontier models are trained on.\n\nIn Jensen's world, the safest AI is the most capable one.",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128383191488626977",
+   "texto": "The greatest storyteller of the 21st century, and Steve Jobs",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2128235205240467808",
+   "texto": "Terence Tao, one of the greatest living mathematicians, just told Congress that AI has turned his field upside down.\n\n> He calls AI \"nothing short of a new Industrial Revolution\" for mathematics\n> Long-standing open problems are now being solved by AI agents, often with minimal domain expertise from the humans running them\n> Work that used to take weeks or months can now be done and verified in hours\n\nThe catch, in his words: \"the answers flood in first, but the understanding... is now lagging behind significantly.\"\n\nAnswers just got cheap. Understanding is now the most valuable thing in scien",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2129235544391434373",
+   "texto": "Same here: last week I \"complained\" that Antigravity had no \"Fork chat\" feature. Et voilà 👌\n\nThe Google team is really on top of things these days! 🔥",
+   "data": "2026-12-05"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2128877203689521377",
+   "texto": "Good morning, Qwen4! What a week!\n\nLike Qwen3.6-35B-A3B, Qwen4 uses Gated DeltaNet in 30 of its 40 layers. In the other 10, Qwen4 moved from full gated attention to Qwen Sparse Attention (QSA). \n\nSure, Qwen3.8-Flash-Next used this architecture design previously, but Qwen4 now brings that more experimental design to a nice, compact 35B model (down from 125B in Flash-Next).\n\nBtw the 35B may be a bit misleading as it uses a 20B n-gram table and you get about 55B for the core and embeddings.\n\nI just ran Qwen4 and the good old dense Qwen3.8-27B on my DGX Spark using llama.cpp for some comparisons (",
+   "data": "2026-12-04"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2128889828884250926",
+   "texto": "Another interesting follow-up tidbit:\nConcretely, when comparing Qwen3.8-35B-A3B (no n-gram) with Qwen4-35B-A3B, the latter uses about 12 GB more memory.",
+   "data": "2026-12-04"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2128927958647926911",
+   "texto": "Follow-up number 2: \nNote that most of that 12 GB the 20B n-gram table, and we could outsource it to the SSD without incurring a big token/sec penalty. I just tried that via the --lazy-mode on setting in llama.cpp.",
+   "data": "2026-12-04"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2128511153374482839",
+   "texto": "How far behind the frontier are open-weight models? Some numbers to make things concrete.",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2128484118480495078",
+   "texto": "For some short-term stress relief: the best open-weight models are still roughly 6 months behind the frontier in terms of general capabilities.\n\nSo if one of the big labs made a major cryptographic discovery and handles it responsibly, this gap could buy us some additional time to migrate before similar capabilities become widely available.\n\nPlus, a practical attack may still require serious compute and $$$.\n\nMy guess is that this is more a matter of accelerating the migration away from RSA (~2029 to ~2027) than \"it's game over\" today.\n\n(Disclaimer: just trying to read the room here, not a sec",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2128472828781498852",
+   "texto": "Behold the power of vagueposting",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2128475167688982571",
+   "texto": "For context see below (Prince deleted the response but grok found me a screenshot):",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/sudalairajkumar/status/2128337419418337736",
+   "texto": "138 LLM architectures. One gallery.\n\nFrom GPT-2 to Amazon's Ergo 1.1T, @rasbt's LLM Architecture Gallery lets you explore and compare modern LLM architectures side by side.\n\nAn excellent visual learning resource!\n\nhttps://sebastianraschka.com/llm-architecture-gallery/\n\nHappy Learning!",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2128314083158249737",
+   "texto": "Mark my words: Lean will overtake Python by 2030 :D (By LLMs, for LLMs.)",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2128252093400236223",
+   "texto": "The one issue I have with RSI discussion is that it assumes once someone reached RSI, it's game over for the other labs.\n\nBut RSI doesn't automatically mean faster progress and better models. RSI only helps if it beats today's AI-assisted human engineers. And even then, you are likely bottlenecked by compute. That is, you can only run so many experiments in parallel.\n\nIn other words, a lab without RSI but with more compute and strong engineers could still catch up to (or even outpace) an RSI lab with less compute.",
+   "data": "2026-12-02"
+  },
+  {
+   "perfil": "FrankRHutter",
+   "url": "https://x.com/prior_labs/status/2128493097768358196",
+   "texto": "Today, we open source our Kaggle Grandmaster's full playbook.\n\n@ph_singer reached world No. 1 on Kaggle. Autofit is the way he works with TabPFN, packaged as a Claude Code plugin.\n\nDescribe your data and what you want to predict. Autofit runs the loop: features, validation, ensembling. Every line of code is yours to inspect.\n\nWhat it gives you? Predictions that beat the TabPFN-4 baseline.\n\nTodays Advent of TabPFN-4 challenge is a great way to start!",
+   "data": "2026-12-03"
+  },
+  {
+   "perfil": "dholzmueller",
+   "url": "https://x.com/PotoSacho/status/2128860855445938386",
+   "texto": "New paper 📄 EpICL: Epistemic Tabular Foundation Models for Full Bayesian Inference. (with @JordanMich45361 , @BachFrancis , @DHolzmueller) \n\nTabular foundation models only give the posterior mean of P(Y|X). EpICL gives the posterior itself: it knows what it doesn't know.👇",
+   "data": "2026-12-04"
+  }
+ ],
+ "reddit": [],
+ "falhas": [
+  "X @RohanRamanath: HTTPError",
+  "X @sytaylor: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/datascience: HTTPError",
+  "Reddit r/fintech: HTTPError"
+ ]
+}

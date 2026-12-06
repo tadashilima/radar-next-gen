@@ -1,17 +1,17 @@
 {
-  "data": "2026-12-05",
+  "data": "2026-12-06",
   "novidade": true,
-  "titulo": "Tabular foundation models ganham escala e incerteza",
-  "destaque": "Dois papers atacam limites dos TFMs para produção: custo linear em linhas (FirePFN) e incerteza epistêmica (EpICL). Dia sem sinal alto.",
-  "itens_novos": 2,
+  "titulo": "Dia calmo: agente de modelagem tabular da Prior Labs",
+  "destaque": "Pouca novidade nas últimas 48h. O único item novo é o Autofit, agente que automatiza o ciclo de modelagem com TabPFN.",
+  "itens_novos": 1,
   "principal": {
-    "titulo": "FirePFN: foundation model tabular open-source com custo linear no número de linhas",
-    "url": "http://arxiv.org/abs/2612.05628v1"
+    "titulo": "Prior Labs abre o código do Autofit: agente em plugin do Claude Code que automatiza features, validação e ensembling com TabPFN",
+    "url": "https://x.com/prior_labs/status/2128493097768358196"
   },
   "fontes_com_falha": [
-    "Coleta de hoje ausente (usada a de 2026-12-04)",
-    "X @RohanRamanath: HTTPError",
+    "Coleta de hoje ausente (usada a de 2026-12-05)",
+    "X @RohanRamanath e @sytaylor: HTTPError",
     "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError",
-    "WebSearch sem resultados úteis para NeoSpace LDM"
+    "startups.com.br e riotimesonline.com bloqueados na nuvem (WebFetch)"
   ]
 }

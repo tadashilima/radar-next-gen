@@ -1,5 +1,26 @@
 [
   {
+    "id": "2026-12-06",
+    "data": "2026-12-06",
+    "titulo": "Dia calmo: agente de modelagem tabular da Prior Labs",
+    "destaque": "Pouca novidade nas últimas 48h. O único item novo é o Autofit, agente que automatiza o ciclo de modelagem com TabPFN.",
+    "resumo": [
+      "Autofit: plugin open source que automatiza a modelagem com TabPFN"
+    ],
+    "itens": [
+      {
+        "titulo": "Prior Labs abre o código do Autofit: agente em plugin do Claude Code que automatiza features, validação e ensembling com TabPFN",
+        "url": "https://x.com/prior_labs/status/2128493097768358196",
+        "fonte": "x",
+        "tema": "agentes",
+        "sinal": "baixo",
+        "data": "2026-12-03",
+        "porque": "Mostra um agente aplicado à modelagem tabular, com código inspecionável, que pode acelerar baselines de crédito e fraude. É afirmação do fornecedor de que supera o baseline do TabPFN-4; vale validar em dados próprios antes de confiar."
+      }
+    ],
+    "perguntas": []
+  },
+  {
     "id": "2026-12-05",
     "data": "2026-12-05",
     "titulo": "Tabular foundation models ganham escala e incerteza",

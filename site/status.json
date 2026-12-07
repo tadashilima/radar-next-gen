@@ -1,17 +1,16 @@
 {
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "novidade": true,
-  "titulo": "Dia calmo: agente de modelagem tabular da Prior Labs",
-  "destaque": "Pouca novidade nas últimas 48h. O único item novo é o Autofit, agente que automatiza o ciclo de modelagem com TabPFN.",
+  "titulo": "Dia calmo: rigor na comparação de modelos tabulares",
+  "destaque": "Sem lançamento novo de LDM ou foundation model transacional nas últimas 48h. O ponto útil é metodológico: repetir splits reduz o ruído ao comparar modelos candidatos.",
   "itens_novos": 1,
   "principal": {
-    "titulo": "Prior Labs abre o código do Autofit: agente em plugin do Claude Code que automatiza features, validação e ensembling com TabPFN",
-    "url": "https://x.com/prior_labs/status/2128493097768358196"
+    "titulo": "Validação cruzada repetida dá muito mais precisão na comparação de modelos do que se supunha",
+    "url": "https://x.com/GaelVaroquaux/status/2129517520801645010"
   },
   "fontes_com_falha": [
-    "Coleta de hoje ausente (usada a de 2026-12-05)",
-    "X @RohanRamanath e @sytaylor: HTTPError",
-    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError",
-    "startups.com.br e riotimesonline.com bloqueados na nuvem (WebFetch)"
+    "Coleta de 2026-12-07 ausente: usada a de 2026-12-06",
+    "X @LennartPurucker, @dholzmueller, @RohanRamanath, @sytaylor: HTTPError",
+    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError"
   ]
 }

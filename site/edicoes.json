@@ -1,5 +1,30 @@
 [
   {
+    "id": "2026-12-07",
+    "data": "2026-12-07",
+    "titulo": "Dia calmo: rigor na comparação de modelos tabulares",
+    "destaque": "Sem lançamento novo de LDM ou foundation model transacional nas últimas 48h. O ponto útil é metodológico: repetir splits reduz o ruído ao comparar modelos candidatos.",
+    "resumo": [
+      "TabPFN-4 segue como principal movimento tabular da semana, já coberto.",
+      "Nada novo de NeoSpace, Nubank, Stripe, Visa ou Mastercard na varredura.",
+      "Banco Central segue com o plano de score de fraude para Pix, sem anúncio novo."
+    ],
+    "itens": [
+      {
+        "titulo": "Validação cruzada repetida dá muito mais precisão na comparação de modelos do que se supunha",
+        "url": "https://x.com/GaelVaroquaux/status/2129517520801645010",
+        "fonte": "x",
+        "tema": "tabular",
+        "sinal": "medio",
+        "data": "2026-12-06",
+        "porque": "Segundo os autores (paper NeurIPS 2026, ainda sem revisão independente), 20 splits equivalem a um conjunto de teste ~11x maior. Útil para quem compara foundation models tabulares ou LDMs contra GBMs: diferenças pequenas de benchmark podem ser só ruído."
+      }
+    ],
+    "perguntas": [
+      "Seus benchmarks de LDM/TFM contra GBMs usam splits repetidos ou um único hold-out?"
+    ]
+  },
+  {
     "id": "2026-12-06",
     "data": "2026-12-06",
     "titulo": "Dia calmo: agente de modelagem tabular da Prior Labs",

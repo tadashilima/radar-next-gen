@@ -1,0 +1,275 @@
+{
+ "gerado_em": "2026-12-07T23:49:37+00:00",
+ "janela_dias": 3,
+ "arxiv": [],
+ "huggingface": {
+  "papers": [
+   {
+    "titulo": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+    "url": "https://huggingface.co/papers/2612.07271",
+    "data": "2026-12-03",
+    "resumo": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations. First, existing benchmarks cover only subsets of risks, often focusing on prompt injection or privacy. Second, they overlook fine-grained app rules that define which operations agents may perform---an emerging requirement as app governance evolves, with restrictions that user consent cannot override. Third, they inadequately assess "
+   }
+  ],
+  "modelos_prior_labs": []
+ },
+ "github": [],
+ "x": [
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2129940041992724988",
+   "texto": "10 experiments in just a few minutes, and RMSE down 85%.\n\nWatch @tuanacelik take a bike rental dataset to a final model in Claude Code, catching data leakage and taking domain hints along the way.\n\nWe'd love to see you try Autofit! Impress our Kaggle Grandmaster @ph_singer, who built it, and win a €500 gift card. Entries close 24 Dec.\n\nhttps://qr.priorlabs.ai/autofit-launch-xs04",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2129940054483382398",
+   "texto": "Full walkthrough: https://youtu.be/BRcc5vlFNek\nEnter Advent door 3: https://qr.priorlabs.ai/autofit-launch-ls04",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/VasquesXavier/status/2129899977824457098",
+   "texto": "Great two days at #AdoptAI 🇫🇷 A masterclass with @GaelVaroquaux @Probabl on @IBM Bob + Skore: combining agentic software engineering with deep data science expertise. An Adopt AI Talks podcast on digital sovereignty. A fantastic collective presence from @IBM\nProud of the team. 💙",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/GaelVaroquaux/status/2129517501138485358",
+   "texto": "Benchmarks drive AI progress. But their scores are noisy, often as noisy as the gains being claimed.\n\nOur #NeurIPS2026  paper revisits an old tool, cross-validation, and finds it buys much more precision than the textbook says. 🧵👇\n1/5",
+   "data": "2026-12-06"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/GaelVaroquaux/status/2129517516837863841",
+   "texto": "We quantify what splits bring with a \"sample gain\": how many times larger a single test set would need to be to match K splits.\n\nOn real data (histopathology CNNs, BERT/XLM-R fine-tuning) 20 splits ≈ a test set 11× larger.\nFor deep nets, gains run far beyond 5.\n4/5",
+   "data": "2026-12-06"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/GaelVaroquaux/status/2129517520801645010",
+   "texto": "Our results show large benefits of repeated splits, way beyond a single hold-out, or a 5-fold.\n\nPaper: https://arxiv.org/abs/2606.12552\nCode: https://github.com/soda-inria/crossing-the-validation-crisis 5/5",
+   "data": "2026-12-06"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/citruscanine/status/2129964740952592605",
+   "texto": "Incumbent onchain FX is too broken to support enterprises used to the tight and reliable execution of traditional FX desks.\n\nMany chains and venues today have expensive quote updates, or steep pricing that scales with the automated curve.\n\nPropAMMs on @tempo solve this. Quote updates are cheap and makers can eliminate toxic flow transparently, so takers get the best pricing and execution.",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2129836464863363345",
+   "texto": "I think I'm in love with a model.\n\n...\n\nNeon 4.",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2129836354947498411",
+   "texto": "Having spent more than 20 years in financial services, I can tell you. \n\nWe should be a lot more worried about the global banking infrastructure's migration to PQ than Bitcoin.",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/borjaneira_/status/2129628907972231388",
+   "texto": "Just dropped the new newsletter!\n\nI get that nobody has time for anything outside of the PQ panic right now, but in this one, I break down how central banks are gonna have to step in to keep liquidity efficient for on-chain interbank settlements\n\nIf you're not subscribed yet, link's in the bio",
+   "data": "2026-12-06"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/danrobinson/status/2129619100653720060",
+   "texto": "I think it’s clear everybody should move off 256-bit ECC as soon as possible\n\nThat said, I predict that in the next three months, we’ll see more costs from rushed migrations than from breaks of ECC (not counting breaks of curves with pairings, like BN254)\n\nDon’t be sloppy",
+   "data": "2026-12-06"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/AndrewCurran_/status/2129694722918900210",
+   "texto": "New reporting from Reuters:\n\n- Google, OpenAI, and Anthropic have frozen all cryptography research at the request of the NSA. Anthropic stopped in October. Google stopped in November.\n\n- The NSA is considering new regulations requiring U.S. government-issued security clearances for cryptography work done by anyone working in the AI industry.\n\n- The NSA is also weighing new regulations that will require AI companies to limit the ability of publicly released models to find weaknesses in cryptographic algorithms or perform research of this nature.\n\n-The NSA is considering a requirement that they ",
+   "data": "2026-12-06"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/TychoOnnasch/status/2129575724004917626",
+   "texto": "Banks are unhappy about the quantum and AI threat. \n\nWhile the crypto community is already building, shipping and writing proposals, banks spent the weekend complaining.\n\nBanks are just going to use blockchains. After this, it is inevitable.",
+   "data": "2026-12-06"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/pavelsvitek/status/2129300544749703302",
+   "texto": "Neon is just 2 weeks old and there are thousands of devs cancelling their Claude plans and moving fully to Neon (gut estimate)\n\nThe fluidity of this market is insane.\n\nZero moat.",
+   "data": "2026-12-05"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/noyesclt/status/2129605915582026193",
+   "texto": "New Blog - Cybersecurity in Payments. AI is testing the Math but Card Networks Run in Layers. https://blog.starpointllp.com/2026/12/encryption-ai-is-testing-the-math-payments-runs-in-layers/",
+   "data": "2026-12-06"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/chamath/status/2129276485504819598",
+   "texto": "Good summary from Matt. \n\nI wonder how many people, 18mo ago, felt that AI would never solve the Riemann Hypothesis…until it did. \n\nCryptography seems to be in a similar place.",
+   "data": "2026-12-05"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/Polymarket/status/2129481466900058422",
+   "texto": "BREAKING: Greece takes its national tax portal offline following major cyberattack.",
+   "data": "2026-12-06"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/LucaProsperi/status/2129534888151785515",
+   "texto": "Good question: are my concerns about $USDT Issuer's balance sheet (nb, the issuer perimeter, I am not debating how rich and liquid the shareholders are) related to the last days dramatic drop in bitcoin:native  ?\n\nAnswer: partially.\n\nHigher bitcoin:native prices have two opposite effects:\n+ Increase the equity cushion\n- Increase RWAs \n\nThe positive effect in the numerator is stronger. I re-ran the numbers in the table below.",
+   "data": "2026-12-06"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2129536688447774869",
+   "texto": "Now imagine banks Hardware Security Modules",
+   "data": "2026-12-06"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/cryptorover/status/2129280895379263668",
+   "texto": "This is insane.\n\nThe Crypto Fear & Greed index drops to 1.\n\nIt literally can't go lower.\n\nThis is PEAK capitulation.",
+   "data": "2026-12-05"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/jevgenijs/status/2129519170647683359",
+   "texto": "Fintechs now handle more than half of retail cross-border payments by value, according to McKinsey. In SME payments they're at 20%, up from 5% a decade ago.\n\nCorporate payments are a different story, with banks still holding 95% of the value. Corporate is the segment fintechs have barely touched, and it's where most of the $190 trillion in yearly cross-border flows sits.\n\nFintechs won retail by competing on price, speed and transparency. McKinsey says those advantages are turning into table stakes, as traditional rails modernize and payments move into the accounting, procurement and treasury t",
+   "data": "2026-12-06"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/gaspardlezin/status/2129262055878258912",
+   "texto": "i said slash & mercury looked cheap in october. update:\n\n> @tryramp: $2B+ revenue → $60B (30x), reportedly in talks at $70B+ (wsj)\n> @airwallex: $1.3B → $11B (8.5x)\n> @mercury: $1B → $5.2B (5.2x)\n> @slashapp: $543M → $1.4B (2.6x)\n\nslash hit $543M in november. the valuation is still the one from april, when it was at ~$300M.\n\nbref, cheap got cheaper",
+   "data": "2026-12-05"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/matthuang/status/2129274509308088643",
+   "texto": "Joint statements from Anthropic and OpenAI are now more consequential and as cryptic as Federal Reserve speeches...\n\nHere's my understanding based on what I know and have been briefed on:\n\n- Elliptic curve cryptography has new theoretical attacks that make it weaker than previously known. These are classical attacks, not quantum attacks.\n\n- There is no imminent concern that cryptography or cryptocurrencies are vulnerable today. But, these theoretical attacks, *if improved* will become an increasing threat. And, as we know, AI is good at hillclimbing and optimizing results once they are known t",
+   "data": "2026-12-05"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/mert/status/2129011315691896966",
+   "texto": "very interesting signal from an extremely credible source\n\nthe CTO of roughly the British NSA Cybersecurity/CISA, who was in direct contact with the NSA\n\n\"valid\" but \"no immediate threat\" and does not expect non-nation states to exploit\n\nmigration timeline by 2031",
+   "data": "2026-12-05"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/web3_lord/status/2129027807439396876",
+   "texto": "update: A 9.8% fall in gold and bitcoin would leave Tether under-collateralised",
+   "data": "2026-12-05"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2130031714311283074",
+   "texto": "Can’t believe Meta just shipped yet another AI device that could have been an app.\n\nWe never learn.",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2129966008089673851",
+   "texto": "Sam Altman just said OpenAI's latest internal models have broken his intuitions about what AI can and can't do.\n\nA year ago, he would have told you no computer was going to prove that something can't be cracked with any kind of computation.\n\nNow he says he's \"sort of agnostic.\"\n\nHorowitz's reaction: \"As far as humans were concerned, cryptography is pretty strong.\"\n\nEvery bank, wallet, and payment rail runs on the assumption that some math is simply too hard to crack. When the person running OpenAI says he's no longer sure where that line is, finance should be paying attention.\n\nThe hardest pro",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2129877824437641648",
+   "texto": "A brilliant example here is Grok Bot.\n\nYou can literally automate pretty much anything with this AI agent.\n\nFull breakdown & step-by-step playbook here: https://linas.substack.com/p/automate-anything-grok-bot",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2129843018257637431",
+   "texto": "Elon Musk says that once AI can solve the Riemann hypothesis, superintelligence is here by definition:\n\n\"No human can solve it… It's necessarily a superhuman thing.\"\n\nHe says the set of math problems AI can't solve is now \"a smaller set than what it can solve by pretty long.\"\n\nHe calls what's coming \"the supersonic tsunami,\" a wall of water moving faster than the speed of sound.\n\nMath has become the cleanest scoreboard for AI, because a proof is either right or wrong.",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2129711130004394185",
+   "texto": "Sam Altman: \"AI is massively deflationary. So society is going to feel way richer.\"\n\nGDP, he says, \"may be a terrible metric.\"\n\nIf AI makes life cheaper and better while GDP shrinks, we'll need a new way to measure progress.",
+   "data": "2026-12-06"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2129678511883579568",
+   "texto": "Math is already in singularity",
+   "data": "2026-12-06"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2129547085527830782",
+   "texto": "For those who know how to use it, AI is at least 100x productivity booster.\n\nAI is eating the world.",
+   "data": "2026-12-06"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2129492383582880208",
+   "texto": "My brain is definitely losing the AI race 😂\n\nSome days, it even feels like you’re not using AI, and AI is using you…\n\n😭😭😭",
+   "data": "2026-12-06"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2129333256885567791",
+   "texto": "David Friedberg on what it would mean if AI proved P equals NP:\n\n\"Can every problem in the universe be computed in a reasonable amount of time?\"\n\nIf yes, he says, \"there is an extraordinary world ahead for our civilization.\"\n\nThe same proof would also put most of the world's encryption at risk.",
+   "data": "2026-12-05"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2129286504203653297",
+   "texto": "This is an absolute masterpiece 👏🏼😂",
+   "data": "2026-12-05"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2129261442067251255",
+   "texto": "The best thing I read today",
+   "data": "2026-12-05"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2129124052451131860",
+   "texto": "Y Combinator’s Winter 2027 Requests for Startups (RFS) opens with one sentence:\n\n“AI’s biggest bottlenecks are moving beyond the models.”\n\nThe 11 requests cover space access, the US robot supply chain, data center equipment, financing for physical AI, government benefits verification, city permitting, air-gapped AI, owned and vertical foundation models, AI-backed expert services, and models that write well.\n\nHere's the breakdown of YC's Winter 2027 Requests for Startups: where AI's bottlenecks moved, who's already building, and 3 fundable startup ideas in each of the 11 categories: https://lin",
+   "data": "2026-12-05"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2129938446605328389",
+   "texto": "So, a leading AI company believes its products aren't safe and calls for a pause.\n\nBut since others aren't pausing, they don't want to pause now either.\n\nThis means they want to develop and release products they think aren't safe?",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/dakshprajapat05/status/2129604716602552617",
+   "texto": "Bookmark this if you’re learning how LLMs actually work.\n\n@rasbt made a site where you can compare Qwen4 and Amazon Ergo side by side: diagrams, which parameters activate per token, and how much memory their context needs.\n\nhttps://sebastianraschka.com/llm-architecture-gallery/",
+   "data": "2026-12-06"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2129294009923174659",
+   "texto": "Hoping an open model that helps everyone actually apply the fixes comes sooner rather than later :)",
+   "data": "2026-12-05"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2129235544391434373",
+   "texto": "Same here: last week I \"complained\" that Antigravity had no \"Fork chat\" feature. Et voilà 👌\n\nThe Google team is really on top of things these days! 🔥",
+   "data": "2026-12-05"
+  }
+ ],
+ "reddit": [],
+ "falhas": [
+  "X @RohanRamanath: HTTPError",
+  "X @nubank: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/datascience: HTTPError",
+  "Reddit r/fintech: HTTPError"
+ ]
+}

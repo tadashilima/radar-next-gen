@@ -1,5 +1,29 @@
 [
   {
+    "id": "2026-12-08",
+    "data": "2026-12-08",
+    "titulo": "Dia calmo: Prior Labs leva agente de modelagem tabular ao Claude Code",
+    "destaque": "A única novidade relevante é o Autofit, da Prior Labs: um agente que automatiza a modelagem tabular com TabPFN. Os números vêm da própria Prior Labs, num caso simples, e ainda não foram validados em fraude ou crédito.",
+    "resumo": [
+      "Autofit (Prior Labs) automatiza experimentos tabulares dentro do Claude Code",
+      "Nenhum paper, lançamento de banco ou nota regulatória nova nas últimas 48h"
+    ],
+    "itens": [
+      {
+        "titulo": "Prior Labs lança o Autofit: agente que leva um dataset tabular a modelo final dentro do Claude Code",
+        "url": "https://x.com/prior_labs/status/2129940041992724988",
+        "fonte": "x",
+        "tema": "agentes",
+        "sinal": "medio",
+        "data": "2026-12-07",
+        "porque": "Segundo a Prior Labs, o agente rodou 10 experimentos em minutos, reduziu o RMSE em 85% num dataset de aluguel de bicicletas e apontou vazamento de dados. É uma demonstração do fabricante, num caso simples, sem fraude ou crédito. Mesmo assim, mostra o caminho de agentes que automatizam a modelagem tabular com TabPFN, o que pesa na comparação com GBMs."
+      }
+    ],
+    "perguntas": [
+      "Agentes de AutoML sobre TabPFN já merecem entrar no benchmark contra GBMs em fraude e crédito?"
+    ]
+  },
+  {
     "id": "2026-12-07",
     "data": "2026-12-07",
     "titulo": "Dia calmo: rigor na comparação de modelos tabulares",

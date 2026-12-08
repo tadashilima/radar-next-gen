@@ -1,16 +1,16 @@
 {
-  "data": "2026-12-07",
+  "data": "2026-12-08",
   "novidade": true,
-  "titulo": "Dia calmo: rigor na comparação de modelos tabulares",
-  "destaque": "Sem lançamento novo de LDM ou foundation model transacional nas últimas 48h. O ponto útil é metodológico: repetir splits reduz o ruído ao comparar modelos candidatos.",
+  "titulo": "Dia calmo: Prior Labs leva agente de modelagem tabular ao Claude Code",
+  "destaque": "A única novidade relevante é o Autofit, da Prior Labs: um agente que automatiza a modelagem tabular com TabPFN. Os números vêm da própria Prior Labs, num caso simples, e ainda não foram validados em fraude ou crédito.",
   "itens_novos": 1,
   "principal": {
-    "titulo": "Validação cruzada repetida dá muito mais precisão na comparação de modelos do que se supunha",
-    "url": "https://x.com/GaelVaroquaux/status/2129517520801645010"
+    "titulo": "Prior Labs lança o Autofit: agente que leva um dataset tabular a modelo final dentro do Claude Code",
+    "url": "https://x.com/prior_labs/status/2129940041992724988"
   },
   "fontes_com_falha": [
-    "Coleta de 2026-12-07 ausente: usada a de 2026-12-06",
-    "X @LennartPurucker, @dholzmueller, @RohanRamanath, @sytaylor: HTTPError",
-    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError"
+    "X @RohanRamanath: HTTPError",
+    "X @nubank: HTTPError",
+    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError na coleta; busca web sem resultado"
   ]
 }

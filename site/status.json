@@ -1,16 +1,16 @@
 {
-  "data": "2026-12-08",
+  "data": "2026-12-09",
   "novidade": true,
-  "titulo": "Dia calmo: Prior Labs leva agente de modelagem tabular ao Claude Code",
-  "destaque": "A única novidade relevante é o Autofit, da Prior Labs: um agente que automatiza a modelagem tabular com TabPFN. Os números vêm da própria Prior Labs, num caso simples, e ainda não foram validados em fraude ou crédito.",
+  "titulo": "Dia calmo: só um paper conceitual sobre modelos tabulares",
+  "destaque": "Nada que mude decisão de adoção hoje. O único item novo é um paper de arXiv sobre tabular foundation models para decisão corporativa, sem resultados em fraude ou crédito.",
   "itens_novos": 1,
   "principal": {
-    "titulo": "Prior Labs lança o Autofit: agente que leva um dataset tabular a modelo final dentro do Claude Code",
-    "url": "https://x.com/prior_labs/status/2129940041992724988"
+    "titulo": "Paper propõe repensar tabular foundation models para decisão com dados corporativos",
+    "url": "http://arxiv.org/abs/2612.11450v1"
   },
   "fontes_com_falha": [
+    "Coleta de 09/12 ausente (usada a de 08/12)",
     "X @RohanRamanath: HTTPError",
-    "X @nubank: HTTPError",
-    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError na coleta; busca web sem resultado"
+    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError"
   ]
 }

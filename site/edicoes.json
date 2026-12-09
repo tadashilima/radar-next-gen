@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-09",
+    "data": "2026-12-09",
+    "titulo": "Dia calmo: só um paper conceitual sobre modelos tabulares",
+    "destaque": "Nada que mude decisão de adoção hoje. O único item novo é um paper de arXiv sobre tabular foundation models para decisão corporativa, sem resultados em fraude ou crédito.",
+    "resumo": [
+      "Coleta de hoje ainda não havia rodado; usei a de 08/12.",
+      "Sem novidade de LDM, bancos ou reguladores nas buscas."
+    ],
+    "itens": [
+      {
+        "titulo": "Paper propõe repensar tabular foundation models para decisão com dados corporativos",
+        "url": "http://arxiv.org/abs/2612.11450v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-07",
+        "porque": "Discute TFMs com ontologias para tomada de decisão em dados corporativos, indo além de predição. Vale como referência conceitual; o resumo não traz resultados em fraude ou crédito."
+      }
+    ],
+    "perguntas": []
+  },
+  {
     "id": "2026-12-08",
     "data": "2026-12-08",
     "titulo": "Dia calmo: Prior Labs leva agente de modelagem tabular ao Claude Code",

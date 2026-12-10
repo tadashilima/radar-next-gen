@@ -1,0 +1,337 @@
+{
+ "gerado_em": "2026-12-10T00:54:07+00:00",
+ "janela_dias": 3,
+ "arxiv": [
+  {
+   "titulo": "nanoMaternalPFN: A Family of Efficient Lightweight Tabular Foundation Models for Maternal and Perinatal Health Prediction",
+   "url": "http://arxiv.org/abs/2612.13471v1",
+   "data": "2026-12-08",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Maternal and perinatal prediction in low-resource settings often has few labeled records to learn from and limited compute to deploy on. We present nanoMaternalPFN, a family of lightweight tabular foundation models with three configurations of 357K, 830K and 2.75M parameters, pretrained on synthetic tasks and predicting from labeled context records with frozen weights. We evaluate two Tiny checkpoints, pretrained on a generic prior and on a 70% maternal-informed prior mixture, against single-estimator TabPFN v2 on eight retrospective tasks from seven source cohorts, with 16-64 labeled records per task. Both Tiny checkpoints had AUROC close to TabPFN v2: +0.41 points for Tiny Generic (cohort-"
+  },
+  {
+   "titulo": "In-Context Learning with Tabular Foundation Models for Methane Emission Classification",
+   "url": "http://arxiv.org/abs/2612.12277v1",
+   "data": "2026-12-08",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Methane emissions from natural gas production infrastructure can be classified as vented, meaning expected during normal operation, or fugitive, meaning emissions caused by leaks. This distinction is important because regulations are being developed to impose fines for excessive fugitive emissions. Current classification methods rely on labor-intensive manual Optical Gas Imaging (OGI) surveys or on-site sensor measurements. Although less expensive than OGI, on-site sensors can have difficulty distinguishing vented from fugitive emissions. Because fugitive emissions must be addressed promptly, automated classification using machine learning could improve efficiency. We evaluate whether in-con"
+  },
+  {
+   "titulo": "Robustness from the Prior: Regression in Context from Contaminated Tables",
+   "url": "http://arxiv.org/abs/2612.12150v1",
+   "data": "2026-12-07",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Tabular foundation models predict a new row from the rows of a table that they read as context. They are trained on synthetic tables without recording errors. We show that when a real table does contain errors, a predictor that is consistent for the distribution of the rows learns the distribution of the recorded outcomes, errors included. Its excess error then tends to a constant that is quadratic in the share of bad rows and linear in their size, and more rows do not remove it. We then put the errors into the prior: training continues on synthetic tables whose context rows are contaminated while the query targets stay clean. We prove that the target of this training weighs the clean and th"
+  },
+  {
+   "titulo": "Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations",
+   "url": "http://arxiv.org/abs/2612.11450v1",
+   "data": "2026-12-07",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "The next frontier for enterprise AI will include the development of flexible, pervasive systems that can take enterprise-level objectives and automate decision-making in a manner that optimizes for them. Building such systems at scale requires foundation models specifically designed for enterprise data, yet private enterprise tables are generally not accessible as training data for general-purpose foundation models. Moreover, enterprise tables are fragmented across clients, campaigns, and operational units, with heterogeneous and often non-overlapping schemas. We address this challenge through ontology renormalization; rather than forcing heterogeneous schemas into a shared feature vocabular"
+  },
+  {
+   "titulo": "HAT-GPT-S: A Structurally-Aware Foundation Model for Hierarchical Transaction Sequences",
+   "url": "http://arxiv.org/abs/2612.13142v1",
+   "data": "2026-12-08",
+   "query": "all:\"transaction\" AND all:\"foundation model\"",
+   "resumo": "We introduce HAT-GPT-S, a foundation model for hierarchically structured sequences, demonstrated on payment transaction data: histories with inherent structure across multiple levels, yet typically modeled as flat sequences. HAT-GPT-S composes Transformers hierarchically along the levels of data organization: a causal encoder learns temporal patterns locally within transactions grouped by categorical attributes, and a bidirectional encoder aggregates them into higher-level, entity-wide representations. Amounts are modeled numerically rather than discretized, preserving additivity across hierarchy levels, and a quantile objective at the group and aggregate levels trains the group forecasts to"
+  },
+  {
+   "titulo": "TimeH2O: A Foundation Model for Time Series Forecasting",
+   "url": "http://arxiv.org/abs/2612.13597v1",
+   "data": "2026-12-08",
+   "query": "all:\"prior-data fitted\"",
+   "resumo": "We present TimeH2O, a foundation model for zero-shot probabilistic forecasting trained on a mixture of real time series and series drawn from a prior over temporal causal models. Each draw from this prior specifies how patterns such as trends and seasonal cycles evolve within a series and how changes in one series propagate to another. As a prior-data fitted network, TimeH2O learns to estimate future quantiles from the observed history of each series. A decoder predicts contiguous spans of withheld values, so a single training series supplies prediction targets at several forecast origins and lead times. A separately trained adapter lets TimeH2O use covariates known over the forecast horizon"
+  }
+ ],
+ "huggingface": {
+  "papers": [
+   {
+    "titulo": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
+    "url": "https://huggingface.co/papers/2612.10511",
+    "data": "2026-12-06",
+    "resumo": "As frontier AI agents advance on financial QA and structured workbook tasks, maintaining benchmark headroom while staying grounded in real-world economic work remains a central challenge; we show that forward, first-principles construction -- faithfully reproducing core institutional assignments -- naturally yields deeply unsaturated evaluations. We introduce Finance Last Exam, a benchmark of 28 long-horizon tasks (1,346 atomic checks, including 89 hard red-line gates) across five verticals -- PE & Fundamental Research (7), Investment Banking (3), Asset Management & Risk (6), Strategy Consulting & Commercial Due Diligence (6), and Insurance & Actuarial (6) -- spanning seven global and China "
+   },
+   {
+    "titulo": "Proximal Actor-Critic",
+    "url": "https://huggingface.co/papers/2612.10857",
+    "data": "2026-12-06",
+    "resumo": "Credit assignment drives sample efficiency in reinforcement learning (RL), especially as large language model (LLM) RL shifts toward long-horizon, multi-turn tool use. Although actor-critic methods address credit assignment via a learned value model, critics are largely abandoned in LLM RL because they are difficult to train reliably and rarely justify their cost. We revisit value modeling and identify two root causes of critic failure: a) squared-error regression conflicts with cross-entropy pretraining, failing to leverage pretrained representations, and b) under proximal policy updates, small value drift is buried in large return variance, corrupting the critic online. To address both, we"
+   },
+   {
+    "titulo": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+    "url": "https://huggingface.co/papers/2612.10884",
+    "data": "2026-12-06",
+    "resumo": "We present a large-scale study of agentic memory on DejaVuBench, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algorithmic optimization, and software engineering. We evaluate two forms of experience transfer: continual learning across streams of related tasks that process 6--35M new tokens per run (far exceeding a 1M-token context window), with mid-stream policy changes and irrelevant interruptions; and self-improvement through repeated attempts at the same task. We compare in-context learning against external memory systems across nine frontier and open-weight models. Our findings are sobering. The memory m"
+   },
+   {
+    "titulo": "Three Types of Cost-Aware LLM Routing",
+    "url": "https://huggingface.co/papers/2612.07500",
+    "data": "2026-12-03",
+    "resumo": "Achieving comparable or higher levels of intelligence with fewer resources is a central goal of cost-aware artificial intelligence. Large language model (LLM) routing offers a simple and economical way to pursue this goal through dynamic model selection, exploiting heterogeneity in model capabilities and inference costs without modifying model parameters. However, existing cost-aware routing methods often address different economic needs but are described in similar terms and evaluated using similar metrics, making fair comparisons between methods difficult. Here, from an economic perspective, we identify three fundamental types of cost-aware LLM routing according to how inference resources "
+   }
+  ],
+  "modelos_prior_labs": []
+ },
+ "github": [],
+ "x": [
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2130671400864350623",
+   "texto": "One default fit of TabPFN-4 would have won 7 Kaggle prize-money competitions. Autofit, @ph_singer’s agent on top of it, took 11 first places, one of them from #202 to 1st.",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2130671414093156507",
+   "texto": "Read the Kaggle results in the TabPFN-4 report: https://qr.priorlabs.ai/tabpfn4-launch-xs04\nSee how Autofit climbs the leaderboard, from Philipp: https://qr.priorlabs.ai/tabpfn4-launch-xs05\nJoin the Impress the Grandmaster challenge, open until 24 Dec: https://qr.priorlabs.ai/tabpfn4-launch-xs06",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2130302406114361840",
+   "texto": "Last week we released TabPFN-4. Give it your messy table, up to 10M rows, and it predicts in a single forward pass, no weeks of feature engineering first. 100x faster than the previous generation, and new data goes in without retraining. https://qr.priorlabs.ai/tabpfn4-launch-xs02",
+   "data": "2026-12-08"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2130248543910920643",
+   "texto": "Door 8 of the Advent of TabPFN-4 is open: the Thinking challenge.\n\nTabPFN-4-Thinking ranks #1 on TabArena and BeyondArena, and first in all 16 BeyondArena views. It gets there by spending a bit more compute at prediction time.\n\nSo when is that worth it? Show us. Run Thinking on and off on a few datasets, or build an app where the extra accuracy really matters. Best entry wins a €500 gift card.\n\nThe door stays open for three weeks. Link below.",
+   "data": "2026-12-08"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2130248563397677472",
+   "texto": "Open door 8: https://qr.priorlabs.ai/tabpfn4-launch-xs03",
+   "data": "2026-12-08"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2129940041992724988",
+   "texto": "10 experiments in just a few minutes, and RMSE down 85%.\n\nWatch @tuanacelik take a bike rental dataset to a final model in Claude Code, catching data leakage and taking domain hints along the way.\n\nWe'd love to see you try Autofit! Impress our Kaggle Grandmaster @ph_singer, who built it, and win a €500 gift card. Entries close 24 Dec.\n\nhttps://qr.priorlabs.ai/autofit-launch-xs04",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2129940054483382398",
+   "texto": "Full walkthrough: https://youtu.be/BRcc5vlFNek\nEnter Advent door 3: https://qr.priorlabs.ai/autofit-launch-ls04",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/VasquesXavier/status/2129899977824457098",
+   "texto": "Great two days at #AdoptAI 🇫🇷 A masterclass with @GaelVaroquaux @Probabl on @IBM Bob + Skore: combining agentic software engineering with deep data science expertise. An Adopt AI Talks podcast on digital sovereignty. A fantastic collective presence from @IBM\nProud of the team. 💙",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2130664175370121479",
+   "texto": "Thank you @ADFinanceWeek for inviting me to moderate an incredible panel with \n\n@Checkout @AntGroup @networkonsocial and LuLu financial",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/CNBC/status/2130544759517147645",
+   "texto": "Jamie Dimon, David Solomon to attend White House AI security meeting https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html?taid=6b18f00c50f73c00011d3675&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/nischayup/status/2130389970745475296",
+   "texto": "btw Tempo also now has the most CADD (@TetraDigitalGrp) balance across chains. \n\nEarly days for non-USD stables but things are growing!",
+   "data": "2026-12-08"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2130578262363345226",
+   "texto": "What is regulatory capture?",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2130543455508341102",
+   "texto": "It's been hard to figure out what a token is. Not all tokens are created equal!\n\nTokenized securities need the digital EDGAR\n\nhttps://www.prnewswire.com/news-releases/bluprynt-launches-explorer-a-public-registry-for-tokenized-asset-intelligence-302960729.html",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/jeff_weinstein/status/2130433906054959326",
+   "texto": "[New] for agent builders… @stripe is shipping a new way for agents to discover and pay for tools in real time from a human's @link balance\n\nFor many tasks, agents are better, faster, and cheaper when they use tools (API calls, MCP prompts, etc.) instead of churning through tokens to rebuild solutions. But there's still too much friction:\n\n1/ Agents don't always have programmable funds.\n2/ Tool providers aren't ready for pay-as-you-go usage.\n3/ Agents need a routing algorithm to go from prompts to tools.\n4/ Micropayments in stablecoin need to work across protocols at high speed and settle quick",
+   "data": "2026-12-08"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/tempo/status/2130347478562246833",
+   "texto": "On most blockchains, a payment lands in an account's balance the moment it's sent, never giving compliance teams the time to review it.\n\nReceive Policies on Tempo hold any payment that fails an account's rules in escrow, so banks can run their suspense account workflows onchain.",
+   "data": "2026-12-08"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2130258204429107278",
+   "texto": "This is a killer data point.\n\nA 1% equivalent to GDP inflow of remittances cuts exchange rate volatility by 13% over 2 years and raises bank depositors by 7 to 8% within 4 years.\n\nI wonder if that holds for stablecoins or if both are no longer true?",
+   "data": "2026-12-08"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2130244318258704876",
+   "texto": "When the BIS calls your selloff \"healthy\" you know AI is systemically important.\n\nIt also suggests they don't believe this is a bubble burst scenario.",
+   "data": "2026-12-08"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2130243890955596142",
+   "texto": "California is not letting banks push personal-agent liability onto consumers without a fight.\n\nThey're saying Reg E caps consumer liability for authorized transfers at $500. \n\nI'm surprised it's not more of an outrage how much banks are trying to avoid some level of responsibility here. \n\nSurely, they're perfectly placed to protect consumers. In a world where the morally outraged wing of politics seems to hate big tech, the banks are still quietly trying to terms and conditions their way out of things.",
+   "data": "2026-12-08"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/Cointelegraph/status/2130118739878089058",
+   "texto": "🔥 JUST IN: Tempo announces a Post-Quantum Readiness Group with Coinbase, Stripe, Aave, Chainlink and others to move its stablecoin infrastructure to post-quantum security by Q1 2027.",
+   "data": "2026-12-08"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/zcabrams/status/2130032215136555335",
+   "texto": "OUSD vaults are now live with Morpho\n\nparticularly excited about fixed rate vaults, which enable entirely new (and significantly larger) lending markets to benefit from defi rates",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/matthuang/status/2130014902588961203",
+   "texto": "Important and good (imo) set of cryptography predictions from @VitalikButerin",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/varunsrin/status/2130023170702979510",
+   "texto": "Everyone is moving to post-quantum secure algorithms. \n\nSLH-DSA or SPHINCS+ is one of the algorithms that @tempo will support very soon. I made a video to explain how it works and why its quantum secure. \n\nIt's beginner friendly - if you know how hash functions work, you can understand SLH-DSA.",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/tempo/status/2130030113161089265",
+   "texto": "Visa moved $18 trillion last year. The banks settling it for merchants still take weekends off.\n\n“Blockchains don’t take bank holidays” as @Visa’s head of crypto @cuysheffield puts it.\n\nHear why Visa chose to work with Tempo on scaling payments and run their own validator:",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/randgroup/status/2129912629284237669",
+   "texto": "Notice how every quantum headline names Bitcoin... and never your bank.\n\nBanks are thousands of old systems glued together, and the governments setting the 2035 deadline can't even agree on a budget.\n\nIf quantum lands, Bitcoin is the lifeboat.",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/soupsranjan/status/2130072653306434035",
+   "texto": "We recently tested TypeSafe AI’s Jev against Opus 5.5 to see how well it could detect fraud.\n\nWe ran the same 100 labeled fraud events through both models and asked, “Is this event fraud?”\n\nI came away with 3 big takeaways:\n\n1. Jev won on both speed and cost.\n\nI’ll share the numbers but don’t focus too much on them. The important difference is that, at scale, Jev would be considerably cheaper and its speed would allow us to use it for real-time fraud detection while Opus’ speed means using it for real-time fraud detection would be challenging.\n\nThe numbers:\n- Jev cost $0.02 per 100 event run w",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/BitGo/status/2130106678905626733",
+   "texto": "Today @tempo announced the new Post-Quantum Readiness Group, and BitGo has been selected as a founding member, joining other infrastructure leaders in the space.\n\nSecuring digital assets for the long term means preparing for what comes next, and we're dedicated to helping align the industry on post-quantum standards.",
+   "data": "2026-12-08"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/borjaneira_/status/2130105412733018423",
+   "texto": "Nothing like the Avengers assembling to take down Doom",
+   "data": "2026-12-08"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2130786899824386062",
+   "texto": "Nailed it! Sequoia Capital partner Pat Grady:\n\n“AGI is already here. Most companies just haven't noticed yet”.\n\nOne of the clearest AI briefings I've seen this year.\n\nIn just 15 minutes, Grady walks Boston College's investment committee through what Sequoia is seeing right now:\n\n→ The real opportunity is the gap between what models can do and what companies actually use\n→ Software is a $650B market, services are $10-20T, and AI is going after the second one\n→ The best startups are moving workloads off foundation models and onto open source\n\nCoupled with this deep dive, it reframes the pace and",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2130760441383010384",
+   "texto": "Google just published a paper on how quantum computers could steal Bitcoin.\n\nA lot of people are calling it the end of quantum FUD.\n\nThe paper points the other way.\n\nGoogle's researchers estimate that just 13 linked quantum computers could crack the secret key to a Bitcoin wallet in about 21 seconds.\n\nThat's fast enough to steal coins while a transaction is still waiting to go through.\n\nThe odds of pulling that off on Bitcoin jump from ~61% to ~96%. And for the first time, Ethereum is in range too.\n\nSure, the hardware isn't here yet.\n\nBut once it is, a wallet can be emptied in less time than i",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2130725542701969801",
+   "texto": "This is a must listen. Rick Rubin on AI & creativity:",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2130657781279510938",
+   "texto": "Demis Hassabis says humans must stay in control of AI.\n\nHis red line is closed-loop recursive self-improvement, where machines build new versions of themselves without human oversight.\n\nHe wants AI built as the ultimate tool for science, with people in charge.\n\nThe head of Google DeepMind is drawing the line exactly where the race is heading.\n\nThe most dangerous AI feature is the one that takes the human out of the loop.",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2130606475508621486",
+   "texto": "OpenAI and Anthropic will absorb every AI product that gets better when their models do.\n\nHere’s how to build, and back, the ones they cannot touch: https://linas.substack.com/p/ai-startup-moats-openai-anthropic",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2130386785943290247",
+   "texto": "Silicon Valley was a documentary ",
+   "data": "2026-12-08"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2130327011621020057",
+   "texto": "Claude just killed 1000 fintech startups",
+   "data": "2026-12-08"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2130254720061038948",
+   "texto": "A PhD project that was supposed to take 4 years just got done in 3 weeks with $400 of AI subscriptions.\n\nImperial College mathematician Kevin Buzzard bought his student a $200 Claude account and a $200 Codex account.\n\nThree weeks later, the student came back with 75,000 lines of code and the project done.\n\n4 years of work now costs $400. Reprice everything accordingly.",
+   "data": "2026-12-08"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2130232501750653027",
+   "texto": "Many people are saying this.",
+   "data": "2026-12-08"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2130107744073973975",
+   "texto": "Asking different AI models to do stuff 😂",
+   "data": "2026-12-08"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2130031714311283074",
+   "texto": "Can’t believe Meta just shipped yet another AI device that could have been an app.\n\nWe never learn.",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2129966008089673851",
+   "texto": "Sam Altman just said OpenAI's latest internal models have broken his intuitions about what AI can and can't do.\n\nA year ago, he would have told you no computer was going to prove that something can't be cracked with any kind of computation.\n\nNow he says he's \"sort of agnostic.\"\n\nHorowitz's reaction: \"As far as humans were concerned, cryptography is pretty strong.\"\n\nEvery bank, wallet, and payment rail runs on the assumption that some math is simply too hard to crack. When the person running OpenAI says he's no longer sure where that line is, finance should be paying attention.\n\nThe hardest pro",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2129877824437641648",
+   "texto": "A brilliant example here is Grok Bot.\n\nYou can literally automate pretty much anything with this AI agent.\n\nFull breakdown & step-by-step playbook here: https://linas.substack.com/p/automate-anything-grok-bot",
+   "data": "2026-12-07"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2129843018257637431",
+   "texto": "Elon Musk says that once AI can solve the Riemann hypothesis, superintelligence is here by definition:\n\n\"No human can solve it… It's necessarily a superhuman thing.\"\n\nHe says the set of math problems AI can't solve is now \"a smaller set than what it can solve by pretty long.\"\n\nHe calls what's coming \"the supersonic tsunami,\" a wall of water moving faster than the speed of sound.\n\nMath has become the cleanest scoreboard for AI, because a proof is either right or wrong.",
+   "data": "2026-12-07"
+  }
+ ],
+ "reddit": [],
+ "falhas": [
+  "X @dholzmueller: HTTPError",
+  "X @RohanRamanath: HTTPError",
+  "X @rasbt: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/datascience: HTTPError",
+  "Reddit r/fintech: HTTPError"
+ ]
+}

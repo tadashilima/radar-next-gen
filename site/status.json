@@ -1,16 +1,18 @@
 {
-  "data": "2026-12-09",
+  "data": "2026-12-10",
   "novidade": true,
-  "titulo": "Dia calmo: só um paper conceitual sobre modelos tabulares",
-  "destaque": "Nada que mude decisão de adoção hoje. O único item novo é um paper de arXiv sobre tabular foundation models para decisão corporativa, sem resultados em fraude ou crédito.",
-  "itens_novos": 1,
+  "titulo": "Novo FM hierárquico para transações e rodada de resultados do TabPFN-4",
+  "destaque": "O HAT-GPT-S propõe um foundation model hierárquico para sequências de transações de pagamento, e a Prior Labs seguiu divulgando resultados do TabPFN-4 (Kaggle, 10M de linhas).",
+  "itens_novos": 6,
   "principal": {
-    "titulo": "Paper propõe repensar tabular foundation models para decisão com dados corporativos",
-    "url": "http://arxiv.org/abs/2612.11450v1"
+    "titulo": "HAT-GPT-S: foundation model hierárquico para sequências de transações de pagamento",
+    "url": "http://arxiv.org/abs/2612.13142v1"
   },
   "fontes_com_falha": [
-    "Coleta de 09/12 ausente (usada a de 08/12)",
+    "Coleta de 2026-12-10 ausente: usada a de 2026-12-09",
+    "X @dholzmueller: HTTPError",
     "X @RohanRamanath: HTTPError",
+    "X @rasbt: HTTPError",
     "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError"
   ]
 }

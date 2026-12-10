@@ -1,5 +1,75 @@
 [
   {
+    "id": "2026-12-10",
+    "data": "2026-12-10",
+    "titulo": "Novo FM hierárquico para transações e rodada de resultados do TabPFN-4",
+    "destaque": "O HAT-GPT-S propõe um foundation model hierárquico para sequências de transações de pagamento, e a Prior Labs seguiu divulgando resultados do TabPFN-4 (Kaggle, 10M de linhas).",
+    "resumo": [
+      "HAT-GPT-S: encoders hierárquicos sobre transações de pagamento, com valores numéricos preservados.",
+      "TabPFN-4: Prior Labs reporta 11 primeiros lugares no Kaggle com o agente Autofit (resultado do fornecedor).",
+      "Coleta de hoje ainda não havia rodado; foi usada a de 09/12."
+    ],
+    "itens": [
+      {
+        "titulo": "HAT-GPT-S: foundation model hierárquico para sequências de transações de pagamento",
+        "url": "http://arxiv.org/abs/2612.13142v1",
+        "fonte": "arxiv",
+        "tema": "transacional",
+        "sinal": "alto",
+        "data": "2026-12-08",
+        "porque": "Propõe modelar transações agrupadas por atributos e depois agregadas por entidade, em vez de sequências planas, mantendo valores numéricos em vez de discretizados. É uma arquitetura a comparar com as de FMs transacionais já em avaliação; os ganhos em fraude ainda precisam ser checados no paper."
+      },
+      {
+        "titulo": "TabPFN-4 e o agente Autofit: 11 primeiros lugares em competições do Kaggle",
+        "url": "https://x.com/prior_labs/status/2130671400864350623",
+        "fonte": "x",
+        "tema": "tabular",
+        "sinal": "medio",
+        "data": "2026-12-09",
+        "porque": "A Prior Labs diz que um único fit padrão do TabPFN-4 teria vencido 7 competições com prêmio. É resultado divulgado pelo próprio fornecedor, mas ajuda a calibrar o TabPFN como baseline contra GBMs em dados tabulares."
+      },
+      {
+        "titulo": "TabPFN-4: tabelas de até 10M de linhas em um único forward pass, sem retreino",
+        "url": "https://x.com/prior_labs/status/2130302406114361840",
+        "fonte": "x",
+        "tema": "tabular",
+        "sinal": "medio",
+        "data": "2026-12-08",
+        "porque": "Segundo a Prior Labs, a escala sobe para 10M de linhas e a inferência é 100x mais rápida que a geração anterior. Se confirmado, reduz a barreira de volume e latência para testar tabular FMs em crédito e fraude."
+      },
+      {
+        "titulo": "TabPFN-4-Thinking: mais computação na predição para liderar TabArena e BeyondArena",
+        "url": "https://x.com/prior_labs/status/2130248543910920643",
+        "fonte": "x",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-08",
+        "porque": "Mostra o trade-off de gastar mais compute na inferência para ganhar acurácia. Para produção com latência apertada, vale saber quando esse custo compensa."
+      },
+      {
+        "titulo": "TypeSafe AI testa o modelo Jev contra o Opus 5.5 em 100 eventos de fraude rotulados",
+        "url": "https://x.com/soupsranjan/status/2130072653306434035",
+        "fonte": "x",
+        "tema": "agentes",
+        "sinal": "baixo",
+        "data": "2026-12-07",
+        "porque": "Comparação informal, com amostra pequena, de um modelo especializado contra um LLM de fronteira em velocidade e custo. Serve só como indício; não substitui avaliação em volume real."
+      },
+      {
+        "titulo": "Robustness from the Prior: regressão em contexto com tabelas contaminadas",
+        "url": "http://arxiv.org/abs/2612.12150v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-07",
+        "porque": "Discute como tabular FMs, treinados em tabelas sintéticas sem erro, se comportam quando a tabela de contexto tem registros errados. Relevante para dados reais de crédito com ruído de rotulagem."
+      }
+    ],
+    "perguntas": [
+      "Uma arquitetura hierárquica compensa a complexidade frente a um transformer plano sobre transações no seu caso de fraude?"
+    ]
+  },
+  {
     "id": "2026-12-09",
     "data": "2026-12-09",
     "titulo": "Dia calmo: só um paper conceitual sobre modelos tabulares",

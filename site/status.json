@@ -1,18 +1,13 @@
 {
-  "data": "2026-12-10",
-  "novidade": true,
-  "titulo": "Novo FM hierárquico para transações e rodada de resultados do TabPFN-4",
-  "destaque": "O HAT-GPT-S propõe um foundation model hierárquico para sequências de transações de pagamento, e a Prior Labs seguiu divulgando resultados do TabPFN-4 (Kaggle, 10M de linhas).",
-  "itens_novos": 6,
-  "principal": {
-    "titulo": "HAT-GPT-S: foundation model hierárquico para sequências de transações de pagamento",
-    "url": "http://arxiv.org/abs/2612.13142v1"
-  },
+  "data": "2026-12-11",
+  "novidade": false,
+  "titulo": "",
+  "destaque": "",
+  "itens_novos": 0,
+  "principal": {},
   "fontes_com_falha": [
-    "Coleta de 2026-12-10 ausente: usada a de 2026-12-09",
-    "X @dholzmueller: HTTPError",
-    "X @RohanRamanath: HTTPError",
-    "X @rasbt: HTTPError",
-    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError"
+    "X: todos os perfis monitorados com HTTPError na coleta",
+    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError na coleta; WebSearch sem resultados novos",
+    "WebFetch bloqueado para canaltech.com.br e plaid.com (datas não verificadas)"
   ]
 }

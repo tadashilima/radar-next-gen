@@ -1,0 +1,307 @@
+{
+ "gerado_em": "2026-12-12T03:22:17+00:00",
+ "janela_dias": 3,
+ "arxiv": [
+  {
+   "titulo": "TFA: Adapting Tabular Foundation Models for Query Execution Time Prediction",
+   "url": "http://arxiv.org/abs/2612.17238v1",
+   "data": "2026-12-10",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Accurate query execution time prediction is important for effective database management. However, we identify three limitations in existing methods: insufficient operator dependency modeling, overlooked configuration effects, and limited adaptability to changing database environments. To overcome these limitations, we propose TFA, which adapts a pretrained tabular foundation model (PTFM) for query execution time prediction by incorporating query-specific execution modeling. It employs lightweight tree-based models to predict operator execution behaviors and explicitly captures their dependencies through top-down propagation rules. It also encodes database configurations and their interaction"
+  },
+  {
+   "titulo": "Does machine learning on Raman spectra still need preprocessing? A benchmark from chemometrics to tabular foundation models",
+   "url": "http://arxiv.org/abs/2612.15816v1",
+   "data": "2026-12-09",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Raman models now monitor bioreactors, identify bacteria, and screen body fluids for disease, and all of them depend on a preprocessing choice made before training. Most evidence for that choice comes from studies involving few datasets and models. Tabular foundation models (TFMs), which have only recently proven strong on tabular data, have also rarely been tested on Raman spectra. In a large-scale benchmark, we apply 26 preprocessing recipes, fixed sequences of steps such as smoothing, baseline correction, and normalization, to 15 models, from partial least squares (PLS) to TFMs, on 118 regression and classification tasks across 46 public datasets. We compare choosing a recipe in advance, o"
+  },
+  {
+   "titulo": "Agentic AI Systems as Digital Insiders: The MA-STITM Framework for Multi-Agent Insider Threat Detection and Control",
+   "url": "http://arxiv.org/abs/2612.14289v1",
+   "data": "2026-12-09",
+   "query": "all:fraud AND (all:\"foundation model\" OR all:LLM OR all:agent)",
+   "resumo": "Autonomous AI agents deployed in enterprises hold valid credentials, operate inside organizational trust boundaries, and execute consequential actions without per-action human approval: the same structural conditions that insider threat research identifies as preconditions for insider risk. We introduce the Multi-Agent Socio-Technical Insider Threat Model (MA-STITM), which maps the five CERT insider threat categories to agentic equivalents, adds a sixth agent-specific category (the Cascading Amplifier), and proposes six agentic overlay controls for NIST SP 800-53 Rev. 5. We evaluate the framework in Chimera, a five-agent, nine-tool simulation environment built on Gemini 3 Flash, through seve"
+  }
+ ],
+ "huggingface": {
+  "papers": [],
+  "modelos_prior_labs": []
+ },
+ "github": [],
+ "x": [
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/stable_takes/status/2131470418401804585",
+   "texto": "Stable Takes is back with Episode 9.\n\nJoin @dwr and @dankrad on the move to post-quantum cryptography and Tempo's response.\n\nIn this episode:\n• Suspected AI attacks on today's signatures\n• How Configurable Accounts on Tempo work\n• What the industry is doing to keep funds safe",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/dwr/status/2131023383391588494",
+   "texto": "Who is building SETI@home for unused AI subscription tokens?\n\nX hours before the weekly reset match my spare tokens to suitable scientific work.",
+   "data": "2026-12-10"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/JBSDC/status/2131163356564459688",
+   "texto": "It’s funny that there’s a micro-consensus that crypto is over/dead as large chunks of finance are adopting it or focusing on it. \n\nI think it’s because it’s turned out to be entirely financial technology in its use cases (so far) rather than general interest technology.",
+   "data": "2026-12-10"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2131332122149298278",
+   "texto": "Will these groups all do an avengers assemble style super movie next?",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2131326255999955327",
+   "texto": "This is mental \n\nAI is reconstructing what people see and hear through their MRI images.",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2131323773903057220",
+   "texto": "Smart \n\nGoogle is embedding its agentic checkout protocol in YouTube ads\n\nIncentive for merchants to adopt that UCP protocol even if agentic shopping volume is still low.",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2131322971738321230",
+   "texto": "The vibe has shifted \n\nI've A/B test headlines with social and newsletters.\n\nNegative framing anything on tech gets engagement rn.",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/zhygis/status/2131096826501812730",
+   "texto": "https://x.com/i/article/2130293833334243328",
+   "data": "2026-12-10"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/jevgenijs/status/2131059883940208912",
+   "texto": "Love this slide from Nubank's Investor Day presentation: Pix rewired a country... Stablecoins rewire the world! 👏🏻",
+   "data": "2026-12-10"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/Sikes_/status/2131049927929459189",
+   "texto": "a $1.8 trillion 401(k) provider has been down for 8+ days…\n\nno account access, no transactions, no call center, no information about the impact\n\nAnd… no one is really talking about it? The stock is down… a bit?? It’s all cool???",
+   "data": "2026-12-10"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/borjaneira_/status/2130974755461194210",
+   "texto": "As a European, I’m going to share my personal take on this, and needless to say, views are my own and don’t reflect my employer’s\n\nHonestly? My take is that I don’t get any of it. I genuinely need someone to make this make sense to me\n\nWe’ve been kicking around the idea of a retail digital euro for nearly a decade now, the launch has already been pushed beyond 2029, and I still can’t wrap my head around why we chose the most cumbersome route imaginable to fix what was fundamentally a payment scheme problem, not a currency problem\n\nWhen you pay with Visa or Mastercard in the eurozone, you’re al",
+   "data": "2026-12-10"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2130938425159385379",
+   "texto": "Can someone explain to me what problem a digital euro account capped at €3000 solves?\n\nSeriously?\n\nhttps://www.finextra.com/newsarticle/48878/ecb-president-lagarde-says-digital-euro-accounts-will-be-capped-at-3000",
+   "data": "2026-12-10"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/TokenizedPod/status/2130690681232392242",
+   "texto": "Host @cuysheffield on the latest episode said that Post-quantum migration's is a moving target⁣\n⁣\n\"We all depend upon cryptography. The entire crypto industry, banking, Internet security, we all depend upon cryptography.\"⁣\n⁣\n\"There is quantum risk, which have existed for some time. Those are new supercomputers that are gonna take time to build, and we don't know how long.\"⁣\n⁣\n\"There is risk of basically AI lab solving all math, which we just see all these math problems getting solved more and more that even without one of these supercomputers, if an AI model gets smart enough, it could just so",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2130918474838921614",
+   "texto": "\"European Neobanks can't crack America\"",
+   "data": "2026-12-10"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2130918339530612762",
+   "texto": "Consumer health matters.",
+   "data": "2026-12-10"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/dankrad/status/2130738902465966287",
+   "texto": "Want to learn how Sphincs+/SLH-DSA works? I wrote an explainer here:",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2130917988652007623",
+   "texto": "Maybe we do have until 2029 after all",
+   "data": "2026-12-10"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2130917230472802482",
+   "texto": "Now do prediction markets.",
+   "data": "2026-12-10"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2130885023851221298",
+   "texto": "Your homework for today\n\nHow SLH-DSA works by @dankrad \n\nhttps://tempo.com/blog/how-slh-dsa-works/?utm_source=x&utm_medium=social&utm_campaign=slh-dsa",
+   "data": "2026-12-10"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/tempo/status/2130671388575080909",
+   "texto": "Configurable accounts are live on Tempo.\n\nThis is the first major step on our roadmap to make Tempo post-quantum secure by the end of Q1 2027.\n\nAccounts on Tempo can now add and remove signing keys without changing their address.",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131558404770709543",
+   "texto": "Peter Thiel on why AI looks \"much worse for the math people than the word people.\"",
+   "data": "2026-12-12"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131489888004448735",
+   "texto": "In 1478, Leonardo da Vinci literally dropped the single piece of advice you will ever need:",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131450079290822823",
+   "texto": "Google DeepMind's Ege Erdil doesn't expect superintelligence in the next two years.\n\nHe has some good arguments.",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131386812073644167",
+   "texto": "insane jump",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131368545304932825",
+   "texto": "Palantir CEO Alex Karp just drew the sharpest line yet in the AI business model war.\n\n\"Their model is one company to rule them all. Our model is your company will exist and thrive.\"\n\nAt AIPCon 12, he pitched open-weight models plus Palantir's ontology, its map of a company's data and operations, as the way to own the whole stack, from compute to the front line.\n\nThe real fight in enterprise AI is over who ends up owning your business logic.",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131137615847886956",
+   "texto": "The Chair of the Federal Reserve just said \"Superintelligence\" at a press conference.\n\nKevin Warsh, yesterday:\n\n\"Advances in superintelligence are having a significant effect on our economy, and on the economies of our biggest trading partners.\"\n\nThen came the warning.\n\nBad actors are already using these tools to disrupt the US financial system, and the Fed is working across government to defend critical systems.\n\nHe also said that when he asks bankers about inflation, they steer the conversation to cyber.\n\nTurns out, the biggest AI risk to your money right now could be a hacker with a better ",
+   "data": "2026-12-10"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131105949385388051",
+   "texto": "Patrick Collison’s (Stripe CEO) advice for young people:",
+   "data": "2026-12-10"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131066931562344825",
+   "texto": "Wow, OpenAI seems to be looking for an alt man\n\nBig, if true",
+   "data": "2026-12-10"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131020498721009679",
+   "texto": "Elon Musk says the AI debt crisis is already here.\n\nHis point: if even Meta, with \"Niagara Falls levels of free cash flow,\" has trouble raising debt, there's little hope for companies below investment grade.\n\nInvestors still lined up for Meta's bonds in November. \n\nThe price is what changed:\n\n> Meta sold $15B of dollar bonds and got about $58B in orders\n> Its 2031 bond pays 5.85%, up from 4.55% in April\n> Free cash flow went negative last quarter, at -$2.12B\n> S&P cut its outlook on Meta's credit rating to negative\n\nWhen borrowing gets expensive for Meta, it gets brutal for everyone else.",
+   "data": "2026-12-10"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2130984269795181007",
+   "texto": "AI agents can do the work now. Your judgment is the one thing you can't hand over.\n\nIn one trial, experienced developers believed AI made them 20% faster. They were actually 19% slower.\n\nHere's how to keep thinking for yourself in the age of AI agents: https://linas.substack.com/p/critical-thinking-ai-agents",
+   "data": "2026-12-10"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2130786899824386062",
+   "texto": "Nailed it! Sequoia Capital partner Pat Grady:\n\n“AGI is already here. Most companies just haven't noticed yet”.\n\nOne of the clearest AI briefings I've seen this year.\n\nIn just 15 minutes, Grady walks Boston College's investment committee through what Sequoia is seeing right now:\n\n→ The real opportunity is the gap between what models can do and what companies actually use\n→ Software is a $650B market, services are $10-20T, and AI is going after the second one\n→ The best startups are moving workloads off foundation models and onto open source\n\nCoupled with this deep dive, it reframes the pace and",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2130760441383010384",
+   "texto": "Google just published a paper on how quantum computers could steal Bitcoin.\n\nA lot of people are calling it the end of quantum FUD.\n\nThe paper points the other way.\n\nGoogle's researchers estimate that just 13 linked quantum computers could crack the secret key to a Bitcoin wallet in about 21 seconds.\n\nThat's fast enough to steal coins while a transaction is still waiting to go through.\n\nThe odds of pulling that off on Bitcoin jump from ~61% to ~96%. And for the first time, Ethereum is in range too.\n\nSure, the hardware isn't here yet.\n\nBut once it is, a wallet can be emptied in less time than i",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2130725542701969801",
+   "texto": "This is a must listen. Rick Rubin on AI & creativity:",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2130657781279510938",
+   "texto": "Demis Hassabis says humans must stay in control of AI.\n\nHis red line is closed-loop recursive self-improvement, where machines build new versions of themselves without human oversight.\n\nHe wants AI built as the ultimate tool for science, with people in charge.\n\nThe head of Google DeepMind is drawing the line exactly where the race is heading.\n\nThe most dangerous AI feature is the one that takes the human out of the loop.",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2130606475508621486",
+   "texto": "OpenAI and Anthropic will absorb every AI product that gets better when their models do.\n\nHere’s how to build, and back, the ones they cannot touch: https://linas.substack.com/p/ai-startup-moats-openai-anthropic",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2131546655342362767",
+   "texto": "Nice! Base model releases are rarer than we want them to be. (PS: This one happens to be a looped transformer).\n\nFrom the model card:\n- 24 layers; the middle 12 run 3 times with shared weights (48 layer applications per token)\n- Mixture-of-Experts (MoE), 8 of 128 experts per token\n- hybrid local/global attention\n- 26.4B total, 5.4B active (3.4B with a single pass; each extra loop adds ~1.0B)\n- ~20GB checkpoint in NVFP4/MXFP8, runs on a single DGX Spark\n\nSince it's the checkpoint before SFT and RL, it's maybe a nice testbed for research interested in looking at how much of the looping benefit i",
+   "data": "2026-12-12"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2131404621071413378",
+   "texto": "I’ve been seeing images and hype around Anthropic’s model 7’s that shows a relatively big leap in performance without Chain of Thought (CoT) due to a recurrent looped transformer architecture. Looks impressive, and what we can conclude is that looped transformer designs definitely help. \n\nHowever, in my view, this is not a new breakthrough here. We saw the same thing for Astra many months ago (also a looped architecture).\n\nAlso, it doesn’t mean that CoT is dead. This plot shows the performance of models without CoT. A looped transformer that uses CoT reasoning, in addition to the increased com",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2131031386173661613",
+   "texto": "I spent a whole year on the Reasoning From Scratch book (built around Qwen), and it was a ton of work.\n\nHuge fan of Olmo and the Allen AI team; please just don't make me rewrite the whole thing...\n\nOn a serious note, huge thanks to @ClementDelangue, @Thom_Wolf, and the Hugging Face team for all the great work on the Model Hub ecosystem and fighting to keep open-weight access easy and seamless.",
+   "data": "2026-12-10"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/yajat_ai/status/2130735713977249981",
+   "texto": "I think learning to code is still important, maybe even more than before.\n\nAI can write the code, but understanding how things work helps you catch mistakes, make better architectural decisions, debug issues and know when the agent is going in the wrong direction.\n\nThe goal shouldn't be to compete with AI at writing code. It should be to understand enough to build better things with it.\n\nKnowing the fundamentals and knowing how to work with agents are two skills that complement each other.",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2130723116418818238",
+   "texto": "Is it still worthwhile to learn how to code even though the agent can/will write it? \n\nI still believe you will get more out of the agent if you understand both the tool and the subject matter. So, I suggest a two-pronged approach:\n\n1. Understand code & fundamentals to ask the right questions, develop taste, and nudge the agent in the right direction.\n\n2. Understand how to develop with agents. This is important for automating the tedious parts, moving faster, and not getting left behind.",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2130737193488359613",
+   "texto": "The shorter version: learn how to do the work, so then you’ll be better at automating the work.",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/ilovebatteries/status/2130695763147505990",
+   "texto": "chart of the day",
+   "data": "2026-12-09"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2130668790702825665",
+   "texto": "OpenAI recently proposed pre-training loss as a proxy for LLM progress. So I plotted it against the Artificial Analysis Progress Index to get a glimpse of the post-training contributions.\n\n(Axes rescaled so the slopes for GPT-3.5 -> GPT-4 match.)\n\nFrom GPT-4o to GPT-5.2, base loss barely moves (\"relative\"), but benchmark scores shoot up. We can call that the reasoning + RLVR era.\n\nPre-training still matters for the overall slope, though, and base loss is improving again lately.",
+   "data": "2026-12-09"
+  }
+ ],
+ "reddit": [],
+ "falhas": [
+  "X @FrankRHutter: HTTPError",
+  "X @Prior_Labs: HTTPError",
+  "X @noahholl: HTTPError",
+  "X @LennartPurucker: HTTPError",
+  "X @innixma: HTTPError",
+  "X @dholzmueller: HTTPError",
+  "X @RohanRamanath: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/datascience: HTTPError",
+  "Reddit r/fintech: HTTPError"
+ ]
+}

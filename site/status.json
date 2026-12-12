@@ -1,13 +1,12 @@
 {
-  "data": "2026-12-11",
+  "data": "2026-12-12",
   "novidade": false,
   "titulo": "",
   "destaque": "",
   "itens_novos": 0,
   "principal": {},
   "fontes_com_falha": [
-    "X: todos os perfis monitorados com HTTPError na coleta",
-    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError na coleta; WebSearch sem resultados novos",
-    "WebFetch bloqueado para canaltech.com.br e plaid.com (datas não verificadas)"
+    "X: perfis de pesquisa (FrankRHutter, Prior_Labs, noahholl, LennartPurucker, innixma, dholzmueller, RohanRamanath) com HTTPError na coleta; demais perfis sem conteúdo relevante",
+    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError na coleta; WebSearch sem resultados novos"
   ]
 }

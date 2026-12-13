@@ -1,12 +1,13 @@
 {
-  "data": "2026-12-12",
+  "data": "2026-12-13",
   "novidade": false,
   "titulo": "",
   "destaque": "",
   "itens_novos": 0,
   "principal": {},
   "fontes_com_falha": [
-    "X: perfis de pesquisa (FrankRHutter, Prior_Labs, noahholl, LennartPurucker, innixma, dholzmueller, RohanRamanath) com HTTPError na coleta; demais perfis sem conteúdo relevante",
+    "Coleta de hoje (2026-12-13) não existia; usada a de 2026-12-12",
+    "X: 15 perfis com HTTPError na coleta",
     "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError na coleta; WebSearch sem resultados novos"
   ]
 }

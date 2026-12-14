@@ -1,0 +1,207 @@
+{
+ "gerado_em": "2026-12-14T01:53:59+00:00",
+ "janela_dias": 3,
+ "arxiv": [],
+ "huggingface": {
+  "papers": [],
+  "modelos_prior_labs": []
+ },
+ "github": [],
+ "x": [
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2131388040518246654",
+   "texto": "Tabular foundation models used to slow down fast as tables grew. TabPFN-4 returns predictions on a 10 million row table in 38 minutes on a single GPU. TabPFN-3.5 needed 48 minutes for a table ten times smaller.",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2131388053885460968",
+   "texto": "Read the scaling results in the TabPFN-4 report: https://qr.priorlabs.ai/tabpfn4-launch-xs04",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/malleshpai/status/2132181515538772287",
+   "texto": "Since everyone is talking about cryptography, I figured I'd help get you up to speed about what and why if you weren't already... https://x.com/i/article/2131444324487286784",
+   "data": "2026-12-13"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2132138470629834880",
+   "texto": "Astra 6.3 just made this little FPS while I made dinner for the kids. \n\nThey're young so I wanted something that felt grimey without having blood and guts.\n\nSo it made it about bandits stealing music you had to get back. \n\nTook about an hour.",
+   "data": "2026-12-13"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/mhudack/status/2132001843118997885",
+   "texto": "The FT has become a backwards-looking paper. It prefers technological regression, high tax, high regulation, low progression policies while bemoaning the UK's low rate of growth. Public perception of the FT's \"neutrality\" or \"truthiness\" has not kept up but will converge.",
+   "data": "2026-12-13"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2132104550299410597",
+   "texto": "This is a problem with every payments instrument not just stables...\n\nPrior to the latest crypto leak, reporting also detailed A7 moving billions via SWIFT and international banks using front companies, forged invoices, and intermediary firms in jurisdictions including Hong Kong, the UAE, and the UK 👇\n\nhttps://www.acams.org/en/news/midweek-roundup-global-banks-served-a7-collins-fundraiser-used-shell-company-and-more?googsrc=ai-uk&__cf_chl_rt_tk=Cs40OFRF5TnAYsOC5tBPCzcdkPQ1j7HtWjpPPp0s_hoolSdJK2XFGnn914fgYTvjoyDR2iL_9fa6HY4N5wyzyX6kwqRzXXLdB1ThZEOddgS2HfXMtMeLmp72tWf8zein-4mwa_EtI-sYm5lO5dopijn",
+   "data": "2026-12-13"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2132004371013484772",
+   "texto": "People are underestimating the power of being able to go into 30+ markets in a single launch.\n\nStablecoin linked cards are a super power.",
+   "data": "2026-12-13"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sword_pdf/status/2131619449891438763",
+   "texto": "Vice City… inside Vice City. 🌴\n\nThat's GTA: Vice City Stories running on the in-game console in GTA VI. It's not a video file: it's a real PS2 emulator, PS6SX2, playing the real disc while you play as Jason.\n\nJason has been a PS6SX2 fan since day one, and now he finally has something to do between missions.\n\n🎮 How it works\n• Our PS2 core runs beside GTA VI on a jailbroken PS5 Pro\n• The PS2's graphics are drawn on GTA's own GPU, straight onto the console's screen in the world\n• Your controller and the game's sound go through GTA itself\n\n📀 What you get\n• PS6SX2 on the in-game console's Games pag",
+   "data": "2026-12-12"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/stable_takes/status/2131470418401804585",
+   "texto": "Stable Takes is back with Episode 9.\n\nJoin @dwr and @dankrad on the move to post-quantum cryptography and Tempo's response.\n\nIn this episode:\n• Suspected AI attacks on today's signatures\n• How Configurable Accounts on Tempo work\n• What the industry is doing to keep funds safe",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2131332122149298278",
+   "texto": "Will these groups all do an avengers assemble style super movie next?",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2131326255999955327",
+   "texto": "This is mental \n\nAI is reconstructing what people see and hear through their MRI images.",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2131323773903057220",
+   "texto": "Smart \n\nGoogle is embedding its agentic checkout protocol in YouTube ads\n\nIncentive for merchants to adopt that UCP protocol even if agentic shopping volume is still low.",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2131322971738321230",
+   "texto": "The vibe has shifted \n\nI've A/B test headlines with social and newsletters.\n\nNegative framing anything on tech gets engagement rn.",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2132235903212933479",
+   "texto": "The great irony of AI: it's making it easier than ever to start a company, yet harder than ever to build a successful one.\n\nYou can now go from an idea to a working product in a weekend, with a fraction of the capital and technical expertise it once required.\n\nThe problem? So can everyone else.\n\nAnd we're already seeing the consequences:\n\n→ Dozens of AI startups solving the same problem.\n→ Beautiful products with no paying customers.\n→ Founders shipping faster than they can understand their market.\n→ Features becoming commodities almost overnight.\n\nMeanwhile, what actually makes a business suc",
+   "data": "2026-12-13"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2132170024123273321",
+   "texto": "Anthropic co-founder & CEO Dario Amodei says that some tokens Claude outputs are worth a few cents, while others could be worth tens of millions of dollars.",
+   "data": "2026-12-13"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2132106226016117247",
+   "texto": "Vinod Khosla thinks AI will make most things nearly free by 2040.\n\nHis math: labor is about $15 trillion of US GDP, and AI could make most of it go away.\n\nHe says $10K to $30K a year could then buy more than a $100K income does today.\n\nEvery central bank is built to fight inflation. AI might soon hand them the opposite problem.",
+   "data": "2026-12-13"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131998021046915246",
+   "texto": "Google DeepMind co-founder Demis Hassabis has the cleanest AGI test I've heard:",
+   "data": "2026-12-13"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131852769636057167",
+   "texto": "How to build a product people want, according to Steve Jobs:",
+   "data": "2026-12-12"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131793904215134630",
+   "texto": "Anthropic CEO Dario Amodei asks Claude for advice on company decisions.\n\n\"It helps me to see through my own biases, the things I might miss because I'm looking through a cloudy lens.\"\n\nBut he doesn't want Claude to decide for anyone:\n\n\"At the end of the day, your choices are your own.\"\n\nThe best use of AI is a second opinion that never tells you what you want to hear.",
+   "data": "2026-12-12"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131777987309867279",
+   "texto": "Anyone can build an AI product now.\n\nAlmost no one can build an AI company.\n\nHere is how to escape competition, build moats that compound, & capture the value you create: https://linas.substack.com/p/how-to-build-an-ai-monopoly\n\nInspired by Peter Thiel & his thinking.",
+   "data": "2026-12-12"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131761343682199853",
+   "texto": "I’m never deleting this app",
+   "data": "2026-12-12"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131694105025446274",
+   "texto": "Here's a deep dive into what Sequoia partner Pat Grady told an endowment about AGI, $20 trillion markets, and 31x valuation jumps, and what founders and investors should do about it: https://linas.substack.com/p/sequoia-pat-grady-ai-briefing-agi",
+   "data": "2026-12-12"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131558404770709543",
+   "texto": "Peter Thiel on why AI looks \"much worse for the math people than the word people.\"",
+   "data": "2026-12-12"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131489888004448735",
+   "texto": "In 1478, Leonardo da Vinci literally dropped the single piece of advice you will ever need:",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131450079290822823",
+   "texto": "Google DeepMind's Ege Erdil doesn't expect superintelligence in the next two years.\n\nHe has some good arguments.",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131386812073644167",
+   "texto": "insane jump",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2131368545304932825",
+   "texto": "Palantir CEO Alex Karp just drew the sharpest line yet in the AI business model war.\n\n\"Their model is one company to rule them all. Our model is your company will exist and thrive.\"\n\nAt AIPCon 12, he pitched open-weight models plus Palantir's ontology, its map of a company's data and operations, as the way to own the whole stack, from compute to the front line.\n\nThe real fight in enterprise AI is over who ends up owning your business logic.",
+   "data": "2026-12-11"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2132133060837769481",
+   "texto": "By popular request, here’s the US/China <-> Europe version of my chart showing how open-weight LLMs build on each other.",
+   "data": "2026-12-13"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2131546655342362767",
+   "texto": "Nice! Base model releases are rarer than we want them to be. (PS: This one happens to be a looped transformer).\n\nFrom the model card:\n- 24 layers; the middle 12 run 3 times with shared weights (48 layer applications per token)\n- Mixture-of-Experts (MoE), 8 of 128 experts per token\n- hybrid local/global attention\n- 26.4B total, 5.4B active (3.4B with a single pass; each extra loop adds ~1.0B)\n- ~20GB checkpoint in NVFP4/MXFP8, runs on a single DGX Spark\n\nSince it's the checkpoint before SFT and RL, it's maybe a nice testbed for research interested in looking at how much of the looping benefit i",
+   "data": "2026-12-12"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2131776486914814394",
+   "texto": "I was curious how much latency the extra passes add, so I just tested this on my DGX Spark with vLLM.\n\nWith a 4,096-token prompt, I got the following decoding speeds.\n\n1 pass: 68.0 tokens/s\n2 passes: 48.6 tokens/s\n3 passes: 37.8 tokens/s\n\nNote that the default is 3 passes. Even with the additional latency, the model still feels snappy enough to use locally at those 37.8 tokens/s.",
+   "data": "2026-12-12"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2131404621071413378",
+   "texto": "I’ve been seeing images and hype around Anthropic’s model 7’s that shows a relatively big leap in performance without Chain of Thought (CoT) due to a recurrent looped transformer architecture. Looks impressive, and what we can conclude is that looped transformer designs definitely help. \n\nHowever, in my view, this is not a new breakthrough here. We saw the same thing for Astra many months ago (also a looped architecture).\n\nAlso, it doesn’t mean that CoT is dead. This plot shows the performance of models without CoT. A looped transformer that uses CoT reasoning, in addition to the increased com",
+   "data": "2026-12-11"
+  }
+ ],
+ "reddit": [],
+ "falhas": [
+  "X @RohanRamanath: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/datascience: HTTPError",
+  "Reddit r/fintech: HTTPError"
+ ]
+}

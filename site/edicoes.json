@@ -1,5 +1,57 @@
 [
   {
+    "id": "2026-12-15",
+    "data": "2026-12-15",
+    "titulo": "Dia calmo: Mastercard, TabPFN e crédito PJ em escala",
+    "destaque": "Sem item de sinal alto hoje. O mais relevante é a Mastercard descrevendo um large tabular model para fraude, ainda sem métricas públicas.",
+    "resumo": [
+      "Mastercard detalha LTM sobre transações, sem números de fraude",
+      "TabPFN v10.4.0 traz multi-alvo e FlashAttention-4",
+      "Estudo de falência/inadimplência com 5,3 mi de empresas-ano"
+    ],
+    "itens": [
+      {
+        "titulo": "Mastercard anuncia large tabular model treinado em bilhões de transações, com fraude entre os primeiros usos",
+        "url": "https://www.mastercard.com/global/en/news-and-trends/stories/2026/mastercard-new-generative-ai-model.html",
+        "fonte": "noticia",
+        "tema": "transacional",
+        "sinal": "medio",
+        "data": "2026-03-17",
+        "porque": "Mais uma bandeira apostando em FM tabular sobre transações; a empresa diz que supera ML padrão, mas sem números públicos de fraude. Vale pedir benchmarks ao avaliar fornecedores."
+      },
+      {
+        "titulo": "Previsão de falência e inadimplência com 5,3 milhões de empresas-ano: quais dados importam",
+        "url": "http://arxiv.org/abs/2612.21061v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "medio",
+        "data": "2026-12-13",
+        "porque": "Estudo em escala com dados de balanço e crédito granular mostra o peso de cada fonte de dado; útil como referência para crédito PJ e para decidir onde investir em features."
+      },
+      {
+        "titulo": "TabPFN v10.4.0: regressão multi-alvo, finetuning multi-alvo e backend FlashAttention-4",
+        "url": "https://github.com/PriorLabs/TabPFN/releases/tag/v10.4.0",
+        "fonte": "github",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-14",
+        "porque": "Multi-alvo e finetuning compartilhado facilitam testar TabPFN em vários alvos de risco de uma vez; FA4 reduz custo de inferência em GPUs recentes."
+      },
+      {
+        "titulo": "Treino intervencional em TabPFN-3.5: modelo tabular que responde do(.)",
+        "url": "http://arxiv.org/abs/2612.22012v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-14",
+        "porque": "Mostra tabular FMs indo de previsão para efeito causal, relevante para decisões de política de crédito, ainda em dados sintéticos e semissintéticos."
+      }
+    ],
+    "perguntas": [
+      "Que benchmark pedir a fornecedores de FM tabular/transacional para comparar com o GBM atual em fraude?"
+    ]
+  },
+  {
     "id": "2026-12-10",
     "data": "2026-12-10",
     "titulo": "Novo FM hierárquico para transações e rodada de resultados do TabPFN-4",

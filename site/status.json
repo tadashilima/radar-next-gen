@@ -1,13 +1,16 @@
 {
-  "data": "2026-12-14",
-  "novidade": false,
-  "titulo": "",
-  "destaque": "",
-  "itens_novos": 0,
-  "principal": {},
+  "data": "2026-12-15",
+  "novidade": true,
+  "titulo": "Dia calmo: Mastercard, TabPFN e crédito PJ em escala",
+  "destaque": "Sem item de sinal alto hoje. O mais relevante é a Mastercard descrevendo um large tabular model para fraude, ainda sem métricas públicas.",
+  "itens_novos": 4,
+  "principal": {
+    "titulo": "Mastercard anuncia large tabular model treinado em bilhões de transações, com fraude entre os primeiros usos",
+    "url": "https://www.mastercard.com/global/en/news-and-trends/stories/2026/mastercard-new-generative-ai-model.html"
+  },
   "fontes_com_falha": [
-    "Coleta de hoje (2026-12-14) não existia; usada a de 2026-12-13",
-    "X: perfil @RohanRamanath com HTTPError na coleta",
-    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError na coleta; WebSearch sem threads"
+    "X (7 perfis) com HTTPError na coleta",
+    "Reddit (r/MachineLearning, r/datascience, r/fintech) com HTTPError na coleta; sem WebSearch de Reddit",
+    "WebSearch NeoSpace LDM sem resultados relevantes"
   ]
 }

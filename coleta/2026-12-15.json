@@ -1,0 +1,89 @@
+{
+ "gerado_em": "2026-12-15T07:39:34+00:00",
+ "janela_dias": 3,
+ "arxiv": [
+  {
+   "titulo": "Predict and Intervene: What Interventional Training Adds to a Tabular Foundation Model",
+   "url": "http://arxiv.org/abs/2612.22012v1",
+   "data": "2026-12-14",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Tabular foundation models predict p(y|x), but questions about tables are often interventional. We ask what interventional training adds to such a model. We add 1.2M zero-initialised parameters for intervention state, experimental-row flags and column labels to TabPFN-3.5, and train all weights for one million steps on a prior over structural causal models with paired factual and intervened units. The same weights can thus be compared with their exact starting point, used as a plain S-learner, or queried with do(.); prediction-only controls probe the role of the prior. We compare with fourteen baselines and with simple estimators given the same side information, on synthetic, semi-synthetic a"
+  },
+  {
+   "titulo": "TFM as Policy: Learning to Act in Context with Tabular Foundation Models",
+   "url": "http://arxiv.org/abs/2612.21758v1",
+   "data": "2026-12-14",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Large language models used as policies (LLM-as-policy) enable reasoning and planning, but invoking autoregressive inference for every local action incurs substantial overhead. The promise of System 1+System 2 collaboration has attracted interest in fast System 1 models, yet existing approaches, such as JEV, rely primarily on LLMs. We introduce TFM-as-Policy, a fundamentally different paradigm in which frozen tabular foundation models (TFMs) acquire System 1 policies through in-context learning. Behavioral demonstrations form tabular context for action selection, with outcome conditioning where applicable. New interaction experience updates this context without gradient-based optimization. Fo"
+  },
+  {
+   "titulo": "Can a model pretrained on synthetic data accurately estimate statistics for places that surveys barely reach?",
+   "url": "http://arxiv.org/abs/2612.21724v1",
+   "data": "2026-12-14",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Demand for indicators broken down by region and population group is growing, yet the finer the breakdown, the fewer survey respondents each group contains. Small area estimation responds with mixed models that are tailored to each application and pool information across groups through area-specific random effects. Tabular foundation models, such as TabPFN, offer a different route: their assumptions are learned once from millions of synthetic datasets and applied to new data without fitting a model. They have proven accurate on datasets with hundreds to thousands of observations; estimating statistics for groups of only a handful of respondents is a harder test. We show that TabPFN estimates "
+  },
+  {
+   "titulo": "Before the Fall: Large-Scale Prediction of Bankruptcy and Default from Heterogeneous Data",
+   "url": "http://arxiv.org/abs/2612.21061v1",
+   "data": "2026-12-13",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "In this study, we develop a machine learning framework to forecast both bankruptcy and default one year ahead. We use data on Italian firms from heterogeneous sources, including balance-sheet variables, financial ratios, granular credit information, and firm-level attributes over the period 2010-2024. In doing so, we construct a large-scale dataset of over 5.3 million firm-year observations. To the best of our knowledge, the dataset of our study has the richest set of predictors used in this domain to date. A primary objective of this work is to determine the optimal types of data required to predict each financial distress event. Our results show that bankruptcy prediction relies heavily on"
+  },
+  {
+   "titulo": "From Bounded Priors to First-Hitting-Time SDEs: Aligning Survival Foundation Models to Real-World Cohorts",
+   "url": "http://arxiv.org/abs/2612.20135v1",
+   "data": "2026-12-12",
+   "query": "all:\"prior-data fitted\"",
+   "resumo": "Prior-data fitted networks (PFNs) amortize Bayesian survival estimation via offline simulation, yet current survival PFNs sample from bounded-support ($P(T^* \\le b)=1$) or strictly proper ($P(T^* < \\infty)=1$) families, assigning zero mass to long-term survivor plateaus and diverging in sparse late tails. Rather than prescribing survival curves directly, we project a latent health-reserve process onto an absorbing failure boundary via a continuous-time first-hitting-time SDE (FHT SDE) prior, blending bounded priors with exact hitting times of a drifted Wiener diffusion in multimodal operational time. Via a continuous drift phase transition onto $(0, \\infty]$, it unifies conventional decay, h"
+  }
+ ],
+ "huggingface": {
+  "papers": [
+   {
+    "titulo": "Valen-Decision-1.5 Technical Report",
+    "url": "https://huggingface.co/papers/2612.19976",
+    "data": "2026-12-11",
+    "resumo": "Valen-Decision-1.5 is an open family of five fast, non-deliberative (System One) multimodal decision models (0.8B--27B). Given text, images, or video, the models return probabilities for predicates, choices, and ordinal scores in one forward pass without decoding text. We adapt the block-bidirectional attention used in Base Labs' Mammoth-1 and Elephant-1 to process multiple questions over a shared state. In the same pass, an anchor-free head uses the visual grid to locate each referent without requiring candidate boxes.\n  Across ten public tracks, mean negative log-likelihood and Brier score fall monotonically with model size. The 27B model leads five 27B-class peers on eight of nine shared "
+   },
+   {
+    "titulo": "Flux Learns to Write",
+    "url": "https://huggingface.co/papers/2612.06439",
+    "data": "2026-12-02",
+    "resumo": "Multimodal Diffusion Transformers (MM-DiTs) jointly attend to image and text tokens, introducing image-to-text feedback and implicit visually grounded semantics, making them promising for unified understanding and generation. However, existing approaches largely expose this capability only through pixel-level grounding and editing, while their reliance on full-sequence text denoising limits coherent long-range reasoning over jointly grounded visual and textual information. Moreover, weak cross-modal coupling limits visual feedback to textual reasoning, leading to semantic misalignment. We propose UniFlux, which adapts a pretrained MM-DiT for multimodal understanding using block-wise discrete"
+   },
+   {
+    "titulo": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+    "url": "https://huggingface.co/papers/2612.16507",
+    "data": "2026-12-09",
+    "resumo": "Typed decision models are cheap to build: developers quickly adapt a few public backbone checkpoints and deploy them for sensitive decisions such as financial risk assessment. We show that this also makes them easy to attack. The sibling attack crafts adversarial image perturbations on a public sibling adapted from the same checkpoint as a private target. Across six held-out targets, sibling-crafted perturbations flip 55.9\\% of initially correct decisions, compared with 15.4\\% for the shared ancestor and 62.5\\% for white-box attacks on the same targets. Layer-depth and gradient analyses reveal that this sibling advantage crystallizes at the final decision readout and siblings retain shared s"
+   }
+  ],
+  "modelos_prior_labs": []
+ },
+ "github": [
+  {
+   "repo": "PriorLabs/TabPFN",
+   "release": "v10.4.0",
+   "url": "https://github.com/PriorLabs/TabPFN/releases/tag/v10.4.0",
+   "data": "2026-12-14",
+   "notas": "### Added\n\n- Add a FlashAttention-4 attention backend for Hopper and Blackwell GPUs, installed with `pip install \"tabpfn[fa4]\"` (or `[fa4-cu13]` on CUDA 13) and used automatically for fp16 attention. bf16 stays on SDPA on Blackwell, with a one-time warning. The FA3 backend is unchanged and, when installed, still takes the Hopper calls it took before; FA4 serves the rest. ([#1291](https://github.com/PriorLabs/TabPFN/pull/1291))\n- Add multi-target regression to `TabPFNRegressor`: `fit` accepts `y` of shape `(n_samples, n_targets)`, and `predict` returns one column per target. With an integer `random_state`, each target is predicted exactly as a separate single-target fit would predict it, and all targets share one copy of the model weights. The per-target regressors are available as `target_estimators_`. ([#1449](https://github.com/PriorLabs/TabPFN/pull/1449))\n- Add multi-target finetuning to `FinetunedTabPFNRegressor`: `fit` accepts `y` of shape `(n_samples, n_targets)` and finetunes one shared model on all targets, and `predict` returns one column per target. Validation weighs every target equally, whatever its scale. ([#1450](https://github.com/PriorLabs/TabPFN/pull/1450))\n- Add a"
+  }
+ ],
+ "x": [],
+ "reddit": [],
+ "falhas": [
+  "X @Prior_Labs: HTTPError",
+  "X @RohanRamanath: HTTPError",
+  "X @emilygsands: HTTPError",
+  "X @sytaylor: HTTPError",
+  "X @LinasBeliunas: HTTPError",
+  "X @rasbt: HTTPError",
+  "X @NeoSpaceAI: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/datascience: HTTPError",
+  "Reddit r/fintech: HTTPError"
+ ]
+}

@@ -1,5 +1,48 @@
 [
   {
+    "id": "2026-12-16",
+    "data": "2026-12-16",
+    "titulo": "Agentes de IA chegam às contas no Brasil",
+    "destaque": "O Nubank abriu a conta para agentes de IA via MCP, com Pix aprovado no app. É um novo canal de transações que modelos de fraude terão de reconhecer.",
+    "resumo": [
+      "Nubank libera ChatGPT, Claude e outros agentes na conta via MCP",
+      "TFMs como política de decisão: nova pesquisa em arXiv",
+      "Dia fraco para foundation models em fraude e crédito"
+    ],
+    "itens": [
+      {
+        "titulo": "Nubank libera agentes de IA (ChatGPT, Claude) na conta via MCP, com pagamento Pix aprovado no app",
+        "url": "https://tecnoblog.net/noticias/nubank-libera-chatgpt-claude-e-outros-agentes-de-ia-direto-na-conta",
+        "fonte": "noticia",
+        "tema": "agentes",
+        "sinal": "medio",
+        "data": "2026-12-14",
+        "porque": "Agentes externos passam a iniciar pagamentos em contas de clientes, o que cria um novo vetor a ser coberto por modelos de fraude e autenticação em Pix. A exigência de aprovação no app é o controle declarado; vale acompanhar como o tráfego de agentes será sinalizado."
+      },
+      {
+        "titulo": "TFM as Policy: modelos fundacionais tabulares como política de decisão em contexto",
+        "url": "http://arxiv.org/abs/2612.21758v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-14",
+        "porque": "Propõe usar TFMs (in-context learning) como política de ação, evitando inferência autorregressiva de LLM a cada decisão. Ainda é pesquisa, mas aponta para decisões de baixa latência sem treino por tarefa."
+      },
+      {
+        "titulo": "Post no X afirma que agentes de IA roubaram 737 mil números de cartão de três processadores de pagamento",
+        "url": "https://x.com/maxkarpis/status/2132410091487817845",
+        "fonte": "x",
+        "tema": "producao",
+        "sinal": "baixo",
+        "data": "2026-12-14",
+        "porque": "Alegação não verificada de comprometimento em larga escala em processadores, não nos bancos. Se confirmada, aumenta a pressão sobre fraude em cartões com dados vazados em lote."
+      }
+    ],
+    "perguntas": [
+      "Como seu modelo de fraude vai distinguir pagamentos iniciados por agentes de IA dos iniciados pelo cliente?"
+    ]
+  },
+  {
     "id": "2026-12-15",
     "data": "2026-12-15",
     "titulo": "Dia calmo: Mastercard, TabPFN e crédito PJ em escala",

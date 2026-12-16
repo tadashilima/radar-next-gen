@@ -1,0 +1,224 @@
+{
+ "gerado_em": "2026-12-16T04:45:01+00:00",
+ "janela_dias": 3,
+ "arxiv": [
+  {
+   "titulo": "ClimateWeb: A Multimodal Graph Dataset of Authored and Received Climate Discourse on X",
+   "url": "http://arxiv.org/abs/2612.23115v1",
+   "data": "2026-12-14",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Climate change poses an unprecedented threat to global ecological stability and human society, demanding rapid and evidence-based solutions. Online climate communication plays a pivotal role in directing public focus and fostering engagement toward climate action, yet communicators lack evidence about how messages travel through heterogeneous and polarized online networks. To address this, we present ClimateWeb, a large-scale multimodal knowledge graph capturing image-bearing climate discourse on X (2019-2022), comprising 2,272,218 tweets, 2,784,446 replies, and 910,592 users with preserved interaction topology. ClimateWeb distinguishes each user's authored content from the content directed "
+  },
+  {
+   "titulo": "Predict and Intervene: What Interventional Training Adds to a Tabular Foundation Model",
+   "url": "http://arxiv.org/abs/2612.22012v1",
+   "data": "2026-12-14",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Tabular foundation models predict p(y|x), but questions about tables are often interventional. We ask what interventional training adds to such a model. We add 1.2M zero-initialised parameters for intervention state, experimental-row flags and column labels to TabPFN-3.5, and train all weights for one million steps on a prior over structural causal models with paired factual and intervened units. The same weights can thus be compared with their exact starting point, used as a plain S-learner, or queried with do(.); prediction-only controls probe the role of the prior. We compare with fourteen baselines and with simple estimators given the same side information, on synthetic, semi-synthetic a"
+  },
+  {
+   "titulo": "TFM as Policy: Learning to Act in Context with Tabular Foundation Models",
+   "url": "http://arxiv.org/abs/2612.21758v1",
+   "data": "2026-12-14",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Large language models used as policies (LLM-as-policy) enable reasoning and planning, but invoking autoregressive inference for every local action incurs substantial overhead. The promise of System 1+System 2 collaboration has attracted interest in fast System 1 models, yet existing approaches, such as JEV, rely primarily on LLMs. We introduce TFM-as-Policy, a fundamentally different paradigm in which frozen tabular foundation models (TFMs) acquire System 1 policies through in-context learning. Behavioral demonstrations form tabular context for action selection, with outcome conditioning where applicable. New interaction experience updates this context without gradient-based optimization. Fo"
+  },
+  {
+   "titulo": "Can a model pretrained on synthetic data accurately estimate statistics for places that surveys barely reach?",
+   "url": "http://arxiv.org/abs/2612.21724v1",
+   "data": "2026-12-14",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Demand for indicators broken down by region and population group is growing, yet the finer the breakdown, the fewer survey respondents each group contains. Small area estimation responds with mixed models that are tailored to each application and pool information across groups through area-specific random effects. Tabular foundation models, such as TabPFN, offer a different route: their assumptions are learned once from millions of synthetic datasets and applied to new data without fitting a model. They have proven accurate on datasets with hundreds to thousands of observations; estimating statistics for groups of only a handful of respondents is a harder test. We show that TabPFN estimates "
+  },
+  {
+   "titulo": "Before the Fall: Large-Scale Prediction of Bankruptcy and Default from Heterogeneous Data",
+   "url": "http://arxiv.org/abs/2612.21061v1",
+   "data": "2026-12-13",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "In this study, we develop a machine learning framework to forecast both bankruptcy and default one year ahead. We use data on Italian firms from heterogeneous sources, including balance-sheet variables, financial ratios, granular credit information, and firm-level attributes over the period 2010-2024. In doing so, we construct a large-scale dataset of over 5.3 million firm-year observations. To the best of our knowledge, the dataset of our study has the richest set of predictors used in this domain to date. A primary objective of this work is to determine the optimal types of data required to predict each financial distress event. Our results show that bankruptcy prediction relies heavily on"
+  }
+ ],
+ "huggingface": {
+  "papers": [
+   {
+    "titulo": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+    "url": "https://huggingface.co/papers/2612.21257",
+    "data": "2026-12-13",
+    "resumo": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training. For supervised fine-tuning, failure-guided synthesis creates evidence-grounded instructions for problem types identified from development-set errors. Accepted synthetic examples are combined with original instructions before joint "
+   },
+   {
+    "titulo": "Valen-Decision-1.5 Technical Report",
+    "url": "https://huggingface.co/papers/2612.19976",
+    "data": "2026-12-11",
+    "resumo": "Valen-Decision-1.5 is an open family of five fast, non-deliberative (System One) multimodal decision models (0.8B--27B). Given text, images, or video, the models return probabilities for predicates, choices, and ordinal scores in one forward pass without decoding text. We adapt the block-bidirectional attention used in Base Labs' Mammoth-1 and Elephant-1 to process multiple questions over a shared state. In the same pass, an anchor-free head uses the visual grid to locate each referent without requiring candidate boxes.\n  Across ten public tracks, mean negative log-likelihood and Brier score fall monotonically with model size. The 27B model leads five 27B-class peers on eight of nine shared "
+   },
+   {
+    "titulo": "Flux Learns to Write",
+    "url": "https://huggingface.co/papers/2612.06439",
+    "data": "2026-12-02",
+    "resumo": "Multimodal Diffusion Transformers (MM-DiTs) jointly attend to image and text tokens, introducing image-to-text feedback and implicit visually grounded semantics, making them promising for unified understanding and generation. However, existing approaches largely expose this capability only through pixel-level grounding and editing, while their reliance on full-sequence text denoising limits coherent long-range reasoning over jointly grounded visual and textual information. Moreover, weak cross-modal coupling limits visual feedback to textual reasoning, leading to semantic misalignment. We propose UniFlux, which adapts a pretrained MM-DiT for multimodal understanding using block-wise discrete"
+   },
+   {
+    "titulo": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+    "url": "https://huggingface.co/papers/2612.16507",
+    "data": "2026-12-09",
+    "resumo": "Typed decision models are cheap to build: developers quickly adapt a few public backbone checkpoints and deploy them for sensitive decisions such as financial risk assessment. We show that this also makes them easy to attack. The sibling attack crafts adversarial image perturbations on a public sibling adapted from the same checkpoint as a private target. Across six held-out targets, sibling-crafted perturbations flip 55.9\\% of initially correct decisions, compared with 15.4\\% for the shared ancestor and 62.5\\% for white-box attacks on the same targets. Layer-depth and gradient analyses reveal that this sibling advantage crystallizes at the final decision readout and siblings retain shared s"
+   }
+  ],
+  "modelos_prior_labs": []
+ },
+ "github": [
+  {
+   "repo": "PriorLabs/TabPFN",
+   "release": "v10.4.0",
+   "url": "https://github.com/PriorLabs/TabPFN/releases/tag/v10.4.0",
+   "data": "2026-12-14",
+   "notas": "### Added\n\n- Add a FlashAttention-4 attention backend for Hopper and Blackwell GPUs, installed with `pip install \"tabpfn[fa4]\"` (or `[fa4-cu13]` on CUDA 13) and used automatically for fp16 attention. bf16 stays on SDPA on Blackwell, with a one-time warning. The FA3 backend is unchanged and, when installed, still takes the Hopper calls it took before; FA4 serves the rest. ([#1291](https://github.com/PriorLabs/TabPFN/pull/1291))\n- Add multi-target regression to `TabPFNRegressor`: `fit` accepts `y` of shape `(n_samples, n_targets)`, and `predict` returns one column per target. With an integer `random_state`, each target is predicted exactly as a separate single-target fit would predict it, and all targets share one copy of the model weights. The per-target regressors are available as `target_estimators_`. ([#1449](https://github.com/PriorLabs/TabPFN/pull/1449))\n- Add multi-target finetuning to `FinetunedTabPFNRegressor`: `fit` accepts `y` of shape `(n_samples, n_targets)` and finetunes one shared model on all targets, and `predict` returns one column per target. Validation weighs every target equally, whatever its scale. ([#1450](https://github.com/PriorLabs/TabPFN/pull/1450))\n- Add a"
+  }
+ ],
+ "x": [
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/gakonst/status/2132895414244237579",
+   "texto": "INTRODUCING NANOCODE 1.0: FRONTIER HARNESS FOR DURABLE AGENTS\n\nNanocode 1.0 is competitive with Codex and Claude Code on Terminal-Bench 4.1 at comparable or lower cost per pass.\n\nI've been building Nanocode since July with the thesis that companies will want to own their agent harness without giving up the performance they get from Codex or Claude Code.\n\nWe got there by leaning into harness-model co-design & treating durability as a database problem.\n\nWe use Nanocode for all our internal work at Tempo through Pyramid. It also powers Centaur at Paradigm and I know a few other companies building",
+   "data": "2026-12-15"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2132879266366828725",
+   "texto": "You know what.\n\nI buy it.",
+   "data": "2026-12-15"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/DJ_Tao/status/2132828618334101714",
+   "texto": "Eric Trump Insider Trading ",
+   "data": "2026-12-15"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/kenwheeler/status/2132829233445835255",
+   "texto": "“skydive, complete the hr training”",
+   "data": "2026-12-15"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2132851075598180638",
+   "texto": "Feels fitting being at the @bankofengland on the day they launch their systemic stablecoin regime.\n\n🇬🇧🇬🇧🇬🇧",
+   "data": "2026-12-15"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2132843184438870488",
+   "texto": "PNew fraud vector just dropped",
+   "data": "2026-12-15"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2132819327812341872",
+   "texto": "There isn't a single AI model that can write. \n\nReviewing AI writing is constantly stepping on rakes and getting progressively more frustrated by it. \n\nI am begging one of the labs to let me be a human eval.\n\nPLEASE.",
+   "data": "2026-12-15"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/tempo/status/2132480822485893419",
+   "texto": "Anyone can verify that you signed a transaction without needing to see your private key.\n\nThe math that makes this possible is also what makes today’s digital signatures vulnerable.\n\n@malleshpai explains how it works:",
+   "data": "2026-12-14"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2132773409394209274",
+   "texto": "As someone who creates content, I gotta pour some respect on the TBPN boys.\n\nThese guys are so damn talented. \n\nCasually in santa outfits, going 3 hours a day, 5 days a week. \n\nAthletes.",
+   "data": "2026-12-15"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2132771602882339183",
+   "texto": "Nubank just connected its customers' bank accounts to ChatGPT and Claude.\n\n@Nubank isn't the first neobank to do this, but it's by far the biggest, and it'll normalize the experience while big banks are blocking.\n\n---\n\nOn Monday Nubank launched \"Nubank para IAs\" in Brazil. Customers can connect any AI assistant that supports MCP and choose what it gets to see.\n\nWith your permission, an agent can:\n• Check balances, transactions, card bills and limits\n• Group spending by category and compare bills\n• Confirm whether a Pix payment arrived\n• Find products online and prepare a Pix payment at compati",
+   "data": "2026-12-15"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2132768622020051111",
+   "texto": "This is the best thing that could happen for BNPL",
+   "data": "2026-12-15"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/velez_david/status/2132623933312757920",
+   "texto": "@nubank for agents, your agent’s preferred bank, now live in Brazil https://nu-mcp.nubank.com.br/",
+   "data": "2026-12-14"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2132732336416473127",
+   "texto": "I love this \n\nInstead of detecting if you used AI - of course you did - detect the effort of iteration and work you put in behind the scenes.\n\nProof of thought \nProof of sweat\nProof of grind \nProof of real work \n\nEven if AI did a lot of the output.",
+   "data": "2026-12-15"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/ccatalini/status/2132491218076790964",
+   "texto": "Today, we're launching Undertext: proof of work for writing and building with AI. Words may be free now, but it's still the thought that matters.\nhttps://x.com/ccatalini/status/2132490469762621774?s=20",
+   "data": "2026-12-14"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2132516282041880635",
+   "texto": "Just built my own calendar app for Android while commuting. AMA.\n\nWhy?\n\nBecause I have \n\n- 5 Gmail accounts\n- A couple of them put meeting blocks in the others, so people can't drop invites in when I'm \"free but not\"\n- The default gmail and 3rd party solutions were hard to create custom logic for\n\nSo now I have a single view of the day, no duplicates, despite the fact that underneath there are, in fact, multiple overlapping duplicates. \n\nI'm sure I'm not the only person who has this issue",
+   "data": "2026-12-14"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/maxkarpis/status/2132410091487817845",
+   "texto": "AI agents stole 737,793 card numbers from three payment processors (not the banks). \n\nRevolut entities were among the most affected:\n\n-Revolut Bank UAB (Lithuania): 47,872\n-Revolut Ltd (Ireland): 26,105\n-Revolut Ltd (UK): 10,211\n\nOther UK banks: Barclays ~13,200, Bank of Scotland ~13,000, Lloyds ~12,300, Nationwide ~6,850, plus Monzo, Starling and others.\n\n~400k cards unexpired, ~185k with CVVs.\n\nRevolut’s spokesperson: “We have been notified of security incidents at payment companies used by merchants… Revolut’s systems were not involved… As a precaution, we have contacted affected customers,",
+   "data": "2026-12-14"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2132468492746002805",
+   "texto": "Monzo reportedly just raised $500M at $9.4B, after Nubank talks at up to £10B fell apart.\n\nD.E. Shaw Ventures led the round, which mixes new money with existing shares changing hands. That's up 65% on the $5.7B employee share sale in 2024.\n\nMonzo has had quite the will they, won't they year:\n\n• Dec 2025: wins an EU banking licence in Ireland, as investors fight the board over the CEO and IPO\n• Mar 2026: quits the US, its second retreat after a failed US licence bid in 2021\n• Apr 2026: launches in Ireland with 100,000+ on the waitlist\n• Sep 2026: Nubank talks at up to £10B\n• Oct 2026: launches ",
+   "data": "2026-12-14"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2132411609301516426",
+   "texto": "US credit card borrowing has never been this expensive.\n\nThis coming crunch could make 2008 look small",
+   "data": "2026-12-14"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/malleshpai/status/2132181515538772287",
+   "texto": "Since everyone is talking about cryptography, I figured I'd help get you up to speed about what and why if you weren't already... https://x.com/i/article/2131444324487286784",
+   "data": "2026-12-13"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2132138470629834880",
+   "texto": "Astra 6.3 just made this little FPS while I made dinner for the kids. \n\nThey're young so I wanted something that felt grimey without having blood and guts.\n\nSo it made it about bandits stealing music you had to get back. \n\nTook about an hour.",
+   "data": "2026-12-13"
+  }
+ ],
+ "reddit": [],
+ "falhas": [
+  "X @FrankRHutter: HTTPError",
+  "X @Prior_Labs: HTTPError",
+  "X @noahholl: HTTPError",
+  "X @LennartPurucker: HTTPError",
+  "X @innixma: HTTPError",
+  "X @dholzmueller: HTTPError",
+  "X @GaelVaroquaux: HTTPError",
+  "X @autogluon: HTTPError",
+  "X @ChristophMolnar: HTTPError",
+  "X @RohanRamanath: HTTPError",
+  "X @nubank: HTTPError",
+  "X @emilygsands: HTTPError",
+  "X @LinasBeliunas: HTTPError",
+  "X @rasbt: HTTPError",
+  "X @NeoSpaceAI: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/datascience: HTTPError",
+  "Reddit r/fintech: HTTPError"
+ ]
+}

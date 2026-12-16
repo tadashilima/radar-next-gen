@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T04:45:01+00:00",
+ "gerado_em": "2026-12-16T19:55:00+00:00",
  "janela_dias": 3,
  "arxiv": [
   {
@@ -31,11 +31,11 @@
    "resumo": "Demand for indicators broken down by region and population group is growing, yet the finer the breakdown, the fewer survey respondents each group contains. Small area estimation responds with mixed models that are tailored to each application and pool information across groups through area-specific random effects. Tabular foundation models, such as TabPFN, offer a different route: their assumptions are learned once from millions of synthetic datasets and applied to new data without fitting a model. They have proven accurate on datasets with hundreds to thousands of observations; estimating statistics for groups of only a handful of respondents is a harder test. We show that TabPFN estimates "
   },
   {
-   "titulo": "Before the Fall: Large-Scale Prediction of Bankruptcy and Default from Heterogeneous Data",
-   "url": "http://arxiv.org/abs/2612.21061v1",
-   "data": "2026-12-13",
-   "query": "all:\"tabular foundation model\"",
-   "resumo": "In this study, we develop a machine learning framework to forecast both bankruptcy and default one year ahead. We use data on Italian firms from heterogeneous sources, including balance-sheet variables, financial ratios, granular credit information, and firm-level attributes over the period 2010-2024. In doing so, we construct a large-scale dataset of over 5.3 million firm-year observations. To the best of our knowledge, the dataset of our study has the richest set of predictors used in this domain to date. A primary objective of this work is to determine the optimal types of data required to predict each financial distress event. Our results show that bankruptcy prediction relies heavily on"
+   "titulo": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
+   "url": "http://arxiv.org/abs/2612.25112v1",
+   "data": "2026-12-15",
+   "query": "all:\"prior-data fitted\"",
+   "resumo": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models such as graph neural networks have been used to solve such problems. However, they often underperform, are bottlenecked by expressiveness, or require significant end-user expertise. Recent advances in prior-data fitted networks on tabular data have revolutionized classification and regression on this similar modality. In this paper, we introduce NeoGFM. It is a transformer-based model with neighbour attention trained on synthetic graph prior that support node and link tasks. We introduce a gener"
   }
  ],
  "huggingface": {
@@ -70,141 +70,60 @@
  "github": [
   {
    "repo": "PriorLabs/TabPFN",
+   "release": "v10.5.0",
+   "url": "https://github.com/PriorLabs/TabPFN/releases/tag/v10.5.0",
+   "data": "2026-12-16",
+   "notas": "### Added\n\n- Add `get_attention_readout` to `TabPFNClassifier` and `TabPFNRegressor` (TabPFN v3 and v3.5). It returns the attention that test rows put on train rows, from the classifier's attention decoder (`layer=\"decoder\"`) or from the last ICL layer (`layer=\"last_icl\"`, also for regression). A regressor fitted on several targets returns one readout per target. ([#1482](https://github.com/PriorLabs/TabPFN/pull/1482))\n\n### Fixed\n\n- `import tabpfn` works with scikit-learn 1.10, and on it the CPU quantile preprocessing gives the same features as on earlier versions. ([#1487](https://github.com/PriorLabs/TabPFN/pull/1487))\n- Fix `inference_precision=torch.bfloat16`, which raised `TypeError: Got unsupported ScalarType BFloat16` in fit or predict. The GPU preprocessing now reads the rows in float32 and casts them to bfloat16 only for the model. ([#1490](https://github.com/PriorLabs/TabPFN/pull/1490))\n"
+  },
+  {
+   "repo": "PriorLabs/TabPFN",
    "release": "v10.4.0",
    "url": "https://github.com/PriorLabs/TabPFN/releases/tag/v10.4.0",
    "data": "2026-12-14",
    "notas": "### Added\n\n- Add a FlashAttention-4 attention backend for Hopper and Blackwell GPUs, installed with `pip install \"tabpfn[fa4]\"` (or `[fa4-cu13]` on CUDA 13) and used automatically for fp16 attention. bf16 stays on SDPA on Blackwell, with a one-time warning. The FA3 backend is unchanged and, when installed, still takes the Hopper calls it took before; FA4 serves the rest. ([#1291](https://github.com/PriorLabs/TabPFN/pull/1291))\n- Add multi-target regression to `TabPFNRegressor`: `fit` accepts `y` of shape `(n_samples, n_targets)`, and `predict` returns one column per target. With an integer `random_state`, each target is predicted exactly as a separate single-target fit would predict it, and all targets share one copy of the model weights. The per-target regressors are available as `target_estimators_`. ([#1449](https://github.com/PriorLabs/TabPFN/pull/1449))\n- Add multi-target finetuning to `FinetunedTabPFNRegressor`: `fit` accepts `y` of shape `(n_samples, n_targets)` and finetunes one shared model on all targets, and `predict` returns one column per target. Validation weighs every target equally, whatever its scale. ([#1450](https://github.com/PriorLabs/TabPFN/pull/1450))\n- Add a"
+  },
+  {
+   "repo": "autogluon/autogluon",
+   "release": "v1.6.4",
+   "url": "https://github.com/autogluon/autogluon/releases/tag/v1.6.4",
+   "data": "2026-12-16",
+   "notas": "# Version 1.6.4\nThis is a minor release that raises dependency upper caps. Check here for the [AutoGluon v1.6.0 release notes](https://github.com/autogluon/autogluon/releases/tag/v1.6.0).\n\n## Dependencies\n* Raise the pyarrow upper cap to `<27` and the Pillow upper cap to `<14` by @shchur in https://github.com/autogluon/autogluon/pull/6128\n\npyarrow 26 and Pillow 13 require Python 3.11 or newer; Python 3.10 continues to resolve to pyarrow 25 and Pillow 12.\n\n**Full Changelog**: https://github.com/autogluon/autogluon/compare/v1.6.3...v1.6.4\n"
   }
  ],
  "x": [
   {
-   "perfil": "sytaylor",
-   "url": "https://x.com/gakonst/status/2132895414244237579",
-   "texto": "INTRODUCING NANOCODE 1.0: FRONTIER HARNESS FOR DURABLE AGENTS\n\nNanocode 1.0 is competitive with Codex and Claude Code on Terminal-Bench 4.1 at comparable or lower cost per pass.\n\nI've been building Nanocode since July with the thesis that companies will want to own their agent harness without giving up the performance they get from Codex or Claude Code.\n\nWe got there by leaning into harness-model co-design & treating durability as a database problem.\n\nWe use Nanocode for all our internal work at Tempo through Pyramid. It also powers Centaur at Paradigm and I know a few other companies building",
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2133206122001760312",
+   "texto": "NeurIPS is a wrap. It was great seeing so many of you across Sydney and Paris.\nWe're leaving with a bunch of fresh ideas!",
+   "data": "2026-12-16"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2132761589703143801",
+   "texto": "Door 15 of the Advent of TabPFN-4 is open: the TabPFN-Rel challenge.\n\nTabPFN-Rel predicts on linked tables (customers, orders, products) without flattening them by hand first. Show us what it can do. Best entry wins a €500 gift card.",
    "data": "2026-12-15"
   },
   {
-   "perfil": "sytaylor",
-   "url": "https://x.com/sytaylor/status/2132879266366828725",
-   "texto": "You know what.\n\nI buy it.",
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2132761602810417420",
+   "texto": "Open door 15: https://qr.priorlabs.ai/tabpfn4-launch-xs08",
    "data": "2026-12-15"
   },
   {
-   "perfil": "sytaylor",
-   "url": "https://x.com/DJ_Tao/status/2132828618334101714",
-   "texto": "Eric Trump Insider Trading ",
-   "data": "2026-12-15"
-  },
-  {
-   "perfil": "sytaylor",
-   "url": "https://x.com/kenwheeler/status/2132829233445835255",
-   "texto": "“skydive, complete the hr training”",
-   "data": "2026-12-15"
-  },
-  {
-   "perfil": "sytaylor",
-   "url": "https://x.com/sytaylor/status/2132851075598180638",
-   "texto": "Feels fitting being at the @bankofengland on the day they launch their systemic stablecoin regime.\n\n🇬🇧🇬🇧🇬🇧",
-   "data": "2026-12-15"
-  },
-  {
-   "perfil": "sytaylor",
-   "url": "https://x.com/sytaylor/status/2132843184438870488",
-   "texto": "PNew fraud vector just dropped",
-   "data": "2026-12-15"
-  },
-  {
-   "perfil": "sytaylor",
-   "url": "https://x.com/sytaylor/status/2132819327812341872",
-   "texto": "There isn't a single AI model that can write. \n\nReviewing AI writing is constantly stepping on rakes and getting progressively more frustrated by it. \n\nI am begging one of the labs to let me be a human eval.\n\nPLEASE.",
-   "data": "2026-12-15"
-  },
-  {
-   "perfil": "sytaylor",
-   "url": "https://x.com/tempo/status/2132480822485893419",
-   "texto": "Anyone can verify that you signed a transaction without needing to see your private key.\n\nThe math that makes this possible is also what makes today’s digital signatures vulnerable.\n\n@malleshpai explains how it works:",
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2132482249065144514",
+   "texto": "Not every row matters equally, and not every label is equally certain. TabPFN-4 now takes sample weights and label reliability, so its predictions follow what your business cares about.",
    "data": "2026-12-14"
   },
   {
-   "perfil": "sytaylor",
-   "url": "https://x.com/sytaylor/status/2132773409394209274",
-   "texto": "As someone who creates content, I gotta pour some respect on the TBPN boys.\n\nThese guys are so damn talented. \n\nCasually in santa outfits, going 3 hours a day, 5 days a week. \n\nAthletes.",
-   "data": "2026-12-15"
-  },
-  {
-   "perfil": "sytaylor",
-   "url": "https://x.com/sytaylor/status/2132771602882339183",
-   "texto": "Nubank just connected its customers' bank accounts to ChatGPT and Claude.\n\n@Nubank isn't the first neobank to do this, but it's by far the biggest, and it'll normalize the experience while big banks are blocking.\n\n---\n\nOn Monday Nubank launched \"Nubank para IAs\" in Brazil. Customers can connect any AI assistant that supports MCP and choose what it gets to see.\n\nWith your permission, an agent can:\n• Check balances, transactions, card bills and limits\n• Group spending by category and compare bills\n• Confirm whether a Pix payment arrived\n• Find products online and prepare a Pix payment at compati",
-   "data": "2026-12-15"
-  },
-  {
-   "perfil": "sytaylor",
-   "url": "https://x.com/sytaylor/status/2132768622020051111",
-   "texto": "This is the best thing that could happen for BNPL",
-   "data": "2026-12-15"
-  },
-  {
-   "perfil": "sytaylor",
-   "url": "https://x.com/velez_david/status/2132623933312757920",
-   "texto": "@nubank for agents, your agent’s preferred bank, now live in Brazil https://nu-mcp.nubank.com.br/",
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2132482262067548646",
+   "texto": "Read more in our blog post: https://qr.priorlabs.ai/tabpfn4-launch-xs01",
    "data": "2026-12-14"
-  },
-  {
-   "perfil": "sytaylor",
-   "url": "https://x.com/sytaylor/status/2132732336416473127",
-   "texto": "I love this \n\nInstead of detecting if you used AI - of course you did - detect the effort of iteration and work you put in behind the scenes.\n\nProof of thought \nProof of sweat\nProof of grind \nProof of real work \n\nEven if AI did a lot of the output.",
-   "data": "2026-12-15"
-  },
-  {
-   "perfil": "sytaylor",
-   "url": "https://x.com/ccatalini/status/2132491218076790964",
-   "texto": "Today, we're launching Undertext: proof of work for writing and building with AI. Words may be free now, but it's still the thought that matters.\nhttps://x.com/ccatalini/status/2132490469762621774?s=20",
-   "data": "2026-12-14"
-  },
-  {
-   "perfil": "sytaylor",
-   "url": "https://x.com/sytaylor/status/2132516282041880635",
-   "texto": "Just built my own calendar app for Android while commuting. AMA.\n\nWhy?\n\nBecause I have \n\n- 5 Gmail accounts\n- A couple of them put meeting blocks in the others, so people can't drop invites in when I'm \"free but not\"\n- The default gmail and 3rd party solutions were hard to create custom logic for\n\nSo now I have a single view of the day, no duplicates, despite the fact that underneath there are, in fact, multiple overlapping duplicates. \n\nI'm sure I'm not the only person who has this issue",
-   "data": "2026-12-14"
-  },
-  {
-   "perfil": "sytaylor",
-   "url": "https://x.com/maxkarpis/status/2132410091487817845",
-   "texto": "AI agents stole 737,793 card numbers from three payment processors (not the banks). \n\nRevolut entities were among the most affected:\n\n-Revolut Bank UAB (Lithuania): 47,872\n-Revolut Ltd (Ireland): 26,105\n-Revolut Ltd (UK): 10,211\n\nOther UK banks: Barclays ~13,200, Bank of Scotland ~13,000, Lloyds ~12,300, Nationwide ~6,850, plus Monzo, Starling and others.\n\n~400k cards unexpired, ~185k with CVVs.\n\nRevolut’s spokesperson: “We have been notified of security incidents at payment companies used by merchants… Revolut’s systems were not involved… As a precaution, we have contacted affected customers,",
-   "data": "2026-12-14"
-  },
-  {
-   "perfil": "sytaylor",
-   "url": "https://x.com/sytaylor/status/2132468492746002805",
-   "texto": "Monzo reportedly just raised $500M at $9.4B, after Nubank talks at up to £10B fell apart.\n\nD.E. Shaw Ventures led the round, which mixes new money with existing shares changing hands. That's up 65% on the $5.7B employee share sale in 2024.\n\nMonzo has had quite the will they, won't they year:\n\n• Dec 2025: wins an EU banking licence in Ireland, as investors fight the board over the CEO and IPO\n• Mar 2026: quits the US, its second retreat after a failed US licence bid in 2021\n• Apr 2026: launches in Ireland with 100,000+ on the waitlist\n• Sep 2026: Nubank talks at up to £10B\n• Oct 2026: launches ",
-   "data": "2026-12-14"
-  },
-  {
-   "perfil": "sytaylor",
-   "url": "https://x.com/sytaylor/status/2132411609301516426",
-   "texto": "US credit card borrowing has never been this expensive.\n\nThis coming crunch could make 2008 look small",
-   "data": "2026-12-14"
-  },
-  {
-   "perfil": "sytaylor",
-   "url": "https://x.com/malleshpai/status/2132181515538772287",
-   "texto": "Since everyone is talking about cryptography, I figured I'd help get you up to speed about what and why if you weren't already... https://x.com/i/article/2131444324487286784",
-   "data": "2026-12-13"
-  },
-  {
-   "perfil": "sytaylor",
-   "url": "https://x.com/sytaylor/status/2132138470629834880",
-   "texto": "Astra 6.3 just made this little FPS while I made dinner for the kids. \n\nThey're young so I wanted something that felt grimey without having blood and guts.\n\nSo it made it about bandits stealing music you had to get back. \n\nTook about an hour.",
-   "data": "2026-12-13"
   }
  ],
  "reddit": [],
  "falhas": [
-  "X @FrankRHutter: HTTPError",
-  "X @Prior_Labs: HTTPError",
-  "X @noahholl: HTTPError",
-  "X @LennartPurucker: HTTPError",
-  "X @innixma: HTTPError",
   "X @dholzmueller: HTTPError",
   "X @GaelVaroquaux: HTTPError",
   "X @autogluon: HTTPError",
@@ -212,6 +131,7 @@
   "X @RohanRamanath: HTTPError",
   "X @nubank: HTTPError",
   "X @emilygsands: HTTPError",
+  "X @sytaylor: HTTPError",
   "X @LinasBeliunas: HTTPError",
   "X @rasbt: HTTPError",
   "X @NeoSpaceAI: HTTPError",

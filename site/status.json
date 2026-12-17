@@ -1,15 +1,17 @@
 {
-  "data": "2026-12-16",
+  "data": "2026-12-17",
   "novidade": true,
-  "titulo": "Agentes de IA chegam às contas no Brasil",
-  "destaque": "O Nubank abriu a conta para agentes de IA via MCP, com Pix aprovado no app. É um novo canal de transações que modelos de fraude terão de reconhecer.",
-  "itens_novos": 3,
+  "titulo": "Mollie entra na corrida dos foundation models de pagamentos",
+  "destaque": "Mollie anunciou o Chopper, FM proprietário treinado em fluxos de transações europeus com a NVIDIA, que a empresa diz superar algoritmos tabulares em fraude de cartão. Reforça a tendência de processadores construírem o próprio FM, mas os números ainda são autodeclarados.",
+  "itens_novos": 2,
   "principal": {
-    "titulo": "Nubank libera agentes de IA (ChatGPT, Claude) na conta via MCP, com pagamento Pix aprovado no app",
-    "url": "https://tecnoblog.net/noticias/nubank-libera-chatgpt-claude-e-outros-agentes-de-ia-direto-na-conta"
+    "titulo": "Mollie lança o Chopper, seu primeiro foundation model proprietário de pagamentos, feito com a NVIDIA",
+    "url": "https://itbrief.co.uk/story/mollie-launches-ai-model-to-spot-card-fraud-faster"
   },
   "fontes_com_falha": [
-    "X (15 perfis com HTTPError)",
-    "Reddit (r/MachineLearning, r/datascience, r/fintech com HTTPError; cobertura parcial via busca)"
+    "X: 11 contas com HTTPError na coleta",
+    "Reddit: coleta vazia (HTTPError) e busca web sem cobertura",
+    "itbrief.co.uk bloqueado no WebFetch (Mollie não verificada na fonte)",
+    "Coleta do dia 2026-12-17 ausente; usada a de 2026-12-16"
   ]
 }

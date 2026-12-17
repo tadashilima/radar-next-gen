@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026-12-17",
+    "data": "2026-12-17",
+    "titulo": "Mollie entra na corrida dos foundation models de pagamentos",
+    "destaque": "Mollie anunciou o Chopper, FM proprietário treinado em fluxos de transações europeus com a NVIDIA, que a empresa diz superar algoritmos tabulares em fraude de cartão. Reforça a tendência de processadores construírem o próprio FM, mas os números ainda são autodeclarados.",
+    "resumo": [
+      "Mollie lança FM proprietário de pagamentos (Chopper)",
+      "TabPFN v10.5.0 sai com cadência quase semanal",
+      "Dia calmo em papers: nada novo além do já coberto"
+    ],
+    "itens": [
+      {
+        "titulo": "Mollie lança o Chopper, seu primeiro foundation model proprietário de pagamentos, feito com a NVIDIA",
+        "url": "https://itbrief.co.uk/story/mollie-launches-ai-model-to-spot-card-fraud-faster",
+        "fonte": "noticia",
+        "tema": "transacional",
+        "sinal": "alto",
+        "data": "2026-12-10",
+        "porque": "Mais um processador de pagamentos treina FM sobre o próprio fluxo de transações para fraude em cartão. Segundo a empresa, supera algoritmos tabulares; é número de fornecedor, sem verificação independente, então vale pedir benchmark contra GBM antes de tirar conclusão."
+      },
+      {
+        "titulo": "TabPFN v10.5.0 publicada",
+        "url": "https://github.com/PriorLabs/TabPFN/releases/tag/v10.5.0",
+        "fonte": "github",
+        "tema": "tabular",
+        "sinal": "medio",
+        "data": "2026-12-16",
+        "porque": "Nova versão do pacote de referência em tabular foundation model, com releases em cadência quase semanal. Quem avalia TFM contra GBMs deve conferir o changelog e as condições de licença antes de atualizar um piloto."
+      }
+    ],
+    "perguntas": [
+      "Que benchmark independente contra GBMs seria suficiente para um banco aceitar os ganhos que fornecedores de FM declaram?"
+    ]
+  },
+  {
     "id": "2026-12-16",
     "data": "2026-12-16",
     "titulo": "Agentes de IA chegam às contas no Brasil",

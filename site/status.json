@@ -1,17 +1,15 @@
 {
-  "data": "2026-12-17",
+  "data": "2026-12-18",
   "novidade": true,
-  "titulo": "Mollie entra na corrida dos foundation models de pagamentos",
-  "destaque": "Mollie anunciou o Chopper, FM proprietário treinado em fluxos de transações europeus com a NVIDIA, que a empresa diz superar algoritmos tabulares em fraude de cartão. Reforça a tendência de processadores construírem o próprio FM, mas os números ainda são autodeclarados.",
-  "itens_novos": 2,
+  "titulo": "Dia calmo: TFMs vs. GBMs e red-teaming de fraude com agentes",
+  "destaque": "Sem grandes lançamentos hoje; os papers mais úteis comparam TFMs com modelos tradicionais por regime de dados e propõem red-teaming agêntico para fraude.",
+  "itens_novos": 3,
   "principal": {
-    "titulo": "Mollie lança o Chopper, seu primeiro foundation model proprietário de pagamentos, feito com a NVIDIA",
-    "url": "https://itbrief.co.uk/story/mollie-launches-ai-model-to-spot-card-fraud-faster"
+    "titulo": "Modelos fundacionais tabulares vs. aprendizes tradicionais em diferentes regimes de dados",
+    "url": "http://arxiv.org/abs/2612.25964v1"
   },
   "fontes_com_falha": [
-    "X: 11 contas com HTTPError na coleta",
-    "Reddit: coleta vazia (HTTPError) e busca web sem cobertura",
-    "itbrief.co.uk bloqueado no WebFetch (Mollie não verificada na fonte)",
-    "Coleta do dia 2026-12-17 ausente; usada a de 2026-12-16"
+    "X (9 perfis com HTTPError na coleta)",
+    "Reddit (r/MachineLearning, r/datascience, r/fintech: HTTPError; WebSearch sem resultado novo)"
   ]
 }

@@ -1,5 +1,48 @@
 [
   {
+    "id": "2026-12-18",
+    "data": "2026-12-18",
+    "titulo": "Dia calmo: TFMs vs. GBMs e red-teaming de fraude com agentes",
+    "destaque": "Sem grandes lançamentos hoje; os papers mais úteis comparam TFMs com modelos tradicionais por regime de dados e propõem red-teaming agêntico para fraude.",
+    "resumo": [
+      "Novo estudo compara TFMs e GBMs em vários regimes de dados",
+      "Paper sobre incerteza posterior em TFMs, útil para calibração",
+      "Red-teaming com agentes LLM para testar defesas de fraude"
+    ],
+    "itens": [
+      {
+        "titulo": "Agentic red-teaming para defesa contra fraude cibernética com LLMs",
+        "url": "http://arxiv.org/abs/2612.25475v1",
+        "fonte": "arxiv",
+        "tema": "agentes",
+        "sinal": "medio",
+        "data": "2026-12-15",
+        "porque": "Propõe simular atacantes com agentes LLM que se adaptam, para testar defesas antes de incidentes reais. Vale como ideia de teste adversarial de modelos de fraude; os resultados são do paper e não foram verificados."
+      },
+      {
+        "titulo": "Modelos fundacionais tabulares vs. aprendizes tradicionais em diferentes regimes de dados",
+        "url": "http://arxiv.org/abs/2612.25964v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "medio",
+        "data": "2026-12-16",
+        "porque": "Comparação multidimensional de TFMs contra GBMs e afins conforme o regime de dados. Útil para definir em que cenários (poucos dados, muito volume) vale trocar ou combinar com GBMs."
+      },
+      {
+        "titulo": "Incerteza posterior em modelos fundacionais tabulares (Looking One Row Ahead)",
+        "url": "http://arxiv.org/abs/2612.26375v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-16",
+        "porque": "Usa martingale posteriors sobre TFMs para quantificar incerteza. Relevante para calibração e governança de decisões de crédito, ainda em estágio de pesquisa."
+      }
+    ],
+    "perguntas": [
+      "Em que regimes de dados seus GBMs ainda ganham de um TFM?"
+    ]
+  },
+  {
     "id": "2026-12-17",
     "data": "2026-12-17",
     "titulo": "Mollie entra na corrida dos foundation models de pagamentos",

@@ -1,0 +1,391 @@
+{
+ "gerado_em": "2026-12-19T15:28:00+00:00",
+ "janela_dias": 3,
+ "arxiv": [
+  {
+   "titulo": "The Supervision Ladder for Tabular Foundation Models",
+   "url": "http://arxiv.org/abs/2612.28081v1",
+   "data": "2026-12-17",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Simulators that generate pretraining tables for tabular foundation models can supervise with probabilities that average over hidden variables, such as latent features or the mechanism that generated the table, instead of hard labels. We organize these targets into a supervision ladder, from the hard label to the posterior predictive distribution, and show how to climb it with few samples by reusing the simulator's own draw. Because training averages gradients over many query rows, a target that is less noisy for every row can still make the averaged gradient noisier. This cannot happen when every row's target keeps the full model input and averages over the same simulator variables, but roww"
+  },
+  {
+   "titulo": "Tabular foundation models for multi-objective Bayesian optimization in materials design",
+   "url": "http://arxiv.org/abs/2612.27987v1",
+   "data": "2026-12-17",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "In this work, we use two tabular foundation models, TabPFN-3.5 and EpICL, as surrogates for multi-objective Bayesian optimization in materials design. By combining these models with the embeddings of three universal interatomic potentials, we exploit pre-training both in representing the materials and in predicting their properties. With EpICL, we estimated the epistemic and aleatoric contributions to the predictive uncertainty separately and used the former to identify materials whose evaluation might extend the Pareto front. We considered 12 problems for which the Pareto fronts were known a priori. After 50 iterations with three materials selected at a time, each of the six combinations yi"
+  },
+  {
+   "titulo": "Training-Free Label Ranking with Tabular Foundation Models",
+   "url": "http://arxiv.org/abs/2612.27505v1",
+   "data": "2026-12-16",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Label ranking predicts, for each instance, a ranking of a fixed set of labels. Its methods have been refined for more than fifteen years on a standard benchmark, from pairwise decomposition and instance-based learning to forests, boosting and ensembles of distance-based trees. We show that a tabular foundation model, TabPFN, used without any training or tuning as the base learner of the two classic reductions, pairwise comparison and label-wise regression, ranks ahead of these methods. Compared with the published results under their own protocol, it achieves the best average rank in all four Friedman tests of our study, with complete training rankings and with 30% and 60% of the training lab"
+  },
+  {
+   "titulo": "MosaicPFN: Behavioral Operator Tables for Agent World Modeling",
+   "url": "http://arxiv.org/abs/2612.28765v1",
+   "data": "2026-12-17",
+   "query": "all:\"prior-data fitted\"",
+   "resumo": "Interactive agents need environment models that predict how actions change a partially observed world, infer the rule governing each object, and reuse those rules in new layouts. A program can explain interactions in one layout without separating each object's rule from its connections to other objects. When states, inputs, and outputs are finite, we can express the local rule as an equivalent lookup table indexed by the object's current state and input. Inferring the rule then amounts to predicting the missing rows of this behavioral operator table from a partial trace. We introduce MosaicPFN (Mechanism-Oriented System Analysis and In-Context Composition), a prior-data fitted network pretra"
+  },
+  {
+   "titulo": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+   "url": "http://arxiv.org/abs/2612.27545v1",
+   "data": "2026-12-16",
+   "query": "all:\"prior-data fitted\"",
+   "resumo": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals). We present ULoC (Unified Ladder of Causation), a prior-data fitted network trained on synthetic structural causal models and public datasets. ULoC supports causal graph discovery, observational prediction, interventions, fusion of observational and experimental data, and individual counterfactuals in a single pretrained network. The architecture c"
+  }
+ ],
+ "huggingface": {
+  "papers": [
+   {
+    "titulo": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+    "url": "https://huggingface.co/papers/2612.28290",
+    "data": "2026-12-17",
+    "resumo": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web search over 645 million documents so the agent can generalize to live search. During question synth"
+   },
+   {
+    "titulo": "DECIDE Benchmark: Decision Evaluation in Calls",
+    "url": "https://huggingface.co/papers/2612.28106",
+    "data": "2026-12-17",
+    "resumo": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are of"
+   },
+   {
+    "titulo": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+    "url": "https://huggingface.co/papers/2612.27545",
+    "data": "2026-12-16",
+    "resumo": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals).\n  We present ULoC (Unified Ladder of Causation), a prior-data fitted network trained on synthetic structural causal models and public datasets. ULoC supports causal graph discovery, observational prediction, interventions, fusion of observational and experimental data, and individual counterfactuals in a single pretrained network. The architecture"
+   },
+   {
+    "titulo": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+    "url": "https://huggingface.co/papers/2612.29446",
+    "data": "2026-12-17",
+    "resumo": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as self-generated ground truth. Across seven checkpoints on POPE and HallusionBench, unanimous errors a"
+   }
+  ],
+  "modelos_prior_labs": []
+ },
+ "github": [
+  {
+   "repo": "PriorLabs/TabPFN",
+   "release": "v10.5.0",
+   "url": "https://github.com/PriorLabs/TabPFN/releases/tag/v10.5.0",
+   "data": "2026-12-16",
+   "notas": "### Added\n\n- Add `get_attention_readout` to `TabPFNClassifier` and `TabPFNRegressor` (TabPFN v3 and v3.5). It returns the attention that test rows put on train rows, from the classifier's attention decoder (`layer=\"decoder\"`) or from the last ICL layer (`layer=\"last_icl\"`, also for regression). A regressor fitted on several targets returns one readout per target. ([#1482](https://github.com/PriorLabs/TabPFN/pull/1482))\n\n### Fixed\n\n- `import tabpfn` works with scikit-learn 1.10, and on it the CPU quantile preprocessing gives the same features as on earlier versions. ([#1487](https://github.com/PriorLabs/TabPFN/pull/1487))\n- Fix `inference_precision=torch.bfloat16`, which raised `TypeError: Got unsupported ScalarType BFloat16` in fit or predict. The GPU preprocessing now reads the rows in float32 and casts them to bfloat16 only for the model. ([#1490](https://github.com/PriorLabs/TabPFN/pull/1490))\n"
+  }
+ ],
+ "x": [
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2133486616039788842",
+   "texto": "Door 17 of the Advent of TabPFN-4 is open: Give Tabby Limbs.\n\nPut TabPFN inside a robotics, control or sensing loop. A simulator counts, no hardware needed. Best entry wins a €500 gift card.",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2133486629075693675",
+   "texto": "Open door 17: https://qr.priorlabs.ai/tabpfn4-launch-xs09",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/SaSatChe/status/2134015341583847783",
+   "texto": "Most production forecasting and pricing pipelines inside enterprises still run on linear models and trees. Native categories and speedups in scikit-learn 1.10 probably ship to more live systems this quarter than half the frontier launches",
+   "data": "2026-12-18"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/GaelVaroquaux/status/2133878283066617921",
+   "texto": "Impressive speed ups in the new @scikit_learn release, as well as better linear models (still improving after 15 years of working on them) and tree-based models.\n\nThose are foundational tools, seeing them improving is exciting",
+   "data": "2026-12-18"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/scikit_learn/status/2133857653482762467",
+   "texto": "🚀 scikit-learn 1.10 is out! 🚀Highlights: https://scikit-learn.org/stable/auto_examples/release_highlights/plot_release_highlights_1_10_0.html\nHuge thanks to the 115 contributors who keep pushing open source machine learning forward ❤️\n\nCategories in trees, better linear models, faster models...\nHere's what's new 🧵👇",
+   "data": "2026-12-18"
+  },
+  {
+   "perfil": "emilygsands",
+   "url": "https://x.com/emilygsands/status/2133744336064123111",
+   "texto": "\"For fifteen years, Stripe built the APIs companies needed to move money. Now it is building the APIs of the future – for intelligence, agentic commerce, and programmable financial infrastructure. The company is betting, as it has since inception, that if you focus on serving startups a delightful developer experience, you end up building the right things and solving the problems holding back growth across the whole economy.\"\n\nSuper thoughtful deep dive into Stripe from @aleximm and @mikemcg0.",
+   "data": "2026-12-18"
+  },
+  {
+   "perfil": "emilygsands",
+   "url": "https://x.com/emilygsands/status/2133632785479012543",
+   "texto": "dream team <3",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "emilygsands",
+   "url": "https://x.com/emilygsands/status/2133314323057664144",
+   "texto": ".@patrickc and @collision covered a lot in this interview with @alexeheath, including the OpenRouter acquisition (and the symmetry we see between capital and intelligence flows), new firm creation as “the most underreported macroeconomic trend in the US,” why we should resist handing over control to AI, and entrepreneurship as “one of the most profound manifestations of autonomy and self-authorship a human can undertake.”\n\nWell worth a listen!",
+   "data": "2026-12-16"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/jevgenijs/status/2134250781775695911",
+   "texto": "The State of Fintech 2027 is out! AI has changed the finance landscape this year and there is no better person to help you navigate this change than @sytaylor!\n\nThe report has 10 chapters covering personal agents, banks and neobanks, payments, stablecoins, and more. And, of course, predictions for 2027.\n\nIt was an honor to help Simon with this report again this year.\n\nGive it a read  (link in the reply) 👇🏻",
+   "data": "2026-12-19"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/liamihorne/status/2133939136734343352",
+   "texto": "With @tempo we fix this at the protocol layer:\n\n- separate keys from addresses\n- retire ECC keys (users keep same address)\n- native SLH-DSA & ML-DSA keys\n\nThis way wallets transact with PQ keys before Q-Day instead of praying a hardfork honors a hash registry",
+   "data": "2026-12-18"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2134201583449801007",
+   "texto": "This comparison between what China is doing in 5 years and the UK in 10 is incredibly stark.\n\nEmbarrassingly so.",
+   "data": "2026-12-19"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2134177353962037354",
+   "texto": "Cool product \n\nBut why does every launch video open with random archive footage",
+   "data": "2026-12-19"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2133984184876081391",
+   "texto": "Wow.",
+   "data": "2026-12-18"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/johnlilic/status/2133802184278241357",
+   "texto": "If you take a look at the pqc crypto community takes from like 2-3 years ago, you'll see these topics (like a registry) discussed and quickly dismissed back then. It's wild to see giants like Circle getting it so wrong at the start of 2027.",
+   "data": "2026-12-18"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2133976177664532863",
+   "texto": "Agentic commerce nerds!\n\nCheck out checkout bench \n\ncc @noyesclt @vigstar1",
+   "data": "2026-12-18"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/TokenizedPod/status/2133902401287405629",
+   "texto": ". @sytaylor said Banks Can Be Slower to Upgrade Than Bitcoin⁣\n⁣\n\"We sit here in the year of our lord 2026, and it's (Swift's standard message format from 2002) not fully adopted in most payment systems yet.\"⁣\n⁣\n\"A hardware security module is essentially a box that sits there running your cryptography from, like, Thales, a bunch of vendors for it, and it runs those elliptic curves. It holds the ciphers.\"⁣\n⁣\n\"If I can break into, like, the SWIFT network or a node within the SWIFT network and all of the different places in which that sits in critical financial infrastructure, that is an incredibl",
+   "data": "2026-12-18"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/tempo/status/2133690146218492206",
+   "texto": "More than $700M of OUSD now lives on Tempo, nearly half of the total supply.\n\nBusinesses on Tempo can mint and redeem OUSD with no fees and settle payments in under a second.\n\nThe @openstandard team on why stablecoin economics matter for adoption:",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/borjaneira_/status/2133668469346337089",
+   "texto": "Could AI have saved Lehman?\nAI could have bought Lehman time. \n\nI ran 14 simulations with independent AI treasurers at Lehman, 20 banks, and 6 funds\n\n>Four reached October 1 without settlement failures\n>All four needed new bank loans\n>Those loans were due October 31",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/brendan_j_ryan/status/2133641583207543184",
+   "texto": "> “The machine agentic commerce feels much more, fuzzier to me. And it reminds me of just early internet stuff, where a lot of the use cases today are tinkering. But there's clearly something there.”\n\nMachine payments!!",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/matthuang/status/2133646195335872515",
+   "texto": "From @patrickc on agentic commerce and Tempo/MPP:\n\n\"Agentic commerce in the sense that you're talking about it is actually, I think, a boring thing to predict, just because we know the answer. It's definitely going to happen.\n\nI think the more interesting thing to predict is agentic commerce in the sense of agents acting with some autonomy. Like you buying the, you know, whatever, a new lamp — your agent will definitely help you with that. But there's also a question of, well, to what degree will your agent decide, when you ask a question — you know, you're researching where to go on vacation ",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/stable_takes/status/2133661241717711216",
+   "texto": "Stable Takes is back with Episode 10.\n\nJoin @dwr and @sytaylor with @tempo chief economist @malleshpai on moving to post-quantum.\n\nIn this episode:\n• The suspected attack on today's signatures\n• Why it matters beyond blockchains\n• How Configurable Accounts make upgrades simple",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/tempo/status/2133601003304034648",
+   "texto": "Introducing Tempo Platform, the fastest way for developers and enterprises to launch stablecoin financial products.\n\nDescribe what you want to launch, try a working demo, and hand it to your agent to build in your codebase using Tempo APIs.",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/DealMakerPro/status/2133590793461895184",
+   "texto": "Stripe processed $1.9T in 2025. Revolut and Nubank are posting 33–35% ROE, against 17.5% at JPMorgan and ~9% at Citi.\n\nThe fintech hyperscalers have broken the $100B ceiling.\n\nState of Fintech 2027 from @sytaylor & @jevgenijs is essential reading 👇\nhttps://brainfood.xyz/report",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/americanspend/status/2133597057118253450",
+   "texto": "American Spend data shows California accounted for 27.7% of Kalshi debit card deposits and 16.4% of Polymarket US deposits in the analysis. \n\nWhy does geography matter so much?\n\nCheck out p. 92 here from @sytaylor and @jevgenijs → \nhttps://brainfood.xyz/report/",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2133563794475646978",
+   "texto": "Burnham has developed a much clearer theory of how to distribute the benefits of growth than how to generate enough of it.",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2133559231022502147",
+   "texto": "Intent is the new oil",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/clairelinecom/status/2133519833614733554",
+   "texto": "https://x.com/i/article/2133500636255932416",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2133531735170138305",
+   "texto": "Exactly",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2134261565666775502",
+   "texto": "Ben Affleck just casually revealed that the RAM needed for a fixed level of AI intelligence is halving every four to six months - basically the opposite of Moore’s Law.\n\nHe’s been charting this himself.\n\nAs models get more efficient through better architectures, quantization, and distillation, the hardware required for the same capability keeps shrinking dramatically.\n\n“I charted a fixed level of intelligence and how long it takes for that level of intelligence to require half as much RAM to run. And so far, the slope of that curve is about every four to six months. It’s almost like the opposi",
+   "data": "2026-12-19"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2134221676196114703",
+   "texto": "Anthropic $ANT is now officially the 7th most valuable company in the world, worth over $2 trillion.\n\nIt's now more valuable than TSMC, Meta, Tesla, and Saudi Aramco.\n\nAI is eating the world.",
+   "data": "2026-12-19"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2134201637254172941",
+   "texto": "Microsoft co-founder Bill Gates just gave a blunt guarantee on how fast AI will reshape the job market.\n\nSpeaking with The Economist, he said that once AI does a job faster and better at a token cost below 10% of a human salary, companies will shift accounting and phone support almost overnight.\n\nHe sees white-collar work hit in 2 years and blue-collar in 4, and says even if he is wrong by double, 4 and 6 years still creates \"an ultra-different world.\"\n\nWhen a company can cut the cost of a role by 90%, will every CFO in the world make the exact same math call?",
+   "data": "2026-12-19"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2134172115347677487",
+   "texto": "No surprise Gemini Neon is so good.\n\nFull Gemini 4 Neon Playbook 📚: https://linas.substack.com/p/gemini-4-neon-playbook",
+   "data": "2026-12-19"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2134041814608818494",
+   "texto": ">be Daniela Amodei\n>grow up in San Francisco\n>study English literature at UC Santa Cruz\n>graduate in 2009\n>work on Matt Cartwright's campaign, then in his congressional office\n>join Stripe in 2013 as a founding recruiter\n>spend about 5 years there in recruiting and risk management\n>join OpenAI\n>become an engineering manager, then a vice president\n>leave OpenAI in late 2020\n>cofound Anthropic in 2021 with brother Dario and 5 other former OpenAI employees\n>become Anthropic's president\n>once joke about your own résumé: \"What is this lady actually good at? She doesn't have a law degree. She's not ",
+   "data": "2026-12-18"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2134004468060430586",
+   "texto": "Google co-founder Sergey Brin says retiring was the worst decision ever.\n\nHe had planned to \"sit in cafes and study physics\", which was his passion at the time, and then the cafes closed. \n\nHe says, \"I was kind of stewing and kind of felt myself spiraling, kind of not being sharp.\"\n\nOnce people started going back to the office, he went in occasionally and \"started spending more and more time on what later became called Gemini.\"\n\nLooking back, he says staying retired \"would have been a big mistake.\"\n\nBrin came back to the work itself, and that work became Gemini.\n\nThe Gemini 4 Neon Playbook 📚: ",
+   "data": "2026-12-18"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2133934947476070429",
+   "texto": "Claude just killed 100s of voice AI startups.\n\nAnthropic will be the last software company.",
+   "data": "2026-12-18"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2133836754293571782",
+   "texto": "Revolut just launched UK credit cards tied to its paid plans, which makes Nik Storonsky's rule on lending even more revealing.\n\nTalking with Stripe co-founder John Collison, Storonsky explains why Revolut targets under 10% of its balance sheet in loans:\n\n> Tech companies trade at 40 to 50x earnings, while banks are lucky to get 10x.\n\nHe compares lending to selling options where you collect premium for 10 years and lose it all when unemployment jumps from 3% to 6%, whereas subscriptions can shrink slightly yet never make negative money.\n\nThat’s exactly why Revolut will gladly put a credit card ",
+   "data": "2026-12-18"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2133676897519210603",
+   "texto": ">be Sergey Brin\n>co-founded Google\n>zero official title on the org chart\n>still holds 25% of the voting power\n>comes back to personally decide which AI projects get chips\n>calls a Saturday morning compute meeting earlier this year\n>none of Gemini's 3 technical leads can attend\n>Jeff Dean, Noam Shazeer and Oriol Vinyals all miss it\n>guts their prized research projects anyway\n>next week their teams scramble to get their chips back\n>days later, Noam Shazeer quits\n>joins OpenAI the very next day\n>Google paid $2.7B in 2024 just to bring him back\n>he literally co-wrote the Transformer paper behind m",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2133801958905348301",
+   "texto": "Oh, and Gemini 4 Neon is incredibly good. Here's the entire playbook: https://linas.substack.com/p/gemini-4-neon-playbook",
+   "data": "2026-12-18"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2133618099064594791",
+   "texto": "Big Short’s Steve Eisman, who called the 2008 crash, did the math and says that the S&P 500 is basically an AI bet now.",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2133581999642431691",
+   "texto": "How to build a monopoly, according to Peter Thiel.\n\nFull breakdown of How to Build an AI Monopoly: https://linas.substack.com/p/how-to-build-an-ai-monopoly",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2133527753345393134",
+   "texto": "Ramp co-founder & CEO Eric Glyman just shared the 7 lessons from 18 months of rebuilding Ramp around AI.\n\nHe starts from @rabois idea of barrels and ammo. A company's capacity is the number of people who can take an idea from start to shipped, and everyone else is ammo.\n\nGlyman's line: \"Ammo is now abundant. Barrels are still scarce.\"\n\nThe results at Ramp:\n\n> Inspect, its coding agent for everyone, writes 74% of the pull requests Ramp merges\n> When support tags Inspect on a customer bug, the fix ships in 15 minutes\n> A router that matches each task to the right model cut Ramp's AI bill 30% ove",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2133472185184567371",
+   "texto": "Can't believe Claude beat Microsoft at their own game.\n\nIt's over.",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2133443794678734848",
+   "texto": "Wild: 4 US states just sued OpenAI, Anthropic, Google, Meta, SpaceX, and other leading AI labs to halt the development of high-risk AI 😳\n\nThe bipartisan lawsuit, filed in Rhode Island federal court, argues that developing advanced AI constitutes an \"abnormally dangerous activity\" - a legal classification traditionally associated with activities like handling explosives.\n\nThe states are asking the court to:\n\n→ Halt the training and release of new high-risk AI models until independent safety monitors verify their safety.\n→ Give independent experts access to AI companies' internal development pro",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2133262276387909897",
+   "texto": "Peter Thiel Peter says that in a world without growth, everything becomes a zero-sum game. Including AI & jobs.",
+   "data": "2026-12-16"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2134293493237362854",
+   "texto": "What a season so far! I put together a collection of highlights from the last few weeks on the LLM & AI front in my new article, \"Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap\".\n\nIn particular, I'm covering the following 14 topics (with lots of figures, of course).\n\n1. The 10 (!) open-weight LLM architectures released in October.\n2. The ongoing transition from full to hybrid attention in LLMs.\n3. How open-weight LLMs from the US, China, and Europe build on each other.\n4. Why I think pre-training is (still) not plateauing.\n5. Would the original Transformer architecture ha",
+   "data": "2026-12-19"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2134293497880723888",
+   "texto": "And here's the link: https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+   "data": "2026-12-19"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2133918364170965102",
+   "texto": "https://x.com/i/article/2133689806500581376",
+   "data": "2026-12-18"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/matthew_d_white/status/2133770998273175798",
+   "texto": "The EU AI Act has changed how AI models generate text, and I find myself in disagreement with the idea that legislation can affect the quality of model outputs.   \n\nThe grace period to implement watermarking expired two weeks ago so all first-party providers and third-party inference providers must have implemented Article 50 of the EU AI Act.    \n\nFor text watermarking OpenAI uses textGrain, while Anthropic uses a derivative of SynthID-Text. Both embed invisible statistical watermarks into generated text by influencing token selection.  Watermarking has been extended to all customers, even th",
+   "data": "2026-12-18"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2133620412135444647",
+   "texto": "A little clarification here: https://x.com/rasbt/status/2133619835279925577?a=bk3x2MiHPeQq8sV1MAk&s=20",
+   "data": "2026-12-17"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2133619835279925577",
+   "texto": "Yesterday, I shared the figure (below) showing Kimi K3.1 Pro leading over DeepSeek-V4.1-Flash-1214.\n\nThis is based on the main Artificial Analysis index score and was meant to be a short and snappy post.\n\nHowever, some of you rightfully called out the compaction issues in their benchmark setup. I spent the better part of yesterday and today to dive more into this and wrote up a clarification. The issue is complicated and hard to describe in a few words, so I wrote it up with some more background info here: https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html\n\nBtw if",
+   "data": "2026-12-17"
+  }
+ ],
+ "reddit": [],
+ "falhas": [
+  "X @FrankRHutter: HTTPError",
+  "X @RohanRamanath: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/datascience: HTTPError",
+  "Reddit r/fintech: HTTPError"
+ ]
+}

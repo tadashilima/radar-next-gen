@@ -1,5 +1,36 @@
 [
   {
+    "id": "2026-12-19",
+    "data": "2026-12-19",
+    "titulo": "Dia fraco: dois papers sobre TFMs e coleta defasada",
+    "destaque": "Sem lançamento relevante em fraude ou LDM; só dois papers de modelos fundacionais tabulares sobre supervisão de pré-treino e avaliação de distribuições conjuntas.",
+    "resumo": [
+      "Coleta de hoje não foi gerada; usada a de 18/12",
+      "Buscas web sem notícia nova de bancos ou fornecedores"
+    ],
+    "itens": [
+      {
+        "titulo": "Escada de supervisão para modelos fundacionais tabulares: pré-treino com probabilidades em vez de rótulos duros",
+        "url": "http://arxiv.org/abs/2612.28081v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "medio",
+        "data": "2026-12-17",
+        "porque": "Mostra que a forma de supervisionar os simuladores de tabelas sintéticas muda a qualidade de TFMs como o TabPFN. Útil para quem avalia TFMs em dados de crédito com poucos rótulos; o abstract não traz resultado em fraude."
+      },
+      {
+        "titulo": "Multivariate ScoringBench: benchmark de regressão distribucional conjunta para TFMs",
+        "url": "http://arxiv.org/abs/2612.28489v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-16",
+        "porque": "TabPFN e TabICL são fortes em previsões univariadas, mas decisões de risco dependem de distribuições conjuntas de vários alvos. O benchmark ajuda a medir essa lacuna antes de adotar TFMs em risco de crédito."
+      }
+    ],
+    "perguntas": []
+  },
+  {
     "id": "2026-12-18",
     "data": "2026-12-18",
     "titulo": "Dia calmo: TFMs vs. GBMs e red-teaming de fraude com agentes",

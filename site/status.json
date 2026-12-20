@@ -1,17 +1,14 @@
 {
-  "data": "2026-12-19",
-  "novidade": true,
-  "titulo": "Dia fraco: dois papers sobre TFMs e coleta defasada",
-  "destaque": "Sem lançamento relevante em fraude ou LDM; só dois papers de modelos fundacionais tabulares sobre supervisão de pré-treino e avaliação de distribuições conjuntas.",
-  "itens_novos": 2,
-  "principal": {
-    "titulo": "Escada de supervisão para modelos fundacionais tabulares: pré-treino com probabilidades em vez de rótulos duros",
-    "url": "http://arxiv.org/abs/2612.28081v1"
-  },
+  "data": "2026-12-20",
+  "novidade": false,
+  "titulo": "",
+  "destaque": "",
+  "itens_novos": 0,
+  "principal": {},
   "fontes_com_falha": [
-    "Coleta de hoje ausente (usada a de 2026-12-18)",
+    "Coleta de 2026-12-20 ainda não existia; usada a de 2026-12-19",
+    "X @FrankRHutter: HTTPError",
     "X @RohanRamanath: HTTPError",
-    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError",
-    "arxiv.org e thoughtworks.com não resolvem na nuvem (verificação de itens extras impossível)"
+    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError"
   ]
 }

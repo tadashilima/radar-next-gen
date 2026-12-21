@@ -1,0 +1,60 @@
+{
+ "gerado_em": "2026-12-21T19:48:48+00:00",
+ "janela_dias": 3,
+ "arxiv": [],
+ "huggingface": {
+  "papers": [
+   {
+    "titulo": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+    "url": "https://huggingface.co/papers/2612.28290",
+    "data": "2026-12-17",
+    "resumo": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web search over 645 million documents so the agent can generalize to live search. During question synth"
+   },
+   {
+    "titulo": "DECIDE Benchmark: Decision Evaluation in Calls",
+    "url": "https://huggingface.co/papers/2612.28106",
+    "data": "2026-12-17",
+    "resumo": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are of"
+   },
+   {
+    "titulo": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+    "url": "https://huggingface.co/papers/2612.27545",
+    "data": "2026-12-16",
+    "resumo": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals).\n  We present ULoC (Unified Ladder of Causation), a prior-data fitted network trained on synthetic structural causal models and public datasets. ULoC supports causal graph discovery, observational prediction, interventions, fusion of observational and experimental data, and individual counterfactuals in a single pretrained network. The architecture"
+   },
+   {
+    "titulo": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+    "url": "https://huggingface.co/papers/2612.29446",
+    "data": "2026-12-17",
+    "resumo": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as self-generated ground truth. Across seven checkpoints on POPE and HallusionBench, unanimous errors a"
+   }
+  ],
+  "modelos_prior_labs": []
+ },
+ "github": [],
+ "x": [],
+ "reddit": [],
+ "falhas": [
+  "X @FrankRHutter: HTTPError",
+  "X @Prior_Labs: HTTPError",
+  "X @noahholl: HTTPError",
+  "X @LennartPurucker: HTTPError",
+  "X @innixma: HTTPError",
+  "X @dholzmueller: HTTPError",
+  "X @GaelVaroquaux: HTTPError",
+  "X @autogluon: HTTPError",
+  "X @ChristophMolnar: HTTPError",
+  "X @RohanRamanath: HTTPError",
+  "X @nubank: HTTPError",
+  "X @emilygsands: HTTPError",
+  "X @sytaylor: HTTPError",
+  "X @LinasBeliunas: HTTPError",
+  "X @rasbt: HTTPError",
+  "X @NeoSpaceAI: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/datascience: HTTPError",
+  "Reddit r/fintech: HTTPError"
+ ]
+}

@@ -1,14 +1,13 @@
 {
-  "data": "2026-12-20",
+  "data": "2026-12-21",
   "novidade": false,
   "titulo": "",
   "destaque": "",
   "itens_novos": 0,
   "principal": {},
   "fontes_com_falha": [
-    "Coleta de 2026-12-20 ainda não existia; usada a de 2026-12-19",
-    "X @FrankRHutter: HTTPError",
-    "X @RohanRamanath: HTTPError",
+    "Coleta de 2026-12-21 ainda não existia; usada a de 2026-12-20, que veio vazia (arXiv, GitHub, X e Reddit sem itens)",
+    "X (16 contas, incluindo @nubank e @NeoSpaceAI): HTTPError",
     "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError"
   ]
 }

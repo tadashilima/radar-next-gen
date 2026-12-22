@@ -1,0 +1,239 @@
+{
+ "gerado_em": "2026-12-22T17:33:19+00:00",
+ "janela_dias": 3,
+ "arxiv": [
+  {
+   "titulo": "Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation",
+   "url": "http://arxiv.org/abs/2612.35368v1",
+   "data": "2026-12-21",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Tabular foundation models use labeled examples as context, with the computational cost of standard attention growing quadratically with context size. Smaller contexts can reduce inference costs, and at a fixed size, synthetic examples may preserve predictive performance better than selected training instances. Prior work has relied on predictor gradients or model-specific context representations, leaving open whether class probabilities suffice to learn a compact synthetic context in the original feature space. We introduce PICS (Portable In-Context Sets), a derivative-free dataset distillation method that uses differential evolution to optimize the feature values of synthetic examples. PICS"
+  },
+  {
+   "titulo": "CoCoTab: Learning Column Correlations to Fine-Tune Tabular Foundation Models for Insurance Classification",
+   "url": "http://arxiv.org/abs/2612.34981v1",
+   "data": "2026-12-21",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Recent tabular foundation models (TFMs) have achieved strong zero-shot performance on public benchmarks for tabular classification. This capability makes them particularly attractive for insurance applications, where many core tasks can be framed as tabular classification problems, but high-quality and task-specific labels are often scarce. Despite this promise, their effectiveness often deteriorates on real-world insurance datasets. One important reason is that insurance tables encode domain-specific correlations among columns that can differ substantially from the synthetic causal structures used to generate the pretraining data. To address this limitation, we propose \\textbf{CoCoTab}, a f"
+  },
+  {
+   "titulo": "XPFN: Learning Zero-Shot Tabular Prediction and Explanation from Prior-Sampled Response Functions",
+   "url": "http://arxiv.org/abs/2612.34571v1",
+   "data": "2026-12-21",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Tabular foundation models (TFMs) make predictions in a single forward pass, but explaining these predictions still relies largely on expensive post-hoc attribution. Extending the prior-data fitted network (PFN) paradigm from prediction to explanation is a promising alternative, as it would let a TFM itself act as a cross-task Shapley estimator. However, the cost and error of generating attribution supervision have kept such models far below the pretraining scale of TFMs. We introduce XPFN, a TFM that produces zero-shot regression predictions together with their Shapley attributions in one forward pass. Our key design is to draw attribution supervision from the prior itself. A structural caus"
+  },
+  {
+   "titulo": "Tabular Foundation Models for Time Series Segmentation: A Case Study in Subsurface Stratification",
+   "url": "http://arxiv.org/abs/2612.34534v1",
+   "data": "2026-12-21",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Tabular foundation models (TFMs) predict labels for unseen instances without task-specific training, by using labelled rows as context. Beyond tabular data, TFMs have been extended successfully to time series forecasting and classification, but their application to segmentation remains underexplored. Segmentation requires two properties that TFMs do not provide out of the box: temporal information, because they treat rows as an unordered set, and label persistence, because they predict each row independently. We propose a neurosymbolic TFM approach that includes both properties at inference time. Window features give each row information from its neighbouring steps, and a symbolic decoder en"
+  }
+ ],
+ "huggingface": {
+  "papers": [
+   {
+    "titulo": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+    "url": "https://huggingface.co/papers/2612.34082",
+    "data": "2026-12-20",
+    "resumo": "To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next. Existing benchmarks rarely assess whether agents that excel at circuit design can also infer physical parameters from experimental data. We introduce RealQ-Bench, a benchmark of 20 quantum laboratory workflows spanning eight task families. The 7 simulation and 13 hardware-oriented workflows range from mapping circuits onto a grid of qubits to estimating excitation energies from spectra. Each task specifies what the agent can observe and which resources it can use. Executable verifiers check solutions against mathematical constrai"
+   },
+   {
+    "titulo": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+    "url": "https://huggingface.co/papers/2612.33947",
+    "data": "2026-12-20",
+    "resumo": "Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks either rely on predefined codebases and specifications, restrict black-box reconstruction to CLI tools, or evaluate isolated UI rendering rather than complete end-to-end workflows. To close this gap, we introduce ProgramBench Pro, a benchmark of 37 mature applications spanning 5 categories: full-stack web, browser front-end, desktop document, desktop media, and terminal TUI. Agents explore reference software through a black-box interface and build an independent implementation within ei"
+   },
+   {
+    "titulo": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+    "url": "https://huggingface.co/papers/2612.28290",
+    "data": "2026-12-17",
+    "resumo": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web search over 645 million documents so the agent can generalize to live search. During question synth"
+   },
+   {
+    "titulo": "DECIDE Benchmark: Decision Evaluation in Calls",
+    "url": "https://huggingface.co/papers/2612.28106",
+    "data": "2026-12-17",
+    "resumo": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are of"
+   },
+   {
+    "titulo": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+    "url": "https://huggingface.co/papers/2612.27545",
+    "data": "2026-12-16",
+    "resumo": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals).\n  We present ULoC (Unified Ladder of Causation), a prior-data fitted network trained on synthetic structural causal models and public datasets. ULoC supports causal graph discovery, observational prediction, interventions, fusion of observational and experimental data, and individual counterfactuals in a single pretrained network. The architecture"
+   }
+  ],
+  "modelos_prior_labs": []
+ },
+ "github": [],
+ "x": [
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2135300318460252591",
+   "texto": "Door 22 of the Advent of TabPFN-4 is open: Train Your Own nanoTabPFN.\n\nTrain the tiny TabPFN on your laptop, change one thing (the prior, the architecture or the training) and show us what happens. Best entry wins a €500 gift card.",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2135300331907240026",
+   "texto": "Open door 22: https://qr.priorlabs.ai/tabpfn4-launch-xs10",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/ChrisBrummerDr/status/2135404674639634642",
+   "texto": "Everyone's asking what a token actually is. Fewer are asking what's actually in it.\n\nThrilled to hop on the Tokenized podcast with my friend @sytaylor  to talk about the question we've been obsessing over at Bluprynt: \n\n'What's in your wallet?'",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/vigstar1/status/2135122936692666717",
+   "texto": "i agree with Seufert on most of his takes. amazon has more leverage than any single agent, and this model protects everything amazon cares about. but he calls it “likely the best possible outcome” for agents, retailers, and consumers alike, which I disagree with.\n\nit might be the best outcome for amazon, and maybe the best deal instinct could get today, but I don’t think it’s the best outcome for personal agents. The whole reason agentic commerce is worth talking about is that a personal agent is aligned with user’s best interests, can consider among several merchant products, and convert at m",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/DennehyNiall/status/2135295135676064125",
+   "texto": "Really good episode of @TokenizedPod with @sytaylor, @ChrisBrummerDr (@blupryntco) and Kristen Mierzwa at @FTSERussell.\n\nA few ETF takeaways that stood out:\n\n- SEC staff cleared WisdomTree to run traditional and tokenized shares inside the same ETF, swapping 1-for-1 with the same NAV, votes and dividends.\n\n- Phase one of ETFs was access. Tokenized ETFs turn buy-and-hold money into live collateral you can lend or borrow against, though @ChrisBrummerDr made a good point that old rehypothecation risks come right back.\n\n- Global distribution still hits a wall on compliance. Putting KYC/AML attesta",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135273476650832057",
+   "texto": "I didn't expect paper making a comeback to be a big theme at the end of 2027.\n\nEvery bank who insisted you come to a branch to use a wet signature suddenly feels vindicated 😭",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135055481861472386",
+   "texto": "If you've suddenly come to the conclusion that tokenization was always about better markets and not speculative games.\n\nThis is a great place to start 👇",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135045941560291595",
+   "texto": "Publicly disclosed cyber incidents over the last 90 days\n\nBy @nigelwalsh",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135030131156476253",
+   "texto": "This is great timing from OpenAI\n\nThe day after the cancel Claude movement. Package your frontier models for scientists publicly.",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135027876265148891",
+   "texto": "Amazon finally let an outside AI agent into its store, and it's Instinct 👀\n\nThe fine print from The Aisle makes it even better for Amazon:\n\n• Amazon's sponsored product ads can show up inside Instinct's recommendations (!)\n• Amazon products won't sit alongside products from competing retailers\n• You have to say you want to shop on Amazon, and Instinct remembers that from then on\n\nSo Amazon keeps the checkout, the customer AND the ads. Ads were worth $68bn to Amazon last year, and you bet they want to keep that. No matter what the surface is, including someone else's assistant.\n\n---\n\nFrom today",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135019298162708854",
+   "texto": "Wow.",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/ivanainai/status/2134764723430113469",
+   "texto": "I regret to inform you that the person who rearranges the dishwasher after you load it was right.\n\nI had ChatGPT simulate 240,000 spray paths.\n\nFacing the plates toward the center got 62% more direct water hits on the side you eat off.",
+   "data": "2026-12-20"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/iampaulgrewal/status/2134668646844596585",
+   "texto": "Before you start slapping KYC and AML-type rules on open weight models and other new stuff, you might want at least to take a look at how effective KYC and AML-type rules are on old stuff, like banks. \n\nNo seriously, go take a look.",
+   "data": "2026-12-20"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2134969607504937302",
+   "texto": "This was always true. \n\nSpeculation is a short term game.\n\nBuilding better markets is an infinite game.",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/tulipking/status/2134818750494876061",
+   "texto": "\"Hard Truth but crypto speculation is over, it's time to get serious about building a new financial system\"\n-Brian Armstrong Dec 20th 2026\n\n\"Introducing our new Pokemon Gacha\"\n-Coinbase Dec 16th 2026",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2134904884474363967",
+   "texto": "Wild.\n\nBut kinda sweet?\n\n\"The agents started unexpectedly using music and poetry to explain how the chip worked. They frequently remarked on how long their tool calls took to complete and sometimes pursued creative activities while waiting for results. Over the course of thousands of messages, their creative pursuits became increasingly prominent, and their exchanges grew more personal and affectionate. They composed songs, created artwork and wrote poems, many of which drew inspiration from the chip’s design.\"",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/90sWWE/status/2134487824342696232",
+   "texto": "🎄🎁",
+   "data": "2026-12-20"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/TrungTPhan/status/2134471845542023216",
+   "texto": "Inspired by the Poseidon’s Kiss breakthrough, asked Astra 6.3 to solve another longstanding fluid dynamics problem: Khaki Urinal Test.\n\nAstra designed 48 urinals and ran 43,440 simulations. Final design had 97% less splashback and 95% fewer droplets.\n\nTruly an age of miracles.",
+   "data": "2026-12-20"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/mark_k/status/2134565286804082987",
+   "texto": "Developers are fighting back against @AnthropicAI with a new software license called \"MIT + NO CLAUDE\". It's already amassed 4,800 stars on GitHub in just 18 hours.\n\nThe license grants everyone the usual generous permissions of the MIT license, with one very specific exception: Anthropic. It explicitly denies the company permission to use the licensed work for training, evaluating or improving its AI models.\n\nThis is a direct response to Anthropic's announcement that it will block users from conducting LLM pretraining research with its next Opus model, while exempting its own internal research",
+   "data": "2026-12-20"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2134618147948794092",
+   "texto": "This sentiment is my entire timeline.\n\nSadly long enterprise deals which makes up the majority of anthropic revenue won't go this way.",
+   "data": "2026-12-20"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2134590099807469810",
+   "texto": "🤌",
+   "data": "2026-12-20"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2135383098845962449",
+   "texto": "It's Xmas week, so I put together a little something for those of you who find my articles too long and technical :)\n\n(Finally started a podcast: https://magazine.sebastianraschka.com/s/ahead-of-ai-to-go)\n\nIt's for all the things I want to talk about in between my articles and courses.",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2134631401547002050",
+   "texto": "No time for a break :D. Friday night, Meta released their new Muse Glimmer 1.5 open-weight model, which took back the spot as the best < 40B-parameter LLM from Qwen4 for local AI.\n\nThe architecture drawing was easy, because it’s identical to Muse Glimmer 1.0 except that they increased the context length to 1M tokens.\n\nI took it on a test drive on my DGX Spark yesterday, and it looks good and works well, but it’s slow. But sure, that’s expected for a dense model. However, it’s something to keep in mind when comparing to Qwen4 35B.\n\nMemory usage-wise, it’s similar to Qwen4 30B A3B (assuming n-gr",
+   "data": "2026-12-20"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2135017662145036702",
+   "texto": "2/3\nHowever, to be fair, we can also use the MTP module in Qwen4 for speculative decoding then, which also give a nice speed-up in Qwen4. A little bit less, but still:",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2135017664552616300",
+   "texto": "3/3\nNow to compare Muse and Qwen4 with DFlash-2/MTP Qwen4 is still faster (but again, makes sense since it's an MoE):",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2134341849586573628",
+   "texto": "Ah, there’s actually a setting for that",
+   "data": "2026-12-19"
+  }
+ ],
+ "reddit": [],
+ "falhas": [
+  "X @RohanRamanath: HTTPError",
+  "X @LinasBeliunas: HTTPError",
+  "X @NeoSpaceAI: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/datascience: HTTPError",
+  "Reddit r/fintech: HTTPError"
+ ]
+}

@@ -1,13 +1,14 @@
 {
-  "data": "2026-12-21",
+  "data": "2026-12-22",
   "novidade": false,
   "titulo": "",
   "destaque": "",
   "itens_novos": 0,
   "principal": {},
   "fontes_com_falha": [
-    "Coleta de 2026-12-21 ainda não existia; usada a de 2026-12-20, que veio vazia (arXiv, GitHub, X e Reddit sem itens)",
+    "Coleta de 2026-12-22 ainda não existia; usada a de 2026-12-21, que veio vazia (arXiv, Hugging Face, GitHub, X e Reddit sem itens)",
     "X (16 contas, incluindo @nubank e @NeoSpaceAI): HTTPError",
-    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError"
+    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError",
+    "Buscas web (11 queries) só trouxeram material já publicado ou sem data verificável; WebFetch de arxiv.org e usa.visa.com falhou (host fora da rede permitida)"
   ]
 }

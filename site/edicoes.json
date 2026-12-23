@@ -1,5 +1,58 @@
 [
   {
+    "id": "2026-12-23",
+    "data": "2026-12-23",
+    "titulo": "Dia calmo: avanços em modelos tabulares, explicabilidade e custo de inferência",
+    "destaque": "Sem lançamento de banco ou fornecedor hoje. O destaque são dois papers de modelos tabulares sobre explicabilidade (XPFN) e custo de inferência, dois entraves de produção.",
+    "resumo": [
+      "XPFN: previsão e explicação em uma passada",
+      "Contexto sintético para reduzir custo de inferência de TFMs",
+      "CoCoTab: TFMs zero-shot sofrem em dados reais de seguros",
+      "Prior Labs promove o TabPFN-4 com um desafio aberto"
+    ],
+    "itens": [
+      {
+        "titulo": "XPFN: modelo tabular que prevê e explica (Shapley) em uma única passada",
+        "url": "http://arxiv.org/abs/2612.34571v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "medio",
+        "data": "2026-12-21",
+        "porque": "Explicabilidade barata é um dos entraves para usar TFMs em crédito e fraude sob exigência regulatória. Vale acompanhar, mas é resultado de paper, ainda sem validação em dados bancários."
+      },
+      {
+        "titulo": "Contextos sintéticos portáteis reduzem o custo de inferência de modelos tabulares",
+        "url": "http://arxiv.org/abs/2612.35368v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "medio",
+        "data": "2026-12-21",
+        "porque": "O custo quadrático do contexto é um limite para servir TFMs com baixa latência. Comprimir o contexto em protótipos sintéticos é uma via para produção, a validar em tabelas de fraude."
+      },
+      {
+        "titulo": "CoCoTab: ajuste fino de modelos tabulares com correlações entre colunas, em seguros",
+        "url": "http://arxiv.org/abs/2612.34981v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-21",
+        "porque": "Os autores indicam que TFMs zero-shot perdem desempenho em dados reais de domínio específico. Isso reforça comparar com GBMs na base própria antes de adotar."
+      },
+      {
+        "titulo": "Prior Labs lança desafio nanoTabPFN dentro do Advent of TabPFN-4",
+        "url": "https://x.com/prior_labs/status/2135300318460252591",
+        "fonte": "x",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-22",
+        "porque": "Sinaliza a versão TabPFN-4 e a comunidade em torno dela. Útil para times que querem treinar um TFM pequeno e entender seu funcionamento."
+      }
+    ],
+    "perguntas": [
+      "Qual a latência de um TFM com contexto completo na sua carga de fraude em tempo real?"
+    ]
+  },
+  {
     "id": "2026-12-19",
     "data": "2026-12-19",
     "titulo": "Dia fraco: dois papers sobre TFMs e coleta defasada",

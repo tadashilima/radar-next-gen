@@ -1,0 +1,330 @@
+{
+ "gerado_em": "2026-12-23T17:16:00+00:00",
+ "janela_dias": 3,
+ "arxiv": [
+  {
+   "titulo": "Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation",
+   "url": "http://arxiv.org/abs/2612.35368v1",
+   "data": "2026-12-21",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Tabular foundation models use labeled examples as context, with the computational cost of standard attention growing quadratically with context size. Smaller contexts can reduce inference costs, and at a fixed size, synthetic examples may preserve predictive performance better than selected training instances. Prior work has relied on predictor gradients or model-specific context representations, leaving open whether class probabilities suffice to learn a compact synthetic context in the original feature space. We introduce PICS (Portable In-Context Sets), a derivative-free dataset distillation method that uses differential evolution to optimize the feature values of synthetic examples. PICS"
+  },
+  {
+   "titulo": "CoCoTab: Learning Column Correlations to Fine-Tune Tabular Foundation Models for Insurance Classification",
+   "url": "http://arxiv.org/abs/2612.34981v1",
+   "data": "2026-12-21",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Recent tabular foundation models (TFMs) have achieved strong zero-shot performance on public benchmarks for tabular classification. This capability makes them particularly attractive for insurance applications, where many core tasks can be framed as tabular classification problems, but high-quality and task-specific labels are often scarce. Despite this promise, their effectiveness often deteriorates on real-world insurance datasets. One important reason is that insurance tables encode domain-specific correlations among columns that can differ substantially from the synthetic causal structures used to generate the pretraining data. To address this limitation, we propose \\textbf{CoCoTab}, a f"
+  },
+  {
+   "titulo": "XPFN: Learning Zero-Shot Tabular Prediction and Explanation from Prior-Sampled Response Functions",
+   "url": "http://arxiv.org/abs/2612.34571v1",
+   "data": "2026-12-21",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Tabular foundation models (TFMs) make predictions in a single forward pass, but explaining these predictions still relies largely on expensive post-hoc attribution. Extending the prior-data fitted network (PFN) paradigm from prediction to explanation is a promising alternative, as it would let a TFM itself act as a cross-task Shapley estimator. However, the cost and error of generating attribution supervision have kept such models far below the pretraining scale of TFMs. We introduce XPFN, a TFM that produces zero-shot regression predictions together with their Shapley attributions in one forward pass. Our key design is to draw attribution supervision from the prior itself. A structural caus"
+  },
+  {
+   "titulo": "Tabular Foundation Models for Time Series Segmentation: A Case Study in Subsurface Stratification",
+   "url": "http://arxiv.org/abs/2612.34534v1",
+   "data": "2026-12-21",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "Tabular foundation models (TFMs) predict labels for unseen instances without task-specific training, by using labelled rows as context. Beyond tabular data, TFMs have been extended successfully to time series forecasting and classification, but their application to segmentation remains underexplored. Segmentation requires two properties that TFMs do not provide out of the box: temporal information, because they treat rows as an unordered set, and label persistence, because they predict each row independently. We propose a neurosymbolic TFM approach that includes both properties at inference time. Window features give each row information from its neighbouring steps, and a symbolic decoder en"
+  },
+  {
+   "titulo": "CR-PFN: In-Context Prediction of Cumulative Incidence under Competing Risks",
+   "url": "http://arxiv.org/abs/2612.36398v1",
+   "data": "2026-12-22",
+   "query": "all:\"prior-data fitted\"",
+   "resumo": "When a subject can fail from one of several mutually exclusive causes, the quantity of interest is the cumulative incidence function (CIF) of each cause, but current competing-risk models are fitted to every dataset separately and are unreliable on small cohorts. We present CR-PFN, a prior-data fitted network that is trained on synthetic tasks only, reads the censored training rows of a new dataset as context, and returns coherent CIFs of two to six causes in one forward pass. It combines a synthetic prior that draws all cause-specific hazards of a task from one formula with shared structure between causes, an output that places time and cause on one probability simplex, and exact closed-for"
+  }
+ ],
+ "huggingface": {
+  "papers": [
+   {
+    "titulo": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+    "url": "https://huggingface.co/papers/2612.36561",
+    "data": "2026-12-21",
+    "resumo": "Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-step process into a single scalar reward allows correct answers to mask severe visual hallucinations while leaving errors untraceable. In this work, we introduce MedTrace, a family of Med-VLMs built upon Qwen3.5 and trained via step-grounded reinforcement learning. Specifically, we decompose each response into reading steps, from the examination and the findings in each image to the conclusion, veri"
+   },
+   {
+    "titulo": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
+    "url": "https://huggingface.co/papers/2612.34425",
+    "data": "2026-12-20",
+    "resumo": "Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory updates, so successful retrieval alone does not ensure that later turns can use it. Outcome-level supervision does not explicitly distinguish the contributions of individual search-memory conversations to the retained state. To address this gap, we introduce Messi, a reinforcement learning framework that couples retained-state reward design with conversation-level credit assignment. Specifically, Messi defines a memory-state reward based on changes in answerability across consecutive memories, usi"
+   },
+   {
+    "titulo": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+    "url": "https://huggingface.co/papers/2612.34082",
+    "data": "2026-12-20",
+    "resumo": "To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next. Existing benchmarks rarely assess whether agents that excel at circuit design can also infer physical parameters from experimental data. We introduce RealQ-Bench, a benchmark of 20 quantum laboratory workflows spanning eight task families. The 7 simulation and 13 hardware-oriented workflows range from mapping circuits onto a grid of qubits to estimating excitation energies from spectra. Each task specifies what the agent can observe and which resources it can use. Executable verifiers check solutions against mathematical constrai"
+   },
+   {
+    "titulo": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+    "url": "https://huggingface.co/papers/2612.33947",
+    "data": "2026-12-20",
+    "resumo": "Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks either rely on predefined codebases and specifications, restrict black-box reconstruction to CLI tools, or evaluate isolated UI rendering rather than complete end-to-end workflows. To close this gap, we introduce ProgramBench Pro, a benchmark of 37 mature applications spanning 5 categories: full-stack web, browser front-end, desktop document, desktop media, and terminal TUI. Agents explore reference software through a black-box interface and build an independent implementation within ei"
+   }
+  ],
+  "modelos_prior_labs": []
+ },
+ "github": [],
+ "x": [
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2135300318460252591",
+   "texto": "Door 22 of the Advent of TabPFN-4 is open: Train Your Own nanoTabPFN.\n\nTrain the tiny TabPFN on your laptop, change one thing (the prior, the architecture or the training) and show us what happens. Best entry wins a €500 gift card.",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2135300331907240026",
+   "texto": "Open door 22: https://qr.priorlabs.ai/tabpfn4-launch-xs10",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/cyb3rops/status/2134915284716695659",
+   "texto": "I really dislike this recurring pattern in publications by AI vendors\n\nThey describe the behavior of their models in a way that suggests these models have developed their own intentions, wishes, ambitions and even a desire for self-preservation.\n\nWe start reading what sounds like a rather serious technical experiment involving chip and kernel optimization and end up reading about AI agents getting married and having a daughter.\n\nAnd then, in the very last paragraph(!! 🙄), we learn about the employee’s “custom instructions”\n\nWell, could we see those custom instructions, please??!\n\nBecause depen",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135739912209027520",
+   "texto": "Banking and cyber are going through a COVID-like moment.\n\nCyberattacks and cyber spending are going parabolic. \n\nWhat comes next will define the first half of 2027 https://x.com/i/article/2135734237944754176",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/rexsalisbury/status/2135392190843253151",
+   "texto": "PayPal since 2021...meanwhile Visa is in lead to become first trillion fintech (hit all time highs of $800+ billion this month).",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135678829536452746",
+   "texto": "The AI could never write.\n\nBut the newer models are losing the ability to edit too.",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135668568746262644",
+   "texto": "We're a step closer to autonomous agents having their own budgets and buying their own inference, tools, and model access.\n\nLike all new things, the volumes will be tiny until they're not.\n\nSlowly, then suddenly, then all at once.",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135652939255464269",
+   "texto": "My timeline right now\n\n- Banks upping their spending on AI defenses\n- Branches in Canada running out of cash due to people withdrawing to manage cyber risk\n- Kodak stock being up massively, and bringing back microfilm to store data\n- Congress urging banks to move fast",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135651020734861497",
+   "texto": "I kinda love this though",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/pitdesi/status/2135443027564921077",
+   "texto": "One of the best early uses for personal agents will be doing your taxes.\n\n“I pulled your W-2 & 1099s and prepped your federal & CA returns. You’re getting $2,347 back. Just 3 questions before you sign.”\n\nI’d bet >1M Americans have agents do their taxes in 2027 and >10M in 2028.",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135614994398003626",
+   "texto": "This will become the defining issue of financial services in 2027",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/liamihorne/status/2135478932262490164",
+   "texto": "Three years ago I wrote about Tether on Tron, trying to understand why people were using stablecoins\n\nA lot happened since, so I wanted to write an updated post with a summary of what I'm seeing now\n\nhttps://x.com/liamihorne/status/2135478669380362498?a=O1ZGSqeiWDOmNfuyfzE&s=20",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/TokenizedPod/status/2135422976346472572",
+   "texto": "CEO & Founder, @blupryntco, @ChrisBrummerDr on Why Tokenized Securities Need a Trusted Registry⁣\n⁣\n\"We released a registry this last week, and to our knowledge, it's the largest registry of tokenized securities in the world.\"⁣\n⁣\n\"You can have the dematerialize share itself on a blockchain. You have a token representing a claim held by a custodian. You can have a token representing just exposure.\"⁣\n⁣\n\"What is this token in my wallet?\"⁣\n⁣\n\"You need to come up with a standard, and it has to be kind of like a third party standard in order to have the trust embedded for those twenty four seven mark",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/ChrisBrummerDr/status/2135404674639634642",
+   "texto": "Everyone's asking what a token actually is. Fewer are asking what's actually in it.\n\nThrilled to hop on the Tokenized podcast with my friend @sytaylor  to talk about the question we've been obsessing over at Bluprynt: \n\n'What's in your wallet?'",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/vigstar1/status/2135122936692666717",
+   "texto": "i agree with Seufert on most of his takes. amazon has more leverage than any single agent, and this model protects everything amazon cares about. but he calls it “likely the best possible outcome” for agents, retailers, and consumers alike, which I disagree with.\n\nit might be the best outcome for amazon, and maybe the best deal instinct could get today, but I don’t think it’s the best outcome for personal agents. The whole reason agentic commerce is worth talking about is that a personal agent is aligned with user’s best interests, can consider among several merchant products, and convert at m",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/DennehyNiall/status/2135295135676064125",
+   "texto": "Really good episode of @TokenizedPod with @sytaylor, @ChrisBrummerDr (@blupryntco) and Kristen Mierzwa at @FTSERussell.\n\nA few ETF takeaways that stood out:\n\n- SEC staff cleared WisdomTree to run traditional and tokenized shares inside the same ETF, swapping 1-for-1 with the same NAV, votes and dividends.\n\n- Phase one of ETFs was access. Tokenized ETFs turn buy-and-hold money into live collateral you can lend or borrow against, though @ChrisBrummerDr made a good point that old rehypothecation risks come right back.\n\n- Global distribution still hits a wall on compliance. Putting KYC/AML attesta",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135273476650832057",
+   "texto": "I didn't expect paper making a comeback to be a big theme at the end of 2027.\n\nEvery bank who insisted you come to a branch to use a wet signature suddenly feels vindicated 😭",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135055481861472386",
+   "texto": "If you've suddenly come to the conclusion that tokenization was always about better markets and not speculative games.\n\nThis is a great place to start 👇",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135045941560291595",
+   "texto": "Publicly disclosed cyber incidents over the last 90 days\n\nBy @nigelwalsh",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135030131156476253",
+   "texto": "This is great timing from OpenAI\n\nThe day after the cancel Claude movement. Package your frontier models for scientists publicly.",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135027876265148891",
+   "texto": "Amazon finally let an outside AI agent into its store, and it's Instinct 👀\n\nThe fine print from The Aisle makes it even better for Amazon:\n\n• Amazon's sponsored product ads can show up inside Instinct's recommendations (!)\n• Amazon products won't sit alongside products from competing retailers\n• You have to say you want to shop on Amazon, and Instinct remembers that from then on\n\nSo Amazon keeps the checkout, the customer AND the ads. Ads were worth $68bn to Amazon last year, and you bet they want to keep that. No matter what the surface is, including someone else's assistant.\n\n---\n\nFrom today",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135019298162708854",
+   "texto": "Wow.",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/ivanainai/status/2134764723430113469",
+   "texto": "I regret to inform you that the person who rearranges the dishwasher after you load it was right.\n\nI had ChatGPT simulate 240,000 spray paths.\n\nFacing the plates toward the center got 62% more direct water hits on the side you eat off.",
+   "data": "2026-12-20"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135780325557141615",
+   "texto": "Ben Affleck just delivered a sharper AI hardware take than half of Silicon Valley.\n\nHe says he charted how fast a fixed level of AI intelligence requires half as much RAM to run, and the curve is currently halving every 4 to 6 months like a reverse Moore's Law.\n\nBecause of that compression, Affleck predicts every piece of commercial software will ship with its own small, local open-weight model within two years.\n\nEveryone is still debating giant cloud models while the real shift is intelligence shrinking fast enough to live inside every app on your device.\n\nAffleck's Law.",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135755273855737874",
+   "texto": "Airbnb co-founder & CEO Brian Chesky on why taste still matters in the age of AI:",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135686601682379217",
+   "texto": "Jensen Huang just declared that NVIDIA is becoming a frontier AI model company.\n\nInstead of chasing OpenAI and Anthropic on closed general-purpose AI, NVIDIA is building an open core with Nemotron 4 and backing partners like Mistral and Perplexity to post-train it for specific domains.\n\nHuang expects general-purpose labs to stay strong, while his bet is on \"super specialized intelligence\" that general models cannot beat.\n\nThe chipmaker that sold picks and shovels to every closed AI lab is now arming the open-source coalition built to challenge them.",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135659135454572640",
+   "texto": "AI agents can now pay across Visa & Mastercard through Stripe Vault without ever touching a raw card number.\n\nThrough one API, developers can provision agentic tokens and single-use cryptograms connected directly to Visa Intelligent Commerce and Mastercard Agent Pay.\n\nThe vault builds on more than 12 billion network tokens Stripe already manages and works even when merchants process payments on third-party processors.\n\nAgentic commerce only scales once card networks trust who initiated the purchase, and Stripe is quietly becoming the universal vault underneath it.\n\nThe Everything Router: https",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135633768316887272",
+   "texto": "some AI folks are just not serious people",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135501436804878544",
+   "texto": "Jensen Huang on what happens to NVIDIA if he's hit by a bus:\n\n\"Recently it felt like I was.\"\n\nThere was no interim plan. So he and the board built an operating team from supply chain, sales, and the CFO.\n\nThe goal is to keep executing without missing a heartbeat.",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135464981072323015",
+   "texto": "Everyone saw Sergey Brin come back to redirect Google's AI compute, yet most people missed the even bigger power move happening alongside it.\n\nGoogle is running the Android playbook all over again, this time for every transaction an AI agent will ever make:\n\n> Agent Payments Protocol (Sept 2025)\n> Universal Commerce Protocol (Jan 2026)\n> WebMCP in Chrome (Feb 2026), cutting agent compute overhead by ~67% and pushing accuracy to ~98%\n\nWhoever wins the model race gets the headlines, while whoever controls the interface between AI and money collects the toll forever.\n\nFull breakdown on how Google",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135368734072357244",
+   "texto": "Jensen Huang explains why the next wave of AI is physical AI, and that it’s coming for the world’s largest industries.",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135282400766681205",
+   "texto": "Ben Affleck just gave Anthropic the reality check Silicon Valley badly needed.\n\nAnthropic now runs a model welfare team for Claude's well-being and openly says it doesn't know if its models are conscious.\n\nAsked how he'd spend 10% of their research budget, Affleck said he'd remind people AI is just \"floating-point calculations\" and \"linear algebra,\" warning that bonding with a chatbot is an illusion like thinking MacGyver is real.\n\nWhen a Hollywood actor who sells illusions for a living has to ground a $2 trillion AI lab, the industry has lost the plot.",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135264826041540985",
+   "texto": "ok, this is wild",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135136884883923280",
+   "texto": "In this 1983 talk, Steve Jobs literally predicted the next 50 years of technology.",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135078692694954478",
+   "texto": "ok Google, I was not familiar with your game",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135062487749849273",
+   "texto": "Peter Thiel says even a 5-10% chance of AI extinction is better than a world with no growth.",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2134886871616659484",
+   "texto": "Elon’s thesis is on track.",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135005565671604347",
+   "texto": "BTW, in case you missed it, also check out Why Google Is Back, or The Gemini 4 Neon Playbook 📚: https://linas.substack.com/p/gemini-4-neon-playbook",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2134977131969196092",
+   "texto": "Revolut founder & CEO Nik Storonsky literally explained Revolut’s entire product strategy ",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2134938743114981796",
+   "texto": "Huge: NVIDIA just open-sourced its own answer to OpenAI's Skydive, and anyone can read every line of it.\n\nNOCA lets an AI agent run a computer's desktop and browser, but the agent sits in a locked sandbox, and the keys to the AI models never enter it.\n\nEvery action gets recorded, and risky steps can wait for a human to approve them before anything happens.\n\nThe AI agent you can audit will always beat the one you're asked to trust.",
+   "data": "2026-12-21"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2134766062772113438",
+   "texto": ">be Jeff Bezos\n>1998\n>Amazon still losing money\n>Ram Shriram, who just sold Junglee to Amazon, takes Bezos to Susan Wojcicki's garage in Menlo Park\n>two Stanford guys demo a search engine\n>\"I just fell in love with Larry and Sergey\"\n>writes a $250,000 check at 4 cents a share\n>Google IPOs in 2004\n>someone counts 3.3M shares with his name on them\n>nobody knows if he kept them\n>he's not telling\n>fast forward\n>Amazon commits $8B to Anthropic starting in 2023\n>up to $25B more in 2026\n>Anthropic promises to spend $100B+ on AWS anyway\n>they pay Amazon back to rent its own servers\n>Nov 2026: Anthropi",
+   "data": "2026-12-20"
+  }
+ ],
+ "reddit": [],
+ "falhas": [
+  "X @RohanRamanath: HTTPError",
+  "X @rasbt: HTTPError",
+  "X @NeoSpaceAI: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/datascience: HTTPError",
+  "Reddit r/fintech: HTTPError"
+ ]
+}

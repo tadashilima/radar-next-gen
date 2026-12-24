@@ -1,5 +1,36 @@
 [
   {
+    "id": "2026-12-24",
+    "data": "2026-12-24",
+    "titulo": "Dia calmo: score central de fraude do BC para o Pix e PFN para riscos competitivos",
+    "destaque": "Sem lançamento de banco ou fornecedor hoje. O ponto a acompanhar é a proposta do Banco Central de um score de probabilidade de fraude no Pix calculado centralmente, ainda em avaliação.",
+    "resumo": [
+      "BC avalia score de fraude para Pix calculado de forma central, em tempo real, com machine learning (ainda sem confirmação de lançamento).",
+      "Novo paper estende o paradigma PFN a riscos competitivos (CR-PFN), relevante para modelagem de crédito e inadimplência."
+    ],
+    "itens": [
+      {
+        "titulo": "BC avalia score central de probabilidade de fraude para transações Pix",
+        "url": "https://www.letsmoney.com.br/noticias/bc-score-central-fraude-pix-machine-learning/",
+        "fonte": "noticia",
+        "tema": "brasil",
+        "sinal": "medio",
+        "data": "2026-12-24",
+        "porque": "Um score central pode virar insumo ou concorrente dos modelos próprios de cada instituição. Segundo a reportagem, ainda está em avaliação e pode não chegar às instituições se regras de privacidade bloquearem o compartilhamento."
+      },
+      {
+        "titulo": "CR-PFN: predição in-context de incidência cumulativa sob riscos competitivos",
+        "url": "http://arxiv.org/abs/2612.36398v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-22",
+        "porque": "Mostra um PFN treinado só em dados sintéticos devolvendo curvas de incidência para várias causas de falha em uma passada, o que poderia interessar a análise de sobrevivência em crédito (default vs. pagamento antecipado). Resultado do paper, ainda sem validação independente."
+      }
+    ],
+    "perguntas": []
+  },
+  {
     "id": "2026-12-23",
     "data": "2026-12-23",
     "titulo": "Dia calmo: avanços em modelos tabulares, explicabilidade e custo de inferência",

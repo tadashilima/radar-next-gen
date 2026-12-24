@@ -1,17 +1,17 @@
 {
-  "data": "2026-12-23",
+  "data": "2026-12-24",
   "novidade": true,
-  "titulo": "Dia calmo: avanços em modelos tabulares, explicabilidade e custo de inferência",
-  "destaque": "Sem lançamento de banco ou fornecedor hoje. O destaque são dois papers de modelos tabulares sobre explicabilidade (XPFN) e custo de inferência, dois entraves de produção.",
-  "itens_novos": 4,
+  "titulo": "Dia calmo: score central de fraude do BC para o Pix e PFN para riscos competitivos",
+  "destaque": "Sem lançamento de banco ou fornecedor hoje. O ponto a acompanhar é a proposta do Banco Central de um score de probabilidade de fraude no Pix calculado centralmente, ainda em avaliação.",
+  "itens_novos": 2,
   "principal": {
-    "titulo": "XPFN: modelo tabular que prevê e explica (Shapley) em uma única passada",
-    "url": "http://arxiv.org/abs/2612.34571v1"
+    "titulo": "BC avalia score central de probabilidade de fraude para transações Pix",
+    "url": "https://www.letsmoney.com.br/noticias/bc-score-central-fraude-pix-machine-learning/"
   },
   "fontes_com_falha": [
-    "Coleta de 2026-12-23 ausente; usada a de 2026-12-22",
-    "X @RohanRamanath, @LinasBeliunas, @NeoSpaceAI: HTTPError",
-    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError; cobertura por busca web foi parcial",
-    "Buscas sem resultado útil: NeoSpace LDM, Revolut PRAGMA"
+    "Coleta de 2026-12-24 ausente; usada a de 2026-12-23",
+    "X @RohanRamanath, @rasbt, @NeoSpaceAI: HTTPError",
+    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError; cobertura por busca web não feita/parcial",
+    "Buscas sem resultado útil: NeoSpace LDM"
   ]
 }

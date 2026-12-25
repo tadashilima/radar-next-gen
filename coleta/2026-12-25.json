@@ -1,0 +1,303 @@
+{
+ "gerado_em": "2026-12-25T17:14:33+00:00",
+ "janela_dias": 3,
+ "arxiv": [
+  {
+   "titulo": "Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning",
+   "url": "http://arxiv.org/abs/2612.40043v1",
+   "data": "2026-12-23",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "In multimodal tabular learning, image and text columns are encoded with pretrained encoders, and the embeddings are then passed to a tabular head. Recent work has shown that fine-tuning the encoders on the target often improves performance. However, fine-tuning the encoder on the same set as the downstream tabular head introduces a distribution shift: the encoder overfits the training labels, so the head is fit on embeddings that are more predictive than the ones it sees at test time. Out-of-fold cross-fitting, which is the standard remedy for such leakage, does not carry over to embeddings, because separately tuned encoders embed rows into different spaces. We propose MMView for ensemble-ba"
+  },
+  {
+   "titulo": "SimGuard: Context-Aware Anomaly Filtering via Similarity-Guided Error Detection",
+   "url": "http://arxiv.org/abs/2612.39027v1",
+   "data": "2026-12-23",
+   "query": "all:fraud AND (all:\"foundation model\" OR all:LLM OR all:agent)",
+   "resumo": "Given millions of invoices flagged daily by enterprise anomaly detectors, how can we reliably separate genuine errors from benign anomalies without drowning human investigators, when a single missed error can cost millions and vendor-specific retraining is infeasible? We present SimGuard, a context-aware error-detection framework built on two ideas: asymmetric temperature decoupling in the InfoNCE loss, which prevents feature suppression on heterogeneous tabular data, and a curriculum over the denominator temperature $τ_{\\mathrm{denom}}$ and corruption rate $p_{\\mathrm{corr}}$ that sharpens hard-negative discrimination without losing rare-error sensitivity. At inference, SimGuard retrieves t"
+  },
+  {
+   "titulo": "Liquid Reputation for a World of Agents: Newcomer Exploration, Revocation, and the Cost of Re-entry",
+   "url": "http://arxiv.org/abs/2612.38047v1",
+   "data": "2026-12-22",
+   "query": "all:fraud AND (all:\"foundation model\" OR all:LLM OR all:agent)",
+   "resumo": "Agents now hire and pay other agents, yet a new identity costs at most a few cents, so the exposure a platform gives newcomers can be obtained repeatedly. We study how reputation can coordinate such markets, with a proof, simulations seeded by the graph of REP Web, a 35,991-account attestation platform, evidence from 3.4 million registered accounts of a REP mini-app and 1.23 million public ERC-8004 agent identities, a synthetic market of LLM agents and a benchmark. First, two rules that each work alone, exploring newcomers and revoking a cheater with its backers, combine to reward cheaters who return under new names: in simulation with a nominal 200-provider exploration sample, a returning r"
+  },
+  {
+   "titulo": "OcMAE: Ocean Masked Autoencoders for Biogeochemistry Prediction",
+   "url": "http://arxiv.org/abs/2612.39547v1",
+   "data": "2026-12-23",
+   "query": "all:\"prior-data fitted\"",
+   "resumo": "Learning from sparse labeled data remains a central challenge in machine learning. While large-scale pretraining has driven major advances in domains such as computer vision and natural language processing, its potential for scientific data remains largely unexplored. We introduce Ocean Masked Autoencoders (OcMAE), a self-supervised framework that learns representations from large-scale satellite observations spanning 2003-2023 to improve downstream prediction tasks in ocean biogeochemistry. OcMAE incorporates two key components. First, it discretizes continuous satellite observations into bins, facilitating representation learning while naturally accommodating missing values. Second, it lev"
+  }
+ ],
+ "huggingface": {
+  "papers": [
+   {
+    "titulo": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+    "url": "https://huggingface.co/papers/2612.39025",
+    "data": "2026-12-22",
+    "resumo": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and implement a method to recover hidden information. Among 15 agent configurations, GPT-6.3 Astra achie"
+   },
+   {
+    "titulo": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+    "url": "https://huggingface.co/papers/2612.36801",
+    "data": "2026-12-21",
+    "resumo": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largely because inter-and intra-company transactional data are highly proprietary and no comparable public datasets exist. To support the development of RS tailored to the B2B setting, we introduce B2B-Parts-Rec, the first publicly available large-scale dataset of real-world B2B industrial procurement transactions, comprising 24,512 orders with 285,919 order lines collected over six years from a global "
+   },
+   {
+    "titulo": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+    "url": "https://huggingface.co/papers/2612.39004",
+    "data": "2026-12-22",
+    "resumo": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight core modules and 39 subject areas (1,905 classes, 493 object properties). An executable epistemic gate evaluates each proposed use of a finding, and an answer X-ray traces the decision to the exact wording it affects. We evaluated EFFO using OWL 2 DL reasoning, SHACL validation and controlled contrasts. The gate licensed independent corroboration in only on"
+   }
+  ],
+  "modelos_prior_labs": []
+ },
+ "github": [],
+ "x": [
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/rohanpaul_ai/status/2135481726663274909",
+   "texto": "New analysis from Epoch AI finds open-weight models that fit on a 48GB MacBook Pro match the scores of the best frontier AI models about 11 months later on average.\n\nAt that pace, a laptop model could match Claude Fable 5 around mid-2027, with a 90% confidence range of May to November.\n\nThat average understates where things are heading, because the frontier gains about 17.2 points a year against 13.5 for small models, which works out to roughly 2.6 extra months of lag per year if both trends hold.",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/tempo/status/2136140766800130089",
+   "texto": "Card networks are starting to settle in stablecoins 24/7. @sytaylor thinks instant merchant payouts could be next in 2027.\n\nEven a fraction of Visa's $15.7 trillion in FY2026 payments moving to stablecoins would dwarf stablecoin settlement today.\n\nFrom @stable_takes with @dwr:",
+   "data": "2026-12-24"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/stable_takes/status/2136139898608365619",
+   "texto": "Stable Takes is back with Episode 11.\n\nJoin @dwr and @sytaylor for the 2026 year in review and 2027 stablecoin outlook.\n\nIn this episode:\n• 24/7 card settlement\n• Agents as customers\n• Post-quantum security\n• Default-global neobanks\n• Payments growing despite a bear market",
+   "data": "2026-12-24"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2136089535180050493",
+   "texto": "Super curious to see if these charts hold up over time\n\nBecause the \"no productivity gain\" crowd is noisy.",
+   "data": "2026-12-24"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/maxkarpis/status/2136029946216591458",
+   "texto": "Revolut US CEO: 1.5M Customers, Bank Live by End of 2027, 180-Person Team\n\n@Revolut US CEO Cetin Duransoy sat down with @sytaylor for @FintechNerdCon. Here are my takeaways from the interview.\n\nCurrent scale: 1.5 million retail customers and close to 50,000 business customers. Marketing engine still off. Target is around 2 million by the time the bank is fully live.\n\nConditional OCC bank charter approval is done. “Are you worthy to be a bank? The answer is yes.” Now working through readiness with OCC, FDIC deposit insurance, and the Fed on the holding company. Expect the bank launched and cust",
+   "data": "2026-12-24"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2136023084532482452",
+   "texto": "61 banks suffered cyber attacks.\n\nBitcoin so far 0. \n\nPeople will come to the conclusion that crypto and decentralization is a security posture.",
+   "data": "2026-12-24"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/Simonkhalaf/status/2135807106657968177",
+   "texto": "It is happening. Q3 numbers are amazing. Let us make 2027 a spectacular year. Cut labor waste, support labor prosperity and that productivity index will even go up.",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/BackseatVC/status/2135841818701123732",
+   "texto": "Earlier this year, I switched from working on the Crypto team to Agentic Commerce at Stripe\n\nBut now, it’s clear that it really wasn’t much of a switch at all, and when you put the pieces together, it’s pretty exciting \n\nTokens all the way down",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2136018244741767675",
+   "texto": "Digital COVID.",
+   "data": "2026-12-24"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/eth_call/status/2135793321809412578",
+   "texto": "While you're wrapping up presents, we're wrapping up Tempo's T15 network upgrade, scheduled for Jan 12.\n\nT15 adds post-quantum signatures to Tempo accounts, so you can migrate to PQ keys and retire your ECDSA key in a single transaction. \n\nTry it here:\n\nhttps://hypertree.tempo.com/",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135832985656340915",
+   "texto": "Brick by brick.",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/cuysheffield/status/2135822994220224823",
+   "texto": "One interesting dynamic right now is that in my opinion, Grok Bot is the best general purpose agent product but its underlying default model isn't as good as Astra 6.3, Opus 5.6, or Gemini 4 Neon.\n\nInstead of having to switch over to Codex/dots or Claude Code/duet and learn a new interface + transfer months worth of context, it's much easier to just give my Grok Bot a wallet and ask it to use Astra on a pay-per- use basis when I need it for $0.15 of OUSD over @OpenRouter's MPP endpoint\n\nHighly recommend trying this flow out inside Grok Bot",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/tempo/status/2135760230218891376",
+   "texto": "Every bank has its own ledger, so moving money between them takes a lot of infrastructure.\n\nA shared ledger would remove some of that but the hard part is getting everyone to agree.\n\n@malleshpai explains how blockchains solve this problem in Consensus 101: https://tempo.com/blog/consensus-101/?utm_source=x&utm_medium=organic_social&utm_campaign=consensus_101",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/matthuang/status/2135797801267396978",
+   "texto": "Tempo is adding post-quantum signatures on Jan 12…\n\nTest PQ signatures ahead of time with this fun holiday card from @eth_call 🎄",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/patrickc/status/2135770583149510910",
+   "texto": "This morning, my agent bought $10 of @OpenRouter credits using the balance in my Stripe account via OUSD and Tempo. I was struck by how many new 2026 capabilities are now converging:\n\n• Financial accounts and Stripe Treasury. I believe that Stripe Treasury, our business banking product, is the fastest-growing product we've ever launched.\n• Comprehensive MCP support in Stripe. We've seen a 354x Y/Y increase in MCP use and built out a rich toolchain for agents.\n• Stablecoin support in Stripe. Stablecoin balances on Stripe have grown by more than two orders of magnitude this year.\n• @OpenStandard",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135739912209027520",
+   "texto": "Banking and cyber are going through a COVID-like moment.\n\nCyberattacks and cyber spending are going parabolic. \n\nWhat comes next will define the first half of 2027 https://x.com/i/article/2135734237944754176",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135678829536452746",
+   "texto": "The AI could never write.\n\nBut the newer models are losing the ability to edit too.",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135668568746262644",
+   "texto": "We're a step closer to autonomous agents having their own budgets and buying their own inference, tools, and model access.\n\nLike all new things, the volumes will be tiny until they're not.\n\nSlowly, then suddenly, then all at once.",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135652939255464269",
+   "texto": "My timeline right now\n\n- Banks upping their spending on AI defenses\n- Branches in Canada running out of cash due to people withdrawing to manage cyber risk\n- Kodak stock being up massively, and bringing back microfilm to store data\n- Congress urging banks to move fast",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2135651020734861497",
+   "texto": "I kinda love this though",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2136457296721121593",
+   "texto": "Apple ex-CEO Tim Cook sharing the key lessons from Steve Jobs",
+   "data": "2026-12-25"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2136346764009431091",
+   "texto": "Software has no moat.",
+   "data": "2026-12-25"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2136198680705212504",
+   "texto": "This is brilliant! Somebody created an AI version of The Office where Voldemort becomes the new boss at Dunder Mifflin 👏😂\n\n- “Lord Voldemort? There’s a Harry on line one.”\n- “Tell him I’m not here.”\n\nI’d easily watch the whole season of this in a heartbeat.\n\nWould be perfect for the holiday season 🎄",
+   "data": "2026-12-24"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2136132116815700270",
+   "texto": "Steve Jobs died of cancer in 2011. His son Reed is now running a VC firm with one goal: to make cancer non-lethal in his lifetime.",
+   "data": "2026-12-24"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2136068268762820699",
+   "texto": "Peter Thiel says the names of companies are often very predictive of future failure or success.\n\nHe calls PayPal \"a very friendly name,\" \"the friend that helps you pay,\" and calls Napster a bad name that made it unsurprising when the government shut the music-sharing site down.\n\nHe also prefers Airbnb, which sounds like an innocent bed and breakfast, over Uber, which he says sounds like a bad name from Germany in the 1930s.\n\nTurns out, a startup's name can invite trust or suspicion long before anyone uses the product.",
+   "data": "2026-12-24"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2136041727668752786",
+   "texto": "",
+   "data": "2026-12-24"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2136007392357716262",
+   "texto": "Andrew Garfield, who plays Sam Altman in Artificial, just gave the best explanation against universal basic income.\n\nOn The New York Times' The Interview, he says techno-utopians promise free time and UBI, then answers, \"Look at the mathematicians whose lives you just ruined.\"\n\nGarfield says people are \"meaning-making creatures\" who need purpose, and that a butterfly needs resistance in the cocoon to build \"the strength of wing.\"\n\nUniversal basic income can cover the bills. But it still leaves people needing a reason to show up.",
+   "data": "2026-12-24"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135811073966276708",
+   "texto": "Peter Thiel explains why extreme views lead to laziness ",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135780325557141615",
+   "texto": "Ben Affleck just delivered a sharper AI hardware take than half of Silicon Valley.\n\nHe says he charted how fast a fixed level of AI intelligence requires half as much RAM to run, and the curve is currently halving every 4 to 6 months like a reverse Moore's Law.\n\nBecause of that compression, Affleck predicts every piece of commercial software will ship with its own small, local open-weight model within two years.\n\nEveryone is still debating giant cloud models while the real shift is intelligence shrinking fast enough to live inside every app on your device.\n\nAffleck's Law.",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135755273855737874",
+   "texto": "Airbnb co-founder & CEO Brian Chesky on why taste still matters in the age of AI:",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135686601682379217",
+   "texto": "Jensen Huang just declared that NVIDIA is becoming a frontier AI model company.\n\nInstead of chasing OpenAI and Anthropic on closed general-purpose AI, NVIDIA is building an open core with Nemotron 4 and backing partners like Mistral and Perplexity to post-train it for specific domains.\n\nHuang expects general-purpose labs to stay strong, while his bet is on \"super specialized intelligence\" that general models cannot beat.\n\nThe chipmaker that sold picks and shovels to every closed AI lab is now arming the open-source coalition built to challenge them.",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135659135454572640",
+   "texto": "AI agents can now pay across Visa & Mastercard through Stripe Vault without ever touching a raw card number.\n\nThrough one API, developers can provision agentic tokens and single-use cryptograms connected directly to Visa Intelligent Commerce and Mastercard Agent Pay.\n\nThe vault builds on more than 12 billion network tokens Stripe already manages and works even when merchants process payments on third-party processors.\n\nAgentic commerce only scales once card networks trust who initiated the purchase, and Stripe is quietly becoming the universal vault underneath it.\n\nThe Everything Router: https",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135633768316887272",
+   "texto": "some AI folks are just not serious people",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135501436804878544",
+   "texto": "Jensen Huang on what happens to NVIDIA if he's hit by a bus:\n\n\"Recently it felt like I was.\"\n\nThere was no interim plan. So he and the board built an operating team from supply chain, sales, and the CFO.\n\nThe goal is to keep executing without missing a heartbeat.",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2135464981072323015",
+   "texto": "Everyone saw Sergey Brin come back to redirect Google's AI compute, yet most people missed the even bigger power move happening alongside it.\n\nGoogle is running the Android playbook all over again, this time for every transaction an AI agent will ever make:\n\n> Agent Payments Protocol (Sept 2025)\n> Universal Commerce Protocol (Jan 2026)\n> WebMCP in Chrome (Feb 2026), cutting agent compute overhead by ~67% and pushing accuracy to ~98%\n\nWhoever wins the model race gets the headlines, while whoever controls the interface between AI and money collects the toll forever.\n\nFull breakdown on how Google",
+   "data": "2026-12-22"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2136103602318148023",
+   "texto": "Merry Christmas! There's lots to be grateful for this year. For instance, we just got 3 great open-weight LLMs in recent weeks that run super well locally.\n\nMuse, for example, even exceeds the not-so-long-ago Fable 5 on some of them (e.g., AutomationBench-AA, DeepSWE 1.1, and some others)\n\nInterestingly, they also follow 3 different attention paradigms:\n\n- Nemotron: 23 Mamba-2 + 6 global attention\n- Qwen4: 30 Gated DeltaNet + 10 sparse attention\n- Muse Glimmer: 39 sliding-window + 13 global attention\n\nBenchmark performance and real-world everyday performance are different beasts, but I can say",
+   "data": "2026-12-24"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/GabrysPiotrek/status/2135857900375724350",
+   "texto": "Learning from great textbooks is such a pleasure. Loving Build a Reasoning Model (From Scratch) by @rasbt so far.",
+   "data": "2026-12-23"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2136024092881142244",
+   "texto": "The last door of the Advent of TabPFN-4 is open: the Multimodal TabPFN challenge.\n\nTurn text and image columns into features TabPFN can use. Best entry wins a €500 gift card, and every entry counts toward the Reachy Mini grand prize. Closes 14 January.",
+   "data": "2026-12-24"
+  },
+  {
+   "perfil": "Prior_Labs",
+   "url": "https://x.com/prior_labs/status/2136024105992483018",
+   "texto": "Open door 24: https://qr.priorlabs.ai/tabpfn4-launch-xs11",
+   "data": "2026-12-24"
+  }
+ ],
+ "reddit": [],
+ "falhas": [
+  "X @RohanRamanath: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/datascience: HTTPError",
+  "Reddit r/fintech: HTTPError"
+ ]
+}

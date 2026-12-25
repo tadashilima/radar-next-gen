@@ -1,17 +1,18 @@
 {
-  "data": "2026-12-24",
+  "data": "2026-12-25",
   "novidade": true,
-  "titulo": "Dia calmo: score central de fraude do BC para o Pix e PFN para riscos competitivos",
-  "destaque": "Sem lançamento de banco ou fornecedor hoje. O ponto a acompanhar é a proposta do Banco Central de um score de probabilidade de fraude no Pix calculado centralmente, ainda em avaliação.",
-  "itens_novos": 2,
+  "titulo": "Dia de Natal calmo: só um desafio de TabPFN multimodal",
+  "destaque": "Pouca novidade relevante em 48h. A Prior Labs encerrou o Advent of TabPFN-4 com um desafio multimodal, ainda sem evidência em fraude ou crédito.",
+  "itens_novos": 1,
   "principal": {
-    "titulo": "BC avalia score central de probabilidade de fraude para transações Pix",
-    "url": "https://www.letsmoney.com.br/noticias/bc-score-central-fraude-pix-machine-learning/"
+    "titulo": "Prior Labs abre desafio de TabPFN multimodal (texto e imagem como features)",
+    "url": "https://x.com/prior_labs/status/2136024092881142244"
   },
   "fontes_com_falha": [
-    "Coleta de 2026-12-24 ausente; usada a de 2026-12-23",
-    "X @RohanRamanath, @rasbt, @NeoSpaceAI: HTTPError",
-    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError; cobertura por busca web não feita/parcial",
-    "Buscas sem resultado útil: NeoSpace LDM"
+    "X @RohanRamanath: HTTPError",
+    "X @nubank: HTTPError",
+    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError",
+    "Coleta de hoje (2026-12-25) ausente: usada a de 2026-12-24",
+    "Reddit via WebSearch não executado"
   ]
 }

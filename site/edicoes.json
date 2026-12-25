@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-25",
+    "data": "2026-12-25",
+    "titulo": "Dia de Natal calmo: só um desafio de TabPFN multimodal",
+    "destaque": "Pouca novidade relevante em 48h. A Prior Labs encerrou o Advent of TabPFN-4 com um desafio multimodal, ainda sem evidência em fraude ou crédito.",
+    "resumo": [
+      "Nenhum lançamento novo de FM transacional ou de LDM nas últimas 48h.",
+      "Prior Labs: desafio de TabPFN multimodal aberto até 14 de janeiro."
+    ],
+    "itens": [
+      {
+        "titulo": "Prior Labs abre desafio de TabPFN multimodal (texto e imagem como features)",
+        "url": "https://x.com/prior_labs/status/2136024092881142244",
+        "fonte": "x",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-24",
+        "porque": "Sinaliza a direção do TabPFN-4 para dados tabulares com colunas de texto e imagem, o que pode interessar a quem avalia tabular foundation models em dados cadastrais e de documentos. É um desafio da comunidade, não um resultado validado em fraude ou crédito."
+      }
+    ],
+    "perguntas": []
+  },
+  {
     "id": "2026-12-24",
     "data": "2026-12-24",
     "titulo": "Dia calmo: score central de fraude do BC para o Pix e PFN para riscos competitivos",

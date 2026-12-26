@@ -1,18 +1,17 @@
 {
-  "data": "2026-12-25",
+  "data": "2026-12-26",
   "novidade": true,
-  "titulo": "Dia de Natal calmo: só um desafio de TabPFN multimodal",
-  "destaque": "Pouca novidade relevante em 48h. A Prior Labs encerrou o Advent of TabPFN-4 com um desafio multimodal, ainda sem evidência em fraude ou crédito.",
-  "itens_novos": 1,
+  "titulo": "Dia de feriado: só dois papers tabulares de sinal baixo",
+  "destaque": "Quase nada novo em 48h. Itaú/NeoSpace e as novidades de TabPFN e Mastercard já foram cobertos nas edições anteriores.",
+  "itens_novos": 2,
   "principal": {
-    "titulo": "Prior Labs abre desafio de TabPFN multimodal (texto e imagem como features)",
-    "url": "https://x.com/prior_labs/status/2136024092881142244"
+    "titulo": "SimGuard: filtro de anomalias por similaridade em dados tabulares heterogêneos",
+    "url": "http://arxiv.org/abs/2612.39027v1"
   },
   "fontes_com_falha": [
     "X @RohanRamanath: HTTPError",
-    "X @nubank: HTTPError",
-    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError",
-    "Coleta de hoje (2026-12-25) ausente: usada a de 2026-12-24",
+    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError na coleta",
+    "Coleta de hoje (2026-12-26) ausente: usada a de 2026-12-25",
     "Reddit via WebSearch não executado"
   ]
 }

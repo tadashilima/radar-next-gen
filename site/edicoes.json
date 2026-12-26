@@ -1,5 +1,36 @@
 [
   {
+    "id": "2026-12-26",
+    "data": "2026-12-26",
+    "titulo": "Dia de feriado: só dois papers tabulares de sinal baixo",
+    "destaque": "Quase nada novo em 48h. Itaú/NeoSpace e as novidades de TabPFN e Mastercard já foram cobertos nas edições anteriores.",
+    "resumo": [
+      "Dois papers tabulares de sinal baixo, sem evidência direta em fraude de pagamentos ou crédito.",
+      "Busca web sem novidades sobre Pix, Banco Central ou foundation models transacionais."
+    ],
+    "itens": [
+      {
+        "titulo": "SimGuard: filtro de anomalias por similaridade em dados tabulares heterogêneos",
+        "url": "http://arxiv.org/abs/2612.39027v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-23",
+        "porque": "Propõe separar erros reais de anomalias benignas em faturas sem retreino por fornecedor, usando aprendizado contrastivo em tabular. É ideia transferível para reduzir falso positivo em filas de revisão antifraude, mas o paper trata de faturas, não de pagamentos."
+      },
+      {
+        "titulo": "Mixing Beats Cross-Fitting: ensembles multiview para aprendizado tabular multimodal",
+        "url": "http://arxiv.org/abs/2612.40043v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-23",
+        "porque": "Trata de colunas de texto e imagem codificadas por encoders pré-treinados e ligadas a um cabeçote tabular. Acompanha o tema de TabPFN multimodal; ainda sem evidência em fraude ou crédito."
+      }
+    ],
+    "perguntas": []
+  },
+  {
     "id": "2026-12-25",
     "data": "2026-12-25",
     "titulo": "Dia de Natal calmo: só um desafio de TabPFN multimodal",

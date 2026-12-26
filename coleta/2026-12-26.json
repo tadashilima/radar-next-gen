@@ -1,0 +1,69 @@
+{
+ "gerado_em": "2026-12-26T16:23:59+00:00",
+ "janela_dias": 3,
+ "arxiv": [
+  {
+   "titulo": "Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning",
+   "url": "http://arxiv.org/abs/2612.40043v1",
+   "data": "2026-12-23",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "In multimodal tabular learning, image and text columns are encoded with pretrained encoders, and the embeddings are then passed to a tabular head. Recent work has shown that fine-tuning the encoders on the target often improves performance. However, fine-tuning the encoder on the same set as the downstream tabular head introduces a distribution shift: the encoder overfits the training labels, so the head is fit on embeddings that are more predictive than the ones it sees at test time. Out-of-fold cross-fitting, which is the standard remedy for such leakage, does not carry over to embeddings, because separately tuned encoders embed rows into different spaces. We propose MMView for ensemble-ba"
+  },
+  {
+   "titulo": "OcMAE: Ocean Masked Autoencoders for Biogeochemistry Prediction",
+   "url": "http://arxiv.org/abs/2612.39547v1",
+   "data": "2026-12-23",
+   "query": "all:\"prior-data fitted\"",
+   "resumo": "Learning from sparse labeled data remains a central challenge in machine learning. While large-scale pretraining has driven major advances in domains such as computer vision and natural language processing, its potential for scientific data remains largely unexplored. We introduce Ocean Masked Autoencoders (OcMAE), a self-supervised framework that learns representations from large-scale satellite observations spanning 2003-2023 to improve downstream prediction tasks in ocean biogeochemistry. OcMAE incorporates two key components. First, it discretizes continuous satellite observations into bins, facilitating representation learning while naturally accommodating missing values. Second, it lev"
+  }
+ ],
+ "huggingface": {
+  "papers": [
+   {
+    "titulo": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+    "url": "https://huggingface.co/papers/2612.39025",
+    "data": "2026-12-22",
+    "resumo": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and implement a method to recover hidden information. Among 15 agent configurations, GPT-6.3 Astra achie"
+   },
+   {
+    "titulo": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+    "url": "https://huggingface.co/papers/2612.36801",
+    "data": "2026-12-21",
+    "resumo": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largely because inter-and intra-company transactional data are highly proprietary and no comparable public datasets exist. To support the development of RS tailored to the B2B setting, we introduce B2B-Parts-Rec, the first publicly available large-scale dataset of real-world B2B industrial procurement transactions, comprising 24,512 orders with 285,919 order lines collected over six years from a global "
+   },
+   {
+    "titulo": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+    "url": "https://huggingface.co/papers/2612.39004",
+    "data": "2026-12-22",
+    "resumo": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight core modules and 39 subject areas (1,905 classes, 493 object properties). An executable epistemic gate evaluates each proposed use of a finding, and an answer X-ray traces the decision to the exact wording it affects. We evaluated EFFO using OWL 2 DL reasoning, SHACL validation and controlled contrasts. The gate licensed independent corroboration in only on"
+   }
+  ],
+  "modelos_prior_labs": []
+ },
+ "github": [],
+ "x": [],
+ "reddit": [],
+ "falhas": [
+  "X @FrankRHutter: HTTPError",
+  "X @Prior_Labs: HTTPError",
+  "X @noahholl: HTTPError",
+  "X @LennartPurucker: HTTPError",
+  "X @innixma: HTTPError",
+  "X @dholzmueller: HTTPError",
+  "X @GaelVaroquaux: HTTPError",
+  "X @autogluon: HTTPError",
+  "X @ChristophMolnar: HTTPError",
+  "X @RohanRamanath: HTTPError",
+  "X @nubank: HTTPError",
+  "X @emilygsands: HTTPError",
+  "X @sytaylor: HTTPError",
+  "X @LinasBeliunas: HTTPError",
+  "X @rasbt: HTTPError",
+  "X @NeoSpaceAI: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/datascience: HTTPError",
+  "Reddit r/fintech: HTTPError"
+ ]
+}

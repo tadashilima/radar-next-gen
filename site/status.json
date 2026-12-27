@@ -1,17 +1,9 @@
 {
-  "data": "2026-12-26",
-  "novidade": true,
-  "titulo": "Dia de feriado: só dois papers tabulares de sinal baixo",
-  "destaque": "Quase nada novo em 48h. Itaú/NeoSpace e as novidades de TabPFN e Mastercard já foram cobertos nas edições anteriores.",
-  "itens_novos": 2,
-  "principal": {
-    "titulo": "SimGuard: filtro de anomalias por similaridade em dados tabulares heterogêneos",
-    "url": "http://arxiv.org/abs/2612.39027v1"
-  },
-  "fontes_com_falha": [
-    "X @RohanRamanath: HTTPError",
-    "Reddit (r/MachineLearning, r/datascience, r/fintech): HTTPError na coleta",
-    "Coleta de hoje (2026-12-26) ausente: usada a de 2026-12-25",
-    "Reddit via WebSearch não executado"
-  ]
+  "data": "2026-12-27",
+  "novidade": false,
+  "titulo": "",
+  "destaque": "",
+  "itens_novos": 0,
+  "principal": {},
+  "fontes_com_falha": ["Coleta de 2026-12-27 ausente (usada a de 2026-12-26)", "X: 16 contas com HTTPError na coleta", "Reddit: r/MachineLearning, r/datascience e r/fintech com HTTPError na coleta"]
 }

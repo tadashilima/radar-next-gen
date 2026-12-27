@@ -1,0 +1,145 @@
+{
+ "gerado_em": "2026-12-27T16:58:01+00:00",
+ "janela_dias": 3,
+ "arxiv": [],
+ "huggingface": {
+  "papers": [
+   {
+    "titulo": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+    "url": "https://huggingface.co/papers/2612.39025",
+    "data": "2026-12-22",
+    "resumo": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and implement a method to recover hidden information. Among 15 agent configurations, GPT-6.3 Astra achie"
+   },
+   {
+    "titulo": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+    "url": "https://huggingface.co/papers/2612.36801",
+    "data": "2026-12-21",
+    "resumo": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largely because inter-and intra-company transactional data are highly proprietary and no comparable public datasets exist. To support the development of RS tailored to the B2B setting, we introduce B2B-Parts-Rec, the first publicly available large-scale dataset of real-world B2B industrial procurement transactions, comprising 24,512 orders with 285,919 order lines collected over six years from a global "
+   },
+   {
+    "titulo": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+    "url": "https://huggingface.co/papers/2612.39004",
+    "data": "2026-12-22",
+    "resumo": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight core modules and 39 subject areas (1,905 classes, 493 object properties). An executable epistemic gate evaluates each proposed use of a finding, and an answer X-ray traces the decision to the exact wording it affects. We evaluated EFFO using OWL 2 DL reasoning, SHACL validation and controlled contrasts. The gate licensed independent corroboration in only on"
+   }
+  ],
+  "modelos_prior_labs": []
+ },
+ "github": [],
+ "x": [
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2137122796564054507",
+   "texto": "If AI can see dementia in financial transactions...\n\nImagine what your agent can spot from your collection of unstructed data.",
+   "data": "2026-12-27"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/packyM/status/2136965121473695985",
+   "texto": "The race with China is a bad excuse to give power to Anthropic (or any other frontier lab that believes in the centralization of power).\n\nAnthropic *is* China in this scenario.\n\nIf we keep going the way we’re going, we’re going to look back on outsourcing thinking to Anthropic the way we look back on outsourcing manufacturing to China today. \n\nWe must not Decognize.",
+   "data": "2026-12-26"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137222900444778720",
+   "texto": "Steve Jobs on why great software developer outperforms a good one by 25 to 50 times",
+   "data": "2026-12-27"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137190864224948364",
+   "texto": "\"The only problem with these vibecoded AI apps is they just have no taste.\" - Steve Jobs (2026)",
+   "data": "2026-12-27"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137159290624278747",
+   "texto": "Ilya Sutskever's Safe Superintelligence has filed trademarks in the US, UK and Europe covering AI software and services.\n\nAll after 2 years of saying it had no interest in conventional product cycles.\n\nThe filings include \"French Superintelligence,\" \"German Superintelligence\" and \"Swedish Superintelligence,\" and several cover software-as-a-service and AI-as-a-service.\n\nNo product has been announced, yet a lab built around one goal is now protecting the names a commercial launch would need.\n\nIlya is cooking.",
+   "data": "2026-12-27"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137089623952154919",
+   "texto": "Mistral CEO Arthur Mensch says his team used only 2 or 3% of the compute of its US competitors and \"achieved very similar results.\"\n\nSpeaking with Norges Bank Investment Management, he says open-weight models trail closed frontier models by about 4 to 6 months, because Mistral's October releases are close to what came out in May.\n\nHe ties that delay to the compute gap, and says Mistral has been quite efficient with the compute it has.\n\nGetting this close to the US frontier on a fraction of the compute has to be Europe's strongest AI argument.",
+   "data": "2026-12-27"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2136919583441166806",
+   "texto": ">be Elon Musk\n>already running Tesla & SpaceX\n>2014: puts $5M into DeepMind and begs them not to sell to Google\n>Google buys DeepMind anyway\n>2015: throws his 44th birthday party in Napa Valley\n>gets into a late-night cocktail argument with longtime friend Larry Page about AI safety\n>Elon says humans should probably still exist in the future\n>Larry literally calls him a \"speciesist\" for preferring humans over robots\n>Elon asks \"what team are you on, Larry?\"\n>friendship over\n>Sam Altman emails him: \"it would be good for someone other than Google to do it first\"\n>Elon co-founds OpenAI as an open",
+   "data": "2026-12-26"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2136869684800819394",
+   "texto": "Anthropic co-founder & CEO Dario Amodei says cancer will be a relic of the past in less than a decade",
+   "data": "2026-12-26"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2136789139110433213",
+   "texto": "\"Competition Is for Losers. If you want to create and capture lasting value, look to build a monopoly.\" - Peter Thiel.\n\nHere's how to escape competition, build moats that compound, and capture the value you create: https://linas.substack.com/p/how-to-build-an-ai-monopoly",
+   "data": "2026-12-26"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2136767090191139213",
+   "texto": "10 years ago, Jensen Huang hand-delivered the world's first AI supercomputer to Elon Musk's \"side hustle.\"\n\nOn that August 2016 NVIDIA DGX-1, Jensen wrote:\n\n\"To Elon and the OpenAI Team! To the future of computing and humanity.\"\n\nWhat happened to that single San Francisco nonprofit over the next decade rewrote tech history:\n\n→ Dec 2015: Elon co-founds OpenAI as a nonprofit after clashing with Google's Larry Page over AI safety.\n→ Aug 2016: NVIDIA donates the first $129,000 DGX-1 to Elon and the OpenAI team (this photo).\n→ 2018: Elon exits the board.\n→ 2019: OpenAI launches a for-profit arm to ",
+   "data": "2026-12-26"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2136743867898622297",
+   "texto": "Peter Thiel explains why you should forget about the medium-term when planning your career",
+   "data": "2026-12-26"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2136584273926738416",
+   "texto": "Before you make fun of a kid for believing in Santa, just remember grown adults in Silicon Valley believe their AI chatbot has feelings & soul.",
+   "data": "2026-12-25"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2136548483469386019",
+   "texto": "Jack Dorsey says slowing down AI is impossible, and the real path to safety is opening it up.\n\nAt the Finney Foundation for Open Technology, he argues that if government has any role, it should fund the compute needed to open frontier models to more people so more eyes can research and check them.\n\nHe says that excites him far more than seeing AI \"locked up and paced in a set of five American labs\" or controlled by two major governments.\n\nHanding the world's most powerful technology to five closed boardrooms is a far bigger risk than building it in the open.",
+   "data": "2026-12-25"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2136457296721121593",
+   "texto": "Apple ex-CEO Tim Cook sharing the key lessons from Steve Jobs",
+   "data": "2026-12-25"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2136346764009431091",
+   "texto": "Software has no moat.",
+   "data": "2026-12-25"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2136198680705212504",
+   "texto": "This is brilliant! Somebody created an AI version of The Office where Voldemort becomes the new boss at Dunder Mifflin 👏😂\n\n- “Lord Voldemort? There’s a Harry on line one.”\n- “Tell him I’m not here.”\n\nI’d easily watch the whole season of this in a heartbeat.\n\nWould be perfect for the holiday season 🎄",
+   "data": "2026-12-24"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2137203059608416596",
+   "texto": "What a year!\n102 open-weight LLM releases in 2026.\n(More on this soon.)",
+   "data": "2026-12-27"
+  }
+ ],
+ "reddit": [],
+ "falhas": [
+  "X @FrankRHutter: HTTPError",
+  "X @Prior_Labs: HTTPError",
+  "X @noahholl: HTTPError",
+  "X @RohanRamanath: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/datascience: HTTPError",
+  "Reddit r/fintech: HTTPError"
+ ]
+}

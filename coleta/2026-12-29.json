@@ -1,0 +1,304 @@
+{
+ "gerado_em": "2026-12-29T17:59:45+00:00",
+ "janela_dias": 3,
+ "arxiv": [
+  {
+   "titulo": "Understanding Tabular Foundation Model via Operator Learning",
+   "url": "http://arxiv.org/abs/2612.44279v1",
+   "data": "2026-12-28",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "We develop a unified statistical framework for tabular foundation models from the perspective of operator learning, accommodating heterogeneous regression and classification tasks with varying covariate dimensions, numbers of classes, and sample sizes. TabPFN pretraining is interpreted as learning a regularization of the generally discontinuous operator $A^*$ that maps the joint distribution of $(X,Y)$ to the conditional density of $Y$ given $X$. We construct a family of Transformers that retain the architecture of TabPFN-v2, induce continuous and statistically stable operators on probability measures, and approximate $A^*$ under a shared spectral structure across tasks. Convergence rates ar"
+  },
+  {
+   "titulo": "RefineICL-2: Thinking in Two Spaces",
+   "url": "http://arxiv.org/abs/2612.44248v1",
+   "data": "2026-12-28",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "A tabular foundation model can view the same feature in its original units or as a percentile. When these views disagree, which should it trust? When they agree and still fail, what did they miss? We introduce RefineICL-2, a general-purpose tabular foundation model for classification and regression. Its Thinking policy learns from the frozen model's errors on held-out training examples through recursive Fourier feature generation in two spaces. In prediction space, it learns how much to trust each view. In representation space, it changes how the model attends to labeled examples, enabling it to correct errors shared across views. We further introduce paired transfer to efficiently extend ad"
+  },
+  {
+   "titulo": "Combining Heterogeneous Photometric Redshift Estimators: A Test of Post-hoc Ensemble Strategies on Rubin Observatory Data Preview 1",
+   "url": "http://arxiv.org/abs/2612.44089v1",
+   "data": "2026-12-28",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "For applications of photometric redshift (photo-$z$) estimates involving sample selection, it is desirable to reconcile or otherwise choose from multiple estimates that may disagree with one another. However, template-fitting, empirical, and image-based photo-$z$ estimators tend to underperform in different regions of color-magnitude-redshift space, suggesting a route toward combining outputs for this purpose. We combine five unmodified estimators on Rubin Observatory Data Preview 1 (DP1) sources in the Extended Chandra Deep Field-South (ECDF-S). The combined estimates are meant for per-object decisions, such as selecting targets for spectroscopic follow-up, not for population-level inferenc"
+  },
+  {
+   "titulo": "Beyond Oracle Headroom: Evaluating Context Selection in Tabular Foundation Models",
+   "url": "http://arxiv.org/abs/2612.43553v1",
+   "data": "2026-12-27",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "How much can a tabular foundation model gain by choosing a different context for each query? On five development datasets, an oracle with access to query labels reduced log loss by 0.318 nats on average by choosing among sixteen contexts, relative to the mean loss of three reference candidates. We tested what selectors could recover without query labels across four TabPFN and TabICL backbones. Before inference, a geometric selector improved on a fixed reference more often than random choice on ten held-out datasets but chose the same rule for 99.22% of queries. We found no clear gain over applying that rule to every query. A learned router's apparent gain from query-specific features did not"
+  },
+  {
+   "titulo": "General-purpose tabular foundation models outperform domain specific-models for critical heat flux prediction across fluids and geometries",
+   "url": "http://arxiv.org/abs/2612.43112v1",
+   "data": "2026-12-27",
+   "query": "all:\"tabular foundation model\"",
+   "resumo": "In this study, general-purpose tabular foundation models were evaluated for critical heat flux (CHF) prediction and compared with CHF-PT, a foundation model trained on CHF data. The weights of the general-purpose models stay frozen, and the CHF data are supplied as context. Nine such models, CHF-PT and 14 tuned conventional and deep-learning models were tested on the CHF-PT database (32,271 points, seven fluids, 15 geometries). All nine general-purpose models had a lower mean absolute percentage error (MAPE) than CHF-PT over the 3,219 test points. The model selected on validation data, Nori 1.5, reduced the MAPE from 7.5% to 4.0% over all test points and from 19.6% to 9.0% averaged over 19 f"
+  }
+ ],
+ "huggingface": {
+  "papers": [
+   {
+    "titulo": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+    "url": "https://huggingface.co/papers/2612.44071",
+    "data": "2026-12-27",
+    "resumo": "Robots increasingly learn from human video, which shows how hands move but not how hard they press. Vision-to-touch models promise to supply this missing signal by predicting pressure from egocentric video. Yet it is unclear whether what they predict is touch at all. Pressure is correlated with hand pose, since a closed hand usually presses, so a model can score well by reading pose alone. Current metrics cannot tell the difference: on EgoTouch, one constant map per hand earns 66% of the best model's overlap score. We present TouchOrPose, a diagnostic benchmark that tests whether predicted touch goes beyond hand pose. It consists of (1) 99,374 pairs of moments in which a hand has nearly the "
+   },
+   {
+    "titulo": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+    "url": "https://huggingface.co/papers/2612.41890",
+    "data": "2026-12-24",
+    "resumo": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For data construction, we build a live-execution closed-loop collection pipeline that decouples offline us"
+   },
+   {
+    "titulo": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+    "url": "https://huggingface.co/papers/2612.39241",
+    "data": "2026-12-22",
+    "resumo": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language, write-once temporal data logic (WO-TDL), for expressing rules about the order of actions and relations"
+   },
+   {
+    "titulo": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+    "url": "https://huggingface.co/papers/2612.39025",
+    "data": "2026-12-22",
+    "resumo": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and implement a method to recover hidden information. Among 15 agent configurations, GPT-6.3 Astra achie"
+   }
+  ],
+  "modelos_prior_labs": []
+ },
+ "github": [],
+ "x": [
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/GaelVaroquaux/status/2137608858050650539",
+   "texto": "Revisiting a 2025 paper that I wrote, with @SashaMTL  and @mer__edith, questioning AI's \"bigger is better\" paradigm.\n\nAnalyzing 2 years of AI evolution shows that: scale delivered for feats, but the bill kept growing, and the market went the other way. 🧵",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/GaelVaroquaux/status/2137608875662565802",
+   "texto": "5/ Verdict: bigger is better is a tradeoff, not a race.\n\nAt the frontier, scale buys records. For everyone else, time buys the same capability for less.\n\nThe price of the paradigm is counted in terawatt-hours. The value of AI comes from the use people make of it.",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "GaelVaroquaux",
+   "url": "https://x.com/GaelVaroquaux/status/2137608877961310622",
+   "texto": "Full analysis, with every figure regenerable from scripts, on my blog: https://gael-varoquaux.info/science/bigger-is-better-revisited.html\n\nPaper with Sasha Luccioni and Meredith Whittaker: https://arxiv.org/abs/2409.14160",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2137932864092000430",
+   "texto": "Making a little city planner with a fintech twist.\n\n- Will you allow sports betting for the tax revenue?\n- Will you allow stablecoins?\n- How do you keep banks from falling over?\n- What do you do about financial crime and scams?\n- What will your taxes be?\n- Will you allow free childcare?\n- Will you forgive student loans and credit card debt if it damages the economy and shrinks the town?\n- Will you add regulation if businesses leave and the economy falters? Where's the line?\n- How do you balance all of these incentives?",
+   "data": "2026-12-29"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/TeslaAIBot/status/2137589889046884731",
+   "texto": "This is seriously the funniest video I’ve ever seen 🤣🤣 (The USA is wild) ",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2137891222488268917",
+   "texto": "Imagine doing a bending spoons style takeover of PayPal.\n\nGet in. Rebuild it all properly. Sell off the useless bits that don't fit.\n\nWho's in?",
+   "data": "2026-12-29"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/lennysan/status/2137628796719353892",
+   "texto": "My wife's been bugging me about AI's impact on climate change, so I did a bunch of research and made a website to explain the situation. tl;dr It's mostly good news.\n\nhttps://ai-climate-footprint-production.up.railway.app/",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/cuysheffield/status/2137581980061663262",
+   "texto": "2026 year in review on Tokenized",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/Zack_Shooter/status/2137608296341131325",
+   "texto": "With security on everyone's mind, we ran some internal tests and got some crazy results.\n\nWe gave one AI agent tools and deliberately gave two others none. They worked together to find a weakness in the first one and used it to get into the whole system.\n\nHere's what happened 🧵",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/TokenizedPod/status/2137579334189683093",
+   "texto": "🚨 Ep. 115 of @TokenizedPod: 2026 Review: Stablecoins, Onchain Cards and B2B Payments\n\n@sytaylor & @cuysheffield are joined by:\n\n👉 @HadickM, Co-Managing Partner, @dragonfly\n\nTo discuss:\n\n📈 The surge in US banking and trust charters for crypto and fintech companies\n\n⛓️ The rise of payments-focused blockchains, including Tempo, Circle’s Arc and Robinhood Chain\n\n💥 The explosive growth of stablecoin-linked cards and Visa’s stablecoin settlement volumes\n\n🌐 Nubank’s global expansion and the emergence of T-shaped financial services powered by stablecoins\n\n🤔 How stablecoins could enable traditional ban",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/jevgenijs/status/2137511577863459257",
+   "texto": "For the first time, cards have overtaken cash at the point of sale in the eurozone. What surprised me is how long it took.\n\nTen years ago, people paid in cash four times as often as they paid by card. Even two years ago, cash was comfortably ahead at 52% vs 39%.\n\nToday, cards account for 45% of payments and cash for 44%. Mobile payments account for another 9%, with other payment methods making up the remaining 2%.",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2137440002304782446",
+   "texto": "What if it was the chip export controls that actually triggered a Chinese invasion of Taiwan.\n\nWouldn't look so smart then would it.\n\nCongress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’ https://finance.yahoo.com/economy/policy/articles/congress-unanimously-passes-sweeping-china-190004193.html",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/sytaylor/status/2137122796564054507",
+   "texto": "If AI can see dementia in financial transactions...\n\nImagine what your agent can spot from your collection of unstructed data.",
+   "data": "2026-12-27"
+  },
+  {
+   "perfil": "sytaylor",
+   "url": "https://x.com/packyM/status/2136965121473695985",
+   "texto": "The race with China is a bad excuse to give power to Anthropic (or any other frontier lab that believes in the centralization of power).\n\nAnthropic *is* China in this scenario.\n\nIf we keep going the way we’re going, we’re going to look back on outsourcing thinking to Anthropic the way we look back on outsourcing manufacturing to China today. \n\nWe must not Decognize.",
+   "data": "2026-12-26"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137943926992498894",
+   "texto": "How to develop taste, according to Steve Jobs:",
+   "data": "2026-12-29"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137903917950210353",
+   "texto": "Investor & hedge fund manager George Soros on why he works as little as possible",
+   "data": "2026-12-29"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137861110095040557",
+   "texto": "Former Google CEO Eric Schmidt says user interfaces are \"largely going to go away.\"\n\nHis logic is simple.\n\nAgents understand plain language, so you say what you want and the buttons get generated for you.\n\nHe asks why we're still stuck with windows, icons, and menus invented at Xerox PARC 50 years ago.\n\nIf he's right, every app turns into a database that an agent searches for you.\n\nThe next decade belongs to whoever owns the data and the trust behind it, and pretty design won't save anyone else.",
+   "data": "2026-12-29"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137830331684184374",
+   "texto": "Warren Buffett looks for three things when he hires: intelligence, energy, and integrity.\n\nHis warning is that \"if they don't have the latter, the first two will kill you.\" If someone lacks integrity, he says, \"you want them lazy and dumb.\"\n\nIn the AI era, intelligence and energy are getting cheap, and every company can rent them by the token.\n\nIntegrity is the one trait you still can't buy, and it's about to be worth more than ever.",
+   "data": "2026-12-29"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137782682667176337",
+   "texto": "“It takes 20 years to build a reputation and five minutes to ruin it. If you think about that, you’ll do things differently.” — Warren Buffett",
+   "data": "2026-12-29"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137664873660301638",
+   "texto": "Everyone thought OpenAI was going to be the Yahoo of AI. Now it looks like it might actually be Anthropic.\n\nIt's wild how fast you can ruin a generational run.",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137634448480899444",
+   "texto": "This is the exact mindset shift separating durable B2B companies from AI wrappers.\n\nWhen you respect business buyers and stop treating them like consumer MAUs, you stop selling cheap model access and start selling certainty: work that runs, stays on budget, and delivers a dependable result.\n\nIt is also why Stripe paid $7.5B for OpenRouter.\n\nAs Patrick Collison put it, every company now runs two flows: money and AI.\n\nFull deep dive on AI business models for 2027, the margin math, and what customers will actually pay for: https://linas.substack.com/p/ai-business-models-2027",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137605976043950549",
+   "texto": "OpenAI CEO Sam Altman says AI is massively deflationary, which means society is going to feel “way richer”",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137565896839201132",
+   "texto": "Somebody created an AI version of The Avengers called “The AI-Vengers” where Trump is Iron Man, Elon is Wolverine (the X-Man), Sam Altman is Spider-Man, and Xi is Thanos 😂\n\n“I’m Donny Stark - genius, billionaire, playboy. I’m the leader of the AI-Vengers - very smart people. Not as smart as me, but very smart.”\n\nI’d easily watch the whole film of this in a heartbeat.\n\nOne of the best AI videos we’ve seen this year.",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137546553959272655",
+   "texto": "The \"AI safety\" lab wants us to trust them with AGI, yet it cannot even be trusted with a simple desktop app.\n\nHas to be the biggest tech irony of 2026.",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137502434306011462",
+   "texto": "Nvidia CEO Jensen Huang just announced the company will become a frontier AI model developer, building foundation models to compete with OpenAI, Anthropic, and Google.\n\nSpeaking on the No Priors podcast, Jensen pointed to 4 areas where NVIDIA believes it's already at the frontier.\n\n→ Cosmos for physical AI.\n→ GR00T for humanoid robotics.\n→ Alpamayo for autonomous driving.\n→ BioNeMo for biology.\n\nBut the most interesting part is how Jensen plans to compete with ChatGPT, Claude and Gemini.\n\nHe thinks getting close to them is good enough.\n\nNVIDIA will build open foundation models and work with co",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137466444694606235",
+   "texto": "Microsoft CEO Satya Nadella just admitted his own view of AI changes by the day, and that pouring fortunes into smarter models alone will not produce better societies.\n\nIn a new essay titled \"A Golden Age for the Living,\" he points to the 1500s.\n\nThat decade gave us Michelangelo's David and Leonardo's Mona Lisa, yet a friend wrote to Machiavelli in 1506 urging him to record how bad that decade actually was.\n\nHis five lessons for making the AI era work for people alive today:\n\n↳ Shorten the gap from invention to impact. Unlike Gutenberg, AI already has distribution through the cloud, PCs, and p",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137448745574805833",
+   "texto": "Ilya Sutskever told a University of Toronto audience that the day will come when AI will do all the things we can do.\n\nHe meant all of them: anything he can learn, and anything anyone in that room can learn, the AI could do as well.\n\nHis reason is just one sentence.\n\nAll of us have a brain, and the brain is a biological computer, so why can't a digital computer do the same things?\n\nIf the brain is a computer, arguing that AI cannot truly think means treating biology as a special kind of machine.",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137301443388580307",
+   "texto": "Stripe co-founder John Collison says bringing consumer product thinking into B2B is \"very harmful.\"\n\nHe says consumer teams treat users \"by the wheelbarrow,\" talk about MAUs, and nudge people toward a business outcome, the way LinkedIn pushes you to complete your profile.\n\nAt Stripe, he says the users are people starting a business who are generally really talented, so the company tries to \"talk up to the user.\"\n\nProduct teams that treat founders as a statistic end up writing down to the people they serve.",
+   "data": "2026-12-27"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137432695990792647",
+   "texto": "That's one of the reasons why Stripe bought OpenRouter earlier this year.\n\nFull breakdown here: https://linas.substack.com/p/fintechpulse1114",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137268256008220948",
+   "texto": "Elon Musk says most people in the AI community still miss how much intelligence can fit in a gigabyte.\n\nOn Peter Diamandis's Moonshots podcast, he says the potential is vastly greater than what we see today, and that \"we're off by two orders of magnitude\" per gigabyte.\n\nHe adds that the 100x is just algorithmic improvement on the same computer, while the computers keep getting better, about a 10x improvement per year.\n\nThe next leap in AI may come from packing more intelligence into the same hardware.",
+   "data": "2026-12-27"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137222900444778720",
+   "texto": "Steve Jobs on why great software developer outperforms a good one by 25 to 50 times",
+   "data": "2026-12-27"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137190864224948364",
+   "texto": "\"The only problem with these vibecoded AI apps is they just have no taste.\" - Steve Jobs (2026)",
+   "data": "2026-12-27"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137159290624278747",
+   "texto": "Ilya Sutskever's Safe Superintelligence has filed trademarks in the US, UK and Europe covering AI software and services.\n\nAll after 2 years of saying it had no interest in conventional product cycles.\n\nThe filings include \"French Superintelligence,\" \"German Superintelligence\" and \"Swedish Superintelligence,\" and several cover software-as-a-service and AI-as-a-service.\n\nNo product has been announced, yet a lab built around one goal is now protecting the names a commercial launch would need.\n\nIlya is cooking.",
+   "data": "2026-12-27"
+  },
+  {
+   "perfil": "LinasBeliunas",
+   "url": "https://x.com/linasbeliunas/status/2137089623952154919",
+   "texto": "Mistral CEO Arthur Mensch says his team used only 2 or 3% of the compute of its US competitors and \"achieved very similar results.\"\n\nSpeaking with Norges Bank Investment Management, he says open-weight models trail closed frontier models by about 4 to 6 months, because Mistral's October releases are close to what came out in May.\n\nHe ties that delay to the compute gap, and says Mistral has been quite efficient with the compute it has.\n\nGetting this close to the US frontier on a fraction of the compute has to be Europe's strongest AI argument.",
+   "data": "2026-12-27"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2137965478236827950",
+   "texto": "Turns out my best protection against Umber Finch was not opening the Claude Desktop app since March :)",
+   "data": "2026-12-29"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2137562319932498005",
+   "texto": "Analyzing all the open-weight LLM releases, GQA is still the most popular attention choice.\n\n1. GQA: The default choice for smaller LLMs and still popular among large frontier models, including those from newer players.\n\n2. MLA: Increasingly the preferred choice for the largest frontier models.\n\n3. Recurrent hybrids: Particularly popular among smaller LLMs, but also gaining traction at the frontier, where they are typically combined with MLA.",
+   "data": "2026-12-28"
+  },
+  {
+   "perfil": "rasbt",
+   "url": "https://x.com/rasbt/status/2137203059608416596",
+   "texto": "What a year!\n102 open-weight LLM releases in 2026.\n(More on this soon.)",
+   "data": "2026-12-27"
+  }
+ ],
+ "reddit": [],
+ "falhas": [
+  "X @RohanRamanath: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/MachineLearning: HTTPError",
+  "Reddit r/datascience: HTTPError",
+  "Reddit r/fintech: HTTPError"
+ ]
+}

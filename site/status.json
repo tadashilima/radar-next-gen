@@ -1,16 +1,13 @@
 {
-  "data": "2026-12-28",
+  "data": "2026-12-29",
   "novidade": false,
   "titulo": "",
   "destaque": "",
   "itens_novos": 0,
   "principal": {},
   "fontes_com_falha": [
-    "Coleta de 2026-12-28 ausente (usada a de 2026-12-27)",
-    "X @FrankRHutter: HTTPError",
-    "X @Prior_Labs: HTTPError",
-    "X @noahholl: HTTPError",
-    "X @RohanRamanath: HTTPError",
-    "Reddit r/MachineLearning, r/datascience, r/fintech: HTTPError"
+    "Coleta de hoje (2026-12-29) ausente: usada a de 2026-12-28",
+    "X: 15 perfis com HTTPError na coleta",
+    "Reddit: 5 subreddits com HTTPError; busca web complementar sem resultados novos"
   ]
 }

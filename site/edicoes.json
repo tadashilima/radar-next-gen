@@ -1,5 +1,36 @@
 [
   {
+    "id": "2026-12-30",
+    "data": "2026-12-30",
+    "titulo": "Dia calmo: dois papers tabulares de sinal baixo",
+    "destaque": "Nenhuma novidade de sinal alto em 48h; busca web só devolveu material já coberto (Revolut PRAGMA, Mastercard, NVIDIA, score de risco do BC para Pix).",
+    "resumo": [
+      "Dois papers sobre tabular foundation models, sem evidência direta em fraude ou crédito.",
+      "Sem novidade de fornecedores de LDM, bancos ou regulação nas buscas."
+    ],
+    "itens": [
+      {
+        "titulo": "RefineICL-2: TFM tabular com política de “pensar” sobre erros do modelo congelado",
+        "url": "http://arxiv.org/abs/2612.44248v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-28",
+        "porque": "Mais um concorrente do TabPFN em classificação e regressão, com refinamento em tempo de inferência. Vale acompanhar se resultados em dados desbalanceados como fraude aparecerem; o resumo não traz esse tipo de teste."
+      },
+      {
+        "titulo": "Beyond Oracle Headroom: seleção de contexto em tabular foundation models",
+        "url": "http://arxiv.org/abs/2612.43553v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-27",
+        "porque": "Mostra que escolher o contexto por consulta teria grande ganho teórico em log loss, mas seletores sem rótulo recuperam pouco. Relevante para quem planeja usar TabPFN com contexto amostrado em produção."
+      }
+    ],
+    "perguntas": []
+  },
+  {
     "id": "2026-12-26",
     "data": "2026-12-26",
     "titulo": "Dia de feriado: só dois papers tabulares de sinal baixo",

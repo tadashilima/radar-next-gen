@@ -1,17 +1,16 @@
 {
-  "data": "2026-12-30",
+  "data": "2026-12-31",
   "novidade": true,
-  "titulo": "Dia calmo: dois papers tabulares de sinal baixo",
-  "destaque": "Nenhuma novidade de sinal alto em 48h; busca web só devolveu material já coberto (Revolut PRAGMA, Mastercard, NVIDIA, score de risco do BC para Pix).",
-  "itens_novos": 2,
+  "titulo": "Virada do ano sem sinal alto: robustez de TFMs tabulares em foco",
+  "destaque": "Nenhuma novidade de sinal alto nas últimas 48h. O item de mais valor é o TabVeto, que mostra TabPFN caindo abaixo do acaso quando muda o padrão de campos vazios.",
+  "itens_novos": 4,
   "principal": {
-    "titulo": "RefineICL-2: TFM tabular com política de “pensar” sobre erros do modelo congelado",
-    "url": "http://arxiv.org/abs/2612.44248v1"
+    "titulo": "TabVeto: TabPFN despenca abaixo do acaso quando muda a relação entre células vazias e o rótulo",
+    "url": "http://arxiv.org/abs/2612.46917v1"
   },
   "fontes_com_falha": [
-    "Coleta de hoje (2026-12-30) ausente: usada a de 2026-12-29",
-    "X: 1 perfil com HTTPError na coleta",
-    "Reddit: 5 consultas com HTTPError; sem busca web complementar útil",
-    "revolut.com bloqueado na nuvem (WebFetch)"
+    "Coleta de hoje (2026-12-31) ausente: usada a de 2026-12-30",
+    "X: 15 perfis com HTTPError na coleta",
+    "Reddit: 5 consultas com HTTPError na coleta; buscas web de Reddit não executadas"
   ]
 }

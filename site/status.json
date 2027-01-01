@@ -1,16 +1,16 @@
 {
-  "data": "2026-12-31",
+  "data": "2027-01-01",
   "novidade": true,
-  "titulo": "Virada do ano sem sinal alto: robustez de TFMs tabulares em foco",
-  "destaque": "Nenhuma novidade de sinal alto nas últimas 48h. O item de mais valor é o TabVeto, que mostra TabPFN caindo abaixo do acaso quando muda o padrão de campos vazios.",
-  "itens_novos": 4,
+  "titulo": "Dia de ano novo sem sinal alto: só pesquisa tabular incremental",
+  "destaque": "Nada de sinal alto ou médio nas últimas 48h. Entram apenas três papers sobre TFMs tabulares, de interesse metodológico.",
+  "itens_novos": 3,
   "principal": {
-    "titulo": "TabVeto: TabPFN despenca abaixo do acaso quando muda a relação entre células vazias e o rótulo",
-    "url": "http://arxiv.org/abs/2612.46917v1"
+    "titulo": "tabrun: speedrun para pré-treinar modelos fundacionais tabulares do zero",
+    "url": "http://arxiv.org/abs/2612.48398v1"
   },
   "fontes_com_falha": [
-    "Coleta de hoje (2026-12-31) ausente: usada a de 2026-12-30",
-    "X: 15 perfis com HTTPError na coleta",
-    "Reddit: 5 consultas com HTTPError na coleta; buscas web de Reddit não executadas"
+    "Coleta de hoje (2027-01-01) ausente: usada a de 2026-12-31",
+    "X: 16 perfis com HTTPError na coleta",
+    "Reddit: 5 consultas com HTTPError na coleta; busca web de Reddit sem threads recentes"
   ]
 }

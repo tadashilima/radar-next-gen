@@ -1,5 +1,46 @@
 [
   {
+    "id": "2027-01-01",
+    "data": "2027-01-01",
+    "titulo": "Dia de ano novo sem sinal alto: só pesquisa tabular incremental",
+    "destaque": "Nada de sinal alto ou médio nas últimas 48h. Entram apenas três papers sobre TFMs tabulares, de interesse metodológico.",
+    "resumo": [
+      "Sem novidades de fornecedores, bancos ou reguladores verificadas no período",
+      "tabrun e DrTab: pré-treino e adaptação de TFMs tabulares",
+      "Buscas de Reddit não retornaram discussões recentes"
+    ],
+    "itens": [
+      {
+        "titulo": "tabrun: speedrun para pré-treinar modelos fundacionais tabulares do zero",
+        "url": "http://arxiv.org/abs/2612.48398v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-30",
+        "porque": "Propõe um benchmark de velocidade para treinar classificadores in-context a partir de pesos aleatórios. Barateia a pesquisa em TFMs, mas ainda não diz nada sobre desempenho em crédito ou fraude."
+      },
+      {
+        "titulo": "DrTab: adaptação de modelos fundacionais tabulares para aplicações gerais, industriais e científicas",
+        "url": "http://arxiv.org/abs/2612.47794v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-30",
+        "porque": "Mais um método para adaptar um TFM único a tarefas com poucos dados. Vale acompanhar se for validado em tabelas financeiras; a coleta traz só o resumo, sem resultados em bancos."
+      },
+      {
+        "titulo": "Análise estatística do risco de predição de TFMs em regressão",
+        "url": "http://arxiv.org/abs/2612.46775v2",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-29",
+        "porque": "Base teórica para entender quando TFMs com in-context learning competem com métodos tradicionais em regressão. Interessa a quem modela perda ou exposição, sem efeito imediato na decisão de adoção."
+      }
+    ],
+    "perguntas": []
+  },
+  {
     "id": "2026-12-31",
     "data": "2026-12-31",
     "titulo": "Virada do ano sem sinal alto: robustez de TFMs tabulares em foco",

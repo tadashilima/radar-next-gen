@@ -1,16 +1,17 @@
 {
-  "data": "2027-01-01",
+  "data": "2027-01-02",
   "novidade": true,
-  "titulo": "Dia de ano novo sem sinal alto: só pesquisa tabular incremental",
-  "destaque": "Nada de sinal alto ou médio nas últimas 48h. Entram apenas três papers sobre TFMs tabulares, de interesse metodológico.",
-  "itens_novos": 3,
+  "titulo": "Dia calmo: dois papers sobre tabular foundation models",
+  "destaque": "Sem novidade de alto sinal. Os papers do dia tratam de interpretabilidade e inferência conjunta em TFMs, temas de governança para crédito.",
+  "itens_novos": 2,
   "principal": {
-    "titulo": "tabrun: speedrun para pré-treinar modelos fundacionais tabulares do zero",
-    "url": "http://arxiv.org/abs/2612.48398v1"
+    "titulo": "ANOVA funcional sobre um tabular foundation model congelado (Kumo Small) gera modelo legível por curvas",
+    "url": "http://arxiv.org/abs/2612.49434v1"
   },
   "fontes_com_falha": [
-    "Coleta de hoje (2027-01-01) ausente: usada a de 2026-12-31",
-    "X: 16 perfis com HTTPError na coleta",
-    "Reddit: 5 consultas com HTTPError na coleta; busca web de Reddit sem threads recentes"
+    "Coleta de 2027-01-02 ausente (usada a de 2027-01-01)",
+    "X: 9 perfis com HTTPError",
+    "Reddit: r/MachineLearning, r/datascience, r/fintech com HTTPError",
+    "WebSearch sem resultados datados nas últimas 48h"
   ]
 }

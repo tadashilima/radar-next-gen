@@ -1,5 +1,37 @@
 [
   {
+    "id": "2027-01-02",
+    "data": "2027-01-02",
+    "titulo": "Dia calmo: dois papers sobre tabular foundation models",
+    "destaque": "Sem novidade de alto sinal. Os papers do dia tratam de interpretabilidade e inferência conjunta em TFMs, temas de governança para crédito.",
+    "resumo": [
+      "Kumo Small congelado vira modelo aditivo legível",
+      "TFMs ganham inferência preditiva conjunta",
+      "Coleta de hoje ausente; usada a de 01-01"
+    ],
+    "itens": [
+      {
+        "titulo": "ANOVA funcional sobre um tabular foundation model congelado (Kumo Small) gera modelo legível por curvas",
+        "url": "http://arxiv.org/abs/2612.49434v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "medio",
+        "data": "2026-12-30",
+        "porque": "Mostra um caminho para extrair de um TFM congelado um modelo aditivo que se lê como curvas e superfícies, o que pode ajudar em explicabilidade e governança de crédito. Segundo o resumo do paper; não verificamos os resultados."
+      },
+      {
+        "titulo": "Inferência preditiva conjunta usando só predições marginais de tabular foundation models",
+        "url": "http://arxiv.org/abs/2612.50672v1",
+        "fonte": "arxiv",
+        "tema": "tabular",
+        "sinal": "baixo",
+        "data": "2026-12-31",
+        "porque": "TabPFN e TabICL entregam distribuições marginais fortes; o paper propõe obter distribuições conjuntas a partir delas, útil para simulação e estresse de carteiras. Ainda pesquisa, sem validação em fraude ou crédito."
+      }
+    ],
+    "perguntas": []
+  },
+  {
     "id": "2027-01-01",
     "data": "2027-01-01",
     "titulo": "Dia de ano novo sem sinal alto: só pesquisa tabular incremental",
